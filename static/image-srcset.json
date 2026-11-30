@@ -1434,6 +1434,13 @@
     "width": 1672,
     "height": 941
   },
+  "ricette/shiitake_no_miso_itame.jpg": {
+    "hash": "adcbeb732cd27113dad7bb4899d09864",
+    "original": "/img/ricette/shiitake_no_miso_itame.jpg",
+    "srcset": "/img/ricette/shiitake_no_miso_itame-320w.webp 320w, /img/ricette/shiitake_no_miso_itame-640w.webp 640w, /img/ricette/shiitake_no_miso_itame-1280w.webp 1280w, /img/ricette/shiitake_no_miso_itame-1600w.webp 1600w",
+    "width": 1672,
+    "height": 941
+  },
   "ricette/shogayaki.jpg": {
     "hash": "0ff0f4e077e97f75a710a1953d68c9be",
     "original": "/img/ricette/shogayaki.jpg",

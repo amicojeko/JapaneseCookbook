@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-11-23T15:47:59.777Z",
+    "generated": "2026-11-30T16:48:37.519Z",
     "version": 1
   },
   "ricette": [
@@ -1688,6 +1688,32 @@
         "Pepe qb"
       ],
       "instructions": "Mettere a bollire le patate.\n\nTagliare il cetriolo e la cipolla sottilissimi, metterli in uno scolapasta con un po' di sale e metterci sopra un canovaccio con un peso. Far drenare per 15-20 minuti. Dopo, eliminare il sale in eccesso (anche con una sciaquata veloce) e strizzare bene con un canovaccio (mi raccomando bene)\n\nSbollentare le carota sbucciate per qualche minuto, poi tagliarle a fettine o cubetti (come prederite)\n\nUna volta che le patate sono pronte, sbucciarle senza scottarsi, metterle in una terrina e schiacciarle con una forchetta come per fare il pure', lasciando dei pezzetti per avere una consistenza piu' varia (aho poi a me piacciono cosi poi voi fate come vi pare)\n\nAggiungere cetriolo, cipolla, carota, la maionese, il mirin e l'aceto di riso, lo zucchero, il sale e il pepe e mescolare. I condimenti finali vanno un po' a piacere, soprattutto per quanto riguarda lo zucchero."
+    },
+    {
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "url": "https://paginegiappe.it/ricette/shiitake_no_miso_itame/",
+      "image": "https://paginegiappe.it/img/ricette/shiitake_no_miso_itame.jpg",
+      "category": "Contorni",
+      "tags": [
+        "shiitake",
+        "miso",
+        "mirin",
+        "sake",
+        "vegan"
+      ],
+      "recipeYield": null,
+      "ingredients": [
+        "Funghi shiitake freschi q.b.",
+        "1 spicchio d'aglio",
+        "Olio di semi q.b.",
+        "Sake q.b. (per sfumare)",
+        "Cipollotto tritato finemente q.b. (per guarnire)",
+        "2 parti di miso bianco",
+        "1 parte di mirin",
+        "1 parte di sake"
+      ],
+      "instructions": "Una ricetta vegana tanto semplice quanto strepitosa firmata dallo chef Claudio Farinelli: funghi shiitake freschi tagliati spessi, saltati a fiamma vivace in un olio aromatizzato all'aglio e glassati fuori dal fuoco con una salsa rapida a base di miso bianco, mirin e sake. Il segreto sta tutto nella velocità di esecuzione e nella mantecatura finale con il calore residuo della padella, che mantiene la salsa lucida e avvolgente senza bruciare il miso.\n\nQuesta ricetta richiede pochissimi minuti e tempi serrati: prepara tutti gli ingredienti in anticipo e non allontanarti dai fornelli durante la cottura.\n\nPulisci i funghi shiitake freschi eliminando il gambo e tagliali a fette piuttosto spesse.\n\nIn una ciotolina mescola con una frusta 2 parti di miso bianco, 1 parte di mirin e 1 parte di sake fino a ottenere una salsa liscia e omogenea.\n\nSchiaccia lo spicchio d'aglio, mettilo in una padella con un filo di olio di semi e scalda a fuoco bassissimo per ottenere un olio aromatizzato istantaneo.\n\nAggiungi i funghi shiitake in padella e mescola per ungerli bene su tutti i lati.\n\nAlza la fiamma al massimo e salta i funghi per circa 40 secondi, quindi sfuma con un goccio di sake e lascia cuocere per altri 20 secondi.\n\nSpegni il fuoco, versa la salsa al miso nella padella e manteca rapidamente sfruttando il calore residuo finché i funghi non risultano ben glassati.\n\nSpegni sempre il fuoco prima di aggiungere il miso, altrimenti rischia di bruciarsi e diventare amaro.\n\nImpiatta i funghi ben caldi e completa con una manciata di cipollotto fresco tritato."
     },
     {
       "title": "Unagi di melanzane",

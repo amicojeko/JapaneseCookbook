@@ -163,6 +163,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/potetosarada"
     },
     {
+      "id": "ricette/sides/shiitake_no_miso_itame",
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "permalink": "/ricette/shiitake_no_miso_itame"
+    },
+    {
       "id": "ricette/sides/unagi-di-melanzane",
       "title": "Unagi di melanzane",
       "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
@@ -705,6 +711,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/nametake"
     },
     {
+      "id": "ricette/sides/shiitake_no_miso_itame",
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "permalink": "/ricette/shiitake_no_miso_itame"
+    },
+    {
       "id": "ricette/sides/unagi-di-melanzane",
       "title": "Unagi di melanzane",
       "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
@@ -797,6 +809,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Takikomi Gohan",
       "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
       "permalink": "/ricette/takikomi_gohan"
+    },
+    {
+      "id": "ricette/sides/shiitake_no_miso_itame",
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "permalink": "/ricette/shiitake_no_miso_itame"
     },
     {
       "id": "ricette/yakimono/gyoza",
@@ -1309,6 +1327,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/okura-no-shoga-joyu-ae"
     },
     {
+      "id": "ricette/sides/shiitake_no_miso_itame",
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "permalink": "/ricette/shiitake_no_miso_itame"
+    },
+    {
       "id": "ricette/sides/unagi-di-melanzane",
       "title": "Unagi di melanzane",
       "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
@@ -1757,6 +1781,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Tantanmen",
       "description": "Tantanmen: il ramen giapponese nato dal dandanmian del Sichuan, con brodo cremoso al sesamo e latte di soia, carne di maiale piccante, bok choy e cipollotto.",
       "permalink": "/ricette/tantanmen"
+    },
+    {
+      "id": "ricette/sides/shiitake_no_miso_itame",
+      "title": "Shiitake no Miso Itame",
+      "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+      "permalink": "/ricette/shiitake_no_miso_itame"
     },
     {
       "id": "ricette/tsukemono/ninniku-no-misozuke",

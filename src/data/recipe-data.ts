@@ -1863,6 +1863,36 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [],
     "datePublished": "2021-08-04T12:25:47+02:00"
   },
+  "ricette/sides/shiitake_no_miso_itame": {
+    "docId": "ricette/sides/shiitake_no_miso_itame",
+    "title": "Shiitake no Miso Itame",
+    "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+    "image": "/img/ricette/shiitake_no_miso_itame.jpg",
+    "recipeCategory": "Contorni",
+    "recipeKeywords": [
+      "shiitake",
+      "miso",
+      "mirin",
+      "sake",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Funghi shiitake freschi q.b.",
+      "1 spicchio d'aglio",
+      "Olio di semi q.b.",
+      "Sake q.b. (per sfumare)",
+      "Cipollotto tritato finemente q.b. (per guarnire)",
+      "2 parti di miso bianco",
+      "1 parte di mirin",
+      "1 parte di sake"
+    ],
+    "instructionsText": "Pulisci i funghi shiitake freschi eliminando il gambo e tagliali a fette piuttosto spesse. In una ciotolina mescola con una frusta 2 parti di miso bianco, 1 parte di mirin e 1 parte di sake fino a ottenere una salsa liscia e omogenea. Schiaccia lo spicchio d'aglio, mettilo in una padella con un filo di olio di semi e scalda a fuoco bassissimo per ottenere un olio aromatizzato istantaneo. Aggiungi i funghi shiitake in padella e mescola per ungerli bene su tutti i lati. Alza la fiamma al massimo e salta i funghi per circa 40 secondi, quindi sfuma con un goccio di sake e lascia cuocere per altri 20 secondi. Spegni il fuoco, versa la salsa al miso nella padella e manteca rapidamente sfruttando il calore residuo finché i funghi non risultano ben glassati. Impiatta i funghi ben caldi e completa con una manciata di cipollotto fresco tritato.",
+    "videoIds": [
+      "bvqFXW57a9E"
+    ],
+    "datePublished": null
+  },
   "ricette/sides/unagi-di-melanzane": {
     "docId": "ricette/sides/unagi-di-melanzane",
     "title": "Unagi di melanzane",
@@ -2123,7 +2153,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "9fqNjvAB6qg"
     ],
-    "datePublished": null
+    "datePublished": "2026-11-23T16:48:13+01:00"
   },
   "ricette/yakimono/isobeyaki": {
     "docId": "ricette/yakimono/isobeyaki",
