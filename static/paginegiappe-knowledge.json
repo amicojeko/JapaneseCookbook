@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-11-30T16:48:37.519Z",
+    "generated": "2026-12-01T09:01:04.276Z",
     "version": 1
   },
   "ricette": [
@@ -3063,6 +3063,16 @@
       "url": null,
       "lat": 44.5143866,
       "lng": 11.3525723,
+      "note": null
+    },
+    {
+      "name": "Merket Duoduo",
+      "region": "Emilia-Romagna",
+      "city": "Carpi",
+      "address": "Via Guastalla, 2/B, 41012 Carpi MO",
+      "url": null,
+      "lat": 44.7928319,
+      "lng": 10.8746535,
       "note": null
     },
     {

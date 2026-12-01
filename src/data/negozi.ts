@@ -123,6 +123,16 @@ export const NEGOZI: Negozio[] = [
         map_url: "https://maps.app.goo.gl/S3aW1Uv5KvHP7byy8",
     },
     {
+        id: "emilia-romagna-carpi-merket-duoduo",
+        name: "Merket Duoduo",
+        region: "Emilia-Romagna",
+        city: "Carpi",
+        address: "Via Guastalla, 2/B, 41012 Carpi MO",
+        lat: 44.7928319,
+        lng: 10.8746535,
+        map_url: "https://maps.app.goo.gl/VLXUYrw9DeGubpPc7",
+    },
+    {
         id: "emilia-romagna-cesena-mercato-chen",
         name: "Mercato Chen",
         region: "Emilia-Romagna",

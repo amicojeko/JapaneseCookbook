@@ -1891,7 +1891,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "bvqFXW57a9E"
     ],
-    "datePublished": null
+    "datePublished": "2026-11-30T17:52:13+01:00"
   },
   "ricette/sides/unagi-di-melanzane": {
     "docId": "ricette/sides/unagi-di-melanzane",
