@@ -1947,6 +1947,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Chikuzenni",
       "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
       "permalink": "/ricette/chikuzenni"
+    },
+    {
+      "id": "ricette/zuppe/shogayu",
+      "title": "Shogayu",
+      "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+      "permalink": "/ricette/shogayu"
     }
   ],
   "stufato": [
@@ -2041,6 +2047,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Nikujaga",
       "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
       "permalink": "/ricette/nikujaga"
+    },
+    {
+      "id": "ricette/zuppe/shogayu",
+      "title": "Shogayu",
+      "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+      "permalink": "/ricette/shogayu"
     },
     {
       "id": "ricette/zuppe/supu_gyoza",

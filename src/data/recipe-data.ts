@@ -2408,6 +2408,24 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-10-12T09:31:33+02:00"
   },
+  "ricette/zuppe/shogayu": {
+    "docId": "ricette/zuppe/shogayu",
+    "title": "Shogayu",
+    "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+    "image": "/img/ricette/shogayu.jpg",
+    "recipeCategory": "Zuppe",
+    "recipeKeywords": [
+      "invernale",
+      "tradizionale"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [],
+    "instructionsText": "Pela un pezzo generoso di zenzero fresco e grattugialo finemente con l'oroshigane, poi trasferiscilo in un pentolino raccogliendo anche tutto il succo rilasciato. Unisci le due tazze d'acqua nel pentolino e scalda a fuoco dolce. Nel frattempo sciogli il cucchiaio di fecola di patate in poca acqua fredda in una ciotolina, mescolando fino a ottenere un composto liscio. Appena l'acqua nel pentolino inizia a sobbollire, versa a filo il composto di fecola di patate mescolando in modo che la bevanda diventi leggermente vellutata. Aggiungi i due cucchiai di miele, dai un'ultima mescolata, versa nelle tazze e completa ciascuna con una fettina di limone prima di servire.",
+    "videoIds": [
+      "5G_gZjRIQqg"
+    ],
+    "datePublished": null
+  },
   "ricette/zuppe/supu_gyoza": {
     "docId": "ricette/zuppe/supu_gyoza",
     "title": "Sūpu Gyōza",

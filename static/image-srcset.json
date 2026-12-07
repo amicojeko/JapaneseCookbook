@@ -1448,6 +1448,13 @@
     "width": 1000,
     "height": 750
   },
+  "ricette/shogayu.jpg": {
+    "hash": "5c5cdc6fbd2b71908ef963322c09d33c",
+    "original": "/img/ricette/shogayu.jpg",
+    "srcset": "/img/ricette/shogayu-320w.webp 320w, /img/ricette/shogayu-640w.webp 640w, /img/ricette/shogayu-1280w.webp 1280w, /img/ricette/shogayu-1600w.webp 1600w",
+    "width": 1672,
+    "height": 941
+  },
   "ricette/soboro_don.jpg": {
     "hash": "fae9e30961853d741e5270020ad61faa",
     "original": "/img/ricette/soboro_don.jpg",

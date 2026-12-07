@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-01T09:01:04.276Z",
+    "generated": "2026-12-07T17:34:28.294Z",
     "version": 1
   },
   "ricette": [
@@ -2199,6 +2199,26 @@
         "wakame"
       ],
       "instructions": "Halloween si avvicina e questa è una delle ricette più da paura dell'anno, per due motivi: è completamente vegana ed è piena di teschietti. La zuppa di teschi di zio Jeko è una  in cui le fette di radice di loto (renkon) diventano piccoli teschi, sfruttando i buchi naturali della radice per fare gli occhi.\n\nIl brodo è il  di kombu e shiitake, e il miso è l'hatchomiso, scuro e intenso. Il risultato è spaventosamente facile, spaventosamente bello e spaventosamente buono.\n\nIngredienti per 2 persone\n\n- 4 fette di radice di loto (renkon) surgelata, circa 2 a persona\n- 2 tazze (circa 500 ml) di\n- 2 cucchiai di  scuro (hatchomiso), 1 a persona\n-  q.b.\n\nAttrezzature necessarie\n\n- Un coltellino affilato per intagliare la radice di loto\n- Un\n- Le coppette per la zuppa di miso, meglio se con il coperchio\n\nLa radice di loto si trova comodamente surgelata, già a fette, nei negozi asiatici. Scongelala, per esempio con la funzione di scongelamento del microonde.\n\nCon un coltellino intaglia ogni fetta a forma di teschio, usando i buchi della radice come occhi e ritagliando il contorno della mandibola.\n\nScegli le fette con gli occhi più strampalati: i teschietti vengono più buffi e più paurosi.\n\nPorta a bollore il dashi vegano in un pentolino, aggiungi i teschietti di loto e lasciali cuocere per almeno 15-20 minuti.\n\nSe non sei vegano, va benissimo anche il  di kombu e katsuobushi.\n\nQuando la radice di loto è pronta, aggiungi un po' di alghe wakame.\n\nSciogli il miso nel brodo con il colino e una frusta, così da non lasciare grumi.\n\nUna volta aggiunto il miso, la zuppa non deve più bollire: il miso perde aroma e fermenti.\n\nServi la zuppa nelle coppette per la zuppa di miso, con un paio di teschietti per ciotola.\n\nSe non trovi l'hatchomiso puoi usare un altro miso, per esempio l'akamiso (miso rosso): il colore sarà un po' meno scuro."
+    },
+    {
+      "title": "Shogayu",
+      "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+      "url": "https://paginegiappe.it/ricette/shogayu/",
+      "image": "https://paginegiappe.it/img/ricette/shogayu.jpg",
+      "category": "Zuppe",
+      "tags": [
+        "invernale",
+        "tradizionale"
+      ],
+      "recipeYield": "2 persone",
+      "ingredients": [
+        "zenzero fresco",
+        "acqua",
+        "amido di patate",
+        "miele",
+        "limone"
+      ],
+      "instructions": "Lo shogayu, letteralmente acqua calda allo zenzero, è una bevanda calda della tradizione giapponese perfetta per affrontare le giornate più fredde. Si prepara in pochi minuti con ingredienti facili da reperire, addensati con un tocco di fecola di patate e addolciti con il miele. Una fettina di limone completa la tazza con una nota fresca e profumata.\n\nIngredienti per 2 persone\n\n- 1 pezzo di zenzero fresco\n- 2 tazze d'acqua\n- 1 cucchiaio di amido di patate\n- acqua fredda q.b.\n- 2 cucchiai di miele\n- 1 fettina di limone\n\nAttrezzature necessarie\n\n- Oroshigane\n- Pentolino\n\nPela un pezzo generoso di zenzero fresco e grattugialo finemente con l'oroshigane, poi trasferiscilo in un pentolino raccogliendo anche tutto il succo rilasciato.\n\nUnisci le due tazze d'acqua nel pentolino e scalda a fuoco dolce.\n\nNel frattempo sciogli il cucchiaio di fecola di patate in poca acqua fredda in una ciotolina, mescolando fino a ottenere un composto liscio.\n\nAppena l'acqua nel pentolino inizia a sobbollire, versa a filo il composto di fecola di patate mescolando in modo che la bevanda diventi leggermente vellutata.\n\nL'amido di patate aiuta a trattenere il calore più a lungo e mantiene i pezzetti di zenzero in sospensione senza farli depositare tutti sul fondo.\n\nAggiungi i due cucchiai di miele, dai un'ultima mescolata, versa nelle tazze e completa ciascuna con una fettina di limone prima di servire."
     },
     {
       "title": "Sūpu Gyōza",
