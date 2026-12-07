@@ -19,6 +19,8 @@ tags:
   - mirin
   - teriyaki
   - secondi
+  - manzo
+  - antipasti
 ---
 Gli Harami Kushi sono spiedini a base di diaframma di manzo, un taglio molto saporito e tenace che in Giappone è una vera e propria specialità. Qui li prepariamo in tre gustose varianti: una semplice con sale e pepe, una marinata e una dal gusto deciso con salsa teriyaki e aceto. L'abbinamento perfetto per questa carne è senza dubbio una birra ghiacciata.
 

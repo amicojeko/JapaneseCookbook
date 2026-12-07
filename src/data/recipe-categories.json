@@ -1,0 +1,22 @@
+{
+  "_comment": "Tassonomia delle ricette: cartella in docs/ricette/ -> nome giapponese, kanji e recipeCategory (schema.org, italiano). L'ordine e' quello del menu (ordine del pasto). Letto da scripts/generate-recipe-data.js, scripts/generate-llm-export.js e src/components/RecipeCollection.tsx.",
+  "categories": [
+    {"id": "gohanmono", "name": "Gohanmono", "kanji": "ご飯物", "label": "Riso"},
+    {"id": "shirumono", "name": "Shirumono", "kanji": "汁物", "label": "Zuppe"},
+    {"id": "yakimono", "name": "Yakimono", "kanji": "焼き物", "label": "Griglia"},
+    {"id": "itamemono", "name": "Itamemono", "kanji": "炒め物", "label": "Saltati in padella"},
+    {"id": "nimono", "name": "Nimono", "kanji": "煮物", "label": "Stufati"},
+    {"id": "mushimono", "name": "Mushimono", "kanji": "蒸し物", "label": "Al vapore"},
+    {"id": "agemono", "name": "Agemono", "kanji": "揚げ物", "label": "Fritti"},
+    {"id": "aemono", "name": "Aemono", "kanji": "和え物", "label": "Piatti conditi"},
+    {"id": "nabemono", "name": "Nabemono", "kanji": "鍋物", "label": "Nabe"},
+    {"id": "menrui", "name": "Menrui", "kanji": "麺類", "label": "Noodles"},
+    {"id": "tsukemono", "name": "Tsukemono", "kanji": "漬物", "label": "Marinati"},
+    {"id": "okashi", "name": "Okashi", "kanji": "お菓子", "label": "Dolci"},
+    {"id": "nomimono", "name": "Nomimono", "kanji": "飲み物", "label": "Bevande"},
+    {"id": "brodi", "name": "Brodi", "kanji": "出汁", "label": "Brodi"},
+    {"id": "salse", "name": "Salse", "kanji": "たれ", "label": "Salse"},
+    {"id": "condimenti", "name": "Condimenti", "kanji": "調味料", "label": "Condimenti"},
+    {"id": "sushi_and_sashimi", "name": "Sushi e sashimi", "kanji": "寿司・刺身", "label": "Sushi"}
+  ]
+}

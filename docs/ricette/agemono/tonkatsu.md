@@ -5,5 +5,8 @@ sidebar_custom_props:
 description: La cotoletta alla giapponese!
 slug: /ricette/tonkatsu
 draft: true
+tags:
+  - maiale
+  - yoshoku
 ---
 Tonkatsu recipe bla bla bla...

@@ -20,23 +20,11 @@ const ROOT = process.cwd();
 const RICETTE_DIR = path.join(ROOT, 'docs/ricette');
 const OUTPUT_FILE = path.join(ROOT, 'src/data/recipe-data.ts');
 
-// Mapping cartella -> recipeCategory schema.org (italiano)
-const CATEGORY_MAP = {
-  agemono: 'Fritti',
-  antipasti: 'Antipasti',
-  fish: 'Pesce',
-  menrui: 'Noodles',
-  nimono: 'Stufati',
-  riso: 'Riso',
-  sides: 'Contorni',
-  tsukemono: 'Marinati',
-  yakimono: 'Griglia',
-  zuppe: 'Zuppe',
-  brodi: 'Brodi',
-  salse: 'Salse',
-  condimenti: 'Condimenti',
-  sushi_and_sashimi: 'Sushi',
-};
+// Mapping cartella -> recipeCategory schema.org (italiano). Unica fonte:
+// src/data/recipe-categories.json (condivisa con generate-llm-export.js e
+// con il componente RecipeCollection).
+const {categories: CATEGORIES} = require('../src/data/recipe-categories.json');
+const CATEGORY_MAP = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
@@ -116,7 +104,7 @@ function docIdFromPath(filePath) {
     .replace(/\.(md|mdx)$/, '');
 }
 
-function categoryFromPath(filePath) {
+function categoryIdFromPath(filePath) {
   // docs/ricette/agemono/kara-age.md -> agemono
   // docs/ricette/preparazioni_di_base/brodi/dashi.md -> brodi
   const rel = path.relative(RICETTE_DIR, filePath).replace(/\\/g, '/');
@@ -124,7 +112,12 @@ function categoryFromPath(filePath) {
   // parts: ['agemono', 'kara-age.md'] OR ['preparazioni_di_base', 'brodi', 'dashi.md']
   // Prendiamo l'ultima cartella prima del file.
   const folder = parts[parts.length - 2];
-  return CATEGORY_MAP[folder] ?? null;
+  return folder in CATEGORY_MAP ? folder : null;
+}
+
+function categoryFromPath(filePath) {
+  const id = categoryIdFromPath(filePath);
+  return id ? CATEGORY_MAP[id] : null;
 }
 
 /** Estrae tutti i videoId dai componenti `<YouTubeVideo videoId="..." />`. */
@@ -180,6 +173,9 @@ function extractRecipe(filePath) {
     title: frontMatter.title ?? '',
     description: frontMatter.description ?? '',
     image: frontMatter.image ?? null,
+    categoryId: categoryIdFromPath(filePath),
+    // trailingSlash: true nel config
+    permalink: typeof frontMatter.slug === 'string' ? `${frontMatter.slug.replace(/\/$/, '')}/` : null,
     recipeCategory: categoryFromPath(filePath),
     recipeKeywords: Array.isArray(frontMatter.tags) ? frontMatter.tags : [],
     recipeYield: typeof frontMatter.recipeYield === 'string' ? frontMatter.recipeYield : null,
@@ -192,24 +188,37 @@ function extractRecipe(filePath) {
 
 function main() {
   const files = walk(RICETTE_DIR);
-  const recipes = files
-    .map(extractRecipe)
-    .filter((r) => r !== null)
-    .filter((r) => r.recipeIngredient.length > 0 || r.instructionsText.length > 0);
+  const all = files.map(extractRecipe).filter((r) => r !== null);
+  // RECIPE_DATA (schema Recipe) solo per le ricette con ingredienti o
+  // preparazione parsabili; RECIPE_INDEX invece le elenca tutte, per le
+  // pagine raccolta (filtri per tag).
+  const recipes = all.filter((r) => r.recipeIngredient.length > 0 || r.instructionsText.length > 0);
 
   // Indicizza per docId
   const byId = Object.create(null);
   for (const r of recipes) byId[r.docId] = r;
 
-  // Output: file TS con const RECIPE_DATA.
-  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  description: string;\n  image: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  instructionsText: string;\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
+  const index = all
+    .map((r) => ({
+      docId: r.docId,
+      title: r.title,
+      description: r.description,
+      permalink: r.permalink,
+      categoryId: r.categoryId,
+      tags: r.recipeKeywords,
+    }))
+    .sort((a, b) => a.title.localeCompare(b.title, 'it'));
+
+  // Output: file TS con const RECIPE_DATA + RECIPE_INDEX.
+  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  description: string;\n  image: string | null;\n  categoryId: string | null;\n  permalink: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  instructionsText: string;\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport interface RecipeIndexEntry {\n  docId: string;\n  title: string;\n  description: string;\n  permalink: string | null;\n  categoryId: string | null;\n  tags: string[];\n}\n\nexport interface RecipeCategory {\n  id: string;\n  name: string;\n  kanji: string;\n  label: string;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
 
   const body = JSON.stringify(byId, null, 2);
+  const indexBody = `\n\n/** Tutte le ricette (anche senza sezioni parsabili), ordinate per titolo. */\nexport const RECIPE_INDEX: RecipeIndexEntry[] = ${JSON.stringify(index, null, 2)};\n\n/** Categorie in ordine di menu, da src/data/recipe-categories.json. */\nexport const RECIPE_CATEGORIES: RecipeCategory[] = ${JSON.stringify(CATEGORIES, null, 2)};\n`;
 
   fs.mkdirSync(path.dirname(OUTPUT_FILE), {recursive: true});
-  fs.writeFileSync(OUTPUT_FILE, header + body + ';\n', 'utf-8');
+  fs.writeFileSync(OUTPUT_FILE, header + body + ';' + indexBody, 'utf-8');
 
-  console.log(`✅ Generated ${path.relative(ROOT, OUTPUT_FILE)} with ${Object.keys(byId).length} recipes.`);
+  console.log(`✅ Generated ${path.relative(ROOT, OUTPUT_FILE)} with ${Object.keys(byId).length} recipes (${index.length} in index).`);
 }
 
 main();

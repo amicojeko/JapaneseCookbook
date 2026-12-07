@@ -26,6 +26,8 @@ File: docs/ricette/<cartella>/<slug>.md
 Foto: salvala come static/img/ricette/<slug>.jpg
 ```
 
+`<cartella>` è la categoria per tecnica di cottura: gohanmono (riso), shirumono (zuppe), yakimono (griglia/piastra), itamemono (saltati in padella), nimono (stufati), mushimono (vapore), agemono (fritti), aemono (conditi a freddo, insalate), nabemono (hot pot), menrui (noodles), tsukemono (sottaceti), okashi (dolci), nomimono (bevande), oppure preparazioni_di_base/brodi, /salse, /condimenti.
+
 ### Lingua e tono
 
 - **Italiano scritto, pulito e corretto.** Il sito non è il video: niente dialetto romano, niente parlato trascritto. Via "regà", "er gasse", "capì", "daje", "bella!", "andate giù con…".
@@ -243,7 +245,7 @@ Quando i gyoza sono gonfi e vengono a galla, spegni il fuoco e servi subito la z
 
 Usa solo questi (sono i tag già presenti sul sito):
 
-mirin, sake, shoyu, sesamo, sesame_oil, rice, riso, vegan, vegetarian, negi, katsuobushi, kombu, dashi, daikon, shiitake, enoki, potato_starch, nori, kizami_nori, aonori, miso, udon, somen, soba, ramen, shiso, wakame, takenoko, natto, tofu, uova, pollo, verdure, nasu, kimchi, kewpie, beni_shoga, nira, gobo, konnyaku, yuzu, limone, ponzu, teriyaki, tsuyu, layu, senape_karashi, ginnan, yamaimo, nagaimo, tororo, mochi, azuki, wagashi, sides, antipasti, secondi, snack, salsa, stufato, nimono, microonde, tradizionale, estivo, autunnale, invernale, primaverile, halloween
+mirin, sake, shoyu, sesamo, sesame_oil, rice, riso, vegan, vegetarian, negi, katsuobushi, kombu, dashi, daikon, shiitake, enoki, potato_starch, nori, kizami_nori, aonori, miso, udon, somen, soba, ramen, shiso, wakame, takenoko, natto, tofu, uova, pollo, verdure, nasu, kimchi, kewpie, beni_shoga, nira, gobo, konnyaku, yuzu, limone, ponzu, teriyaki, tsuyu, layu, senape_karashi, ginnan, yamaimo, nagaimo, tororo, mochi, azuki, wagashi, contorni, antipasti, secondi, pesce, carne, maiale, manzo, yoshoku, chuka, snack, salsa, stufato, nimono, microonde, tradizionale, estivo, autunnale, invernale, primaverile, halloween
 
 ## URL interni ammessi
 

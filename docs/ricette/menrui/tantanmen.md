@@ -31,6 +31,8 @@ tags:
   - layu
   - sake
   - negi
+  - maiale
+  - chuka
 recipeYield: 2 persone
 ---
 

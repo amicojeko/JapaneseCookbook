@@ -20,6 +20,8 @@ tags:
 - potato_starch
 - kewpie
 - sake
+- pollo
+- antipasti
 ---
 <ImageComponent />
 

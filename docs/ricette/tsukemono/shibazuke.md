@@ -5,4 +5,6 @@ sidebar_custom_props:
 description: Cetrioli e melanzane in salamoia di shiso
 slug: /ricette/shibazuke
 draft: true
+tags:
+  - vegan
 ---

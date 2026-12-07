@@ -19,6 +19,7 @@ tags:
 - stufati
 - vegan
 - vegetarian
+- contorni
 ---
 
 Il Daikon no Nimono (daikon stufato) è un classico della cucina casalinga giapponese, ma in questa versione seguiamo gli insegnamenti dello chef pluristellato Yoshihiro Murata per trasformare una semplice radice in un piatto gourmet. La chiave di questa preparazione risiede nella cura dei dettagli tecnici: dalla rimozione accurata dello strato esterno coriaceo alla doppia bollitura preventiva per eliminare le note amare e favorire l'assorbimento dei sapori del brodo.

@@ -22,6 +22,7 @@ tags:
   - dashi
   - potato_starch
   - negi
+  - uova
 recipeYield: 1 persona
 ---
 

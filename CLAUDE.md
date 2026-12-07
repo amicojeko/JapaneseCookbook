@@ -33,7 +33,7 @@ The `prebuild` step runs automatically before `build` and generates:
 This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Custom React components in `src/components/` extend Docusaurus with recipe-specific functionality.
 
 **Content directories:**
-- `docs/ricette/` — Recipes, organized by cooking method (e.g., `agemono/`, `contorni/`)
+- `docs/ricette/` — Recipes, organized by **cooking method** following the classic Japanese taxonomy (see **Recipe taxonomy** below)
 - `docs/ingredienti/` — Ingredient guides
 - `docs/strumenti/` — Kitchen tools
 - `docs/negozi/` — Store guides (region pages + map + online list); structured shop data lives in `src/data/negozi.ts` and `src/data/negozi-online.ts`
@@ -69,6 +69,18 @@ This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Cust
 - `src/theme/Root.tsx` — Adds runtime DNS prefetch/preconnect for GTM/GA. Google Fonts hints are SSR'd via `headTags` instead.
 - `src/theme/MDXComponents.tsx` — Custom MDX component mappings.
 
+## Recipe taxonomy
+
+The recipe folders are the classes of Japanese cooking (same taxonomy as the `ig-video-recipes` project, plus `itamemono` and `nomimono`). Menu order = meal order, driven by `sidebar_position` in each category `index.md`:
+
+`gohanmono` (riso) · `shirumono` (zuppe) · `yakimono` (griglia/piastra) · `itamemono` (saltati in padella) · `nimono` (stufati) · `mushimono` (vapore) · `agemono` (fritti) · `aemono` (piatti conditi a freddo, sunomono, insalate) · `nabemono` (hot pot) · `menrui` (noodles) · `tsukemono` (sottaceti/conserve) · `okashi` (dolci) · `nomimono` (bevande) — plus `preparazioni_di_base/` (brodi, salse, condimenti, sushi).
+
+- **Single source of truth** for folder → Japanese name/kanji → Italian `recipeCategory`: `src/data/recipe-categories.json`. Read by `generate-recipe-data.js` (also re-exported as `RECIPE_CATEGORIES` in `recipe-data.ts`) and `generate-llm-export.js` (`category` + `category_jp` in the knowledge JSON; the MCP/API `category` filter accepts both). **Adding a category folder = add it to that JSON too.**
+- **Empty categories are not created.** `namamono` (sashimi/tataki), `sushimono`, `osake` get a folder + `index.md` only with their first recipe. `nabemono/index.md` is `draft: true` because its only recipe (chanko nabe) is a draft — remove the flag when publishing it.
+- **Double category — `also_in`.** A recipe lives in one folder (primary category: breadcrumbs, prev/next, `recipeCategory`). Frontmatter `also_in: [aemono]` makes it appear *also* in that category's menu and card grid, as a sidebar `ref` (same URL). Value = category folder name (`condimenti` works for `preparazioni_di_base/condimenti`). Implemented by the `sidebarItemsGenerator` in `docusaurus.config.ts` → `src/sidebar/alsoIn.ts`; an unknown folder fails the build.
+- **Collections (ingredient / course / style) are tags, not folders.** Pages under `docs/ricette/per_ingrediente/`, `per_portata/`, `per_stile/` (each `<name>/index.md`, so prebuild scripts skip them) render `<RecipeCollection tags={[…]} />`, which filters `RECIPE_INDEX` by tag. Tags that feed them: `pesce` · `carne`/`pollo`/`maiale`/`manzo` · `verdure` · `tofu`/`uova` · `antipasti` · `contorni` · `vegan`/`vegetarian` · `yoshoku` · `chuka`. **When adding a recipe, also add the matching ingredient/course/style tags** so it shows up in the collections. Collection URLs `/ricette/fish/`, `/ricette/antipasti/`, `/ricette/sides/` are the old category URLs, kept for SEO.
+- **Category page titles** are `Name 漢字 – italian keyword` (SEO), with a shorter `sidebar_label` (`🍲 Shirumono – zuppe`).
+
 ## Content conventions
 
 **Recipe frontmatter minimum required fields:**
@@ -89,9 +101,13 @@ tags:
 **CategoryIndexPage usage** (in `docs/ricette/<category>/index.md`):
 ```markdown
 ---
-title: "Category Title"
+title: "Shirumono 汁物 – zuppe giapponesi"
+sidebar_label: "🍲 Shirumono – zuppe"
 description: "Category description"
-slug: "/ricette/category"
+slug: "/ricette/shirumono"
+sidebar_position: 11
+sidebar_custom_props:
+  subtitle: "Misoshiru, suimono e zuppe di stagione"
 ---
 
 import CategoryIndexPage from '@site/src/components/CategoryIndexPage';

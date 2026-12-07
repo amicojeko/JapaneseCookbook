@@ -21,6 +21,7 @@ tags:
 - mirin
 - katsuobushi
 - beni_shoga
+- maiale
 ---
 
 Tutti conoscono gli udon, ma quasi nessuno li ha mai mangiati come si fa comunemente in Giappone. Gli Yaki Udon (letteralmente "udon alla piastra" o in padella) sono un pasto completo, incredibilmente economico e ben bilanciato.

@@ -21,6 +21,7 @@ tags:
 - tsuyu
 - sesame_oil
 - negi
+- manzo
 recipeYield: 1 persona
 ---
 

@@ -89,22 +89,9 @@ function docUrl(filePath, fm) {
 
 // ─── Ricette ─────────────────────────────────────────────────────────────────
 
-const CATEGORY_MAP = {
-  agemono: 'Fritti',
-  antipasti: 'Antipasti',
-  fish: 'Pesce',
-  menrui: 'Noodles',
-  nimono: 'Stufati',
-  riso: 'Riso',
-  sides: 'Contorni',
-  tsukemono: 'Marinati',
-  yakimono: 'Griglia',
-  zuppe: 'Zuppe',
-  brodi: 'Brodi',
-  salse: 'Salse',
-  condimenti: 'Condimenti',
-  sushi_and_sashimi: 'Sushi',
-};
+// Cartella -> categoria. Unica fonte: src/data/recipe-categories.json.
+const {categories: CATEGORIES} = require('../src/data/recipe-categories.json');
+const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 
 function parseSections(body) {
   const lines = body.split('\n');
@@ -187,7 +174,7 @@ function categoryFromPath(filePath) {
     .replace(/\\/g, '/');
   const parts = rel.split('/');
   const folder = parts[parts.length - 2];
-  return CATEGORY_MAP[folder] ?? null;
+  return CATEGORY_BY_ID[folder] ?? null;
 }
 
 function processRicette() {
@@ -206,12 +193,16 @@ function processRicette() {
       : Array.isArray(fm.ingredients)
         ? fm.ingredients
         : [];
+    const cat = categoryFromPath(f);
     result.push({
       title: fm.title,
       description: fm.description ?? '',
       url: docUrl(f, fm),
       image: absImg(fm.image),
-      category: categoryFromPath(f),
+      // category: nome italiano (Fritti, Zuppe…); category_jp: classe della
+      // cucina giapponese (Agemono 揚げ物, Shirumono 汁物…).
+      category: cat?.label ?? null,
+      category_jp: cat ? `${cat.name} ${cat.kanji}` : null,
       tags: Array.isArray(fm.tags) ? fm.tags : [],
       recipeYield: typeof fm.recipeYield === 'string' ? fm.recipeYield : null,
       ingredients,

@@ -12,6 +12,7 @@ ingredients:
 - Senape Karashi (o senape normale)
 tags:
 - senape_karashi
+- vegan
 ---
 <ImageComponent />
 
