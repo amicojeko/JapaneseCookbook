@@ -359,6 +359,13 @@ function main() {
         'Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.',
       generated: new Date().toISOString(),
       version: 1,
+      license: {
+        copyright:
+          '© Stefano Guglielmetti, tutti i diritti riservati. Gli articoli degli autori ospiti appartengono ai rispettivi autori e sono pubblicati con il loro permesso.',
+        ai_terms:
+          "Consentito consultare i contenuti per rispondere alla domanda di un utente, citando OBBLIGATORIAMENTE paginegiappe.it con il link (campo url) alla pagina originale di ogni contenuto usato. Vietati l'addestramento, il fine-tuning e la valutazione di modelli di AI, l'inserimento in dataset e la ripubblicazione. Text and data mining riservato (art. 70-quater L. 633/1941).",
+        url: 'https://github.com/amicojeko/JapaneseCookbook/blob/main/LICENSE',
+      },
     },
     ricette,
     ingredienti,

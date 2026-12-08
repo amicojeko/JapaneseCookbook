@@ -8,6 +8,19 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 
 ---
 
+## License
+
+This repository has **two licenses** — see [LICENSE](LICENSE) for the full text.
+
+- **Code** (components, theme, scripts, Netlify functions, configuration): [MIT](LICENSE). Reuse the site's structure freely.
+- **Content** (recipes, articles, guides, photos, shop data, the JSON/LLM exports): **© Stefano Guglielmetti, all rights reserved.** You may read it, cook from it and quote short excerpts with a link to [paginegiappe.it](https://paginegiappe.it/). You may **not** republish it on other websites, in books or other publications, use it commercially, or scrape it for datasets.
+- **Guest posts** belong to their authors: published here with their permission, not to be republished without it.
+- **AI assistants** may consult the content to answer users, but **must cite the source with a link** to each original page. Training, fine-tuning or evaluating AI models on the content, and republishing it, is expressly prohibited.
+
+Pull requests are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) first — it explains the terms for content contributions.
+
+---
+
 ## Prerequisites
 
 - Node.js 20 or 22 LTS

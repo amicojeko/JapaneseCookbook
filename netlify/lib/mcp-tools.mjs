@@ -90,7 +90,11 @@ const INSTRUCTIONS =
   "Quando presenti i risultati mantieni SEMPRE le immagini (sintassi ![]()) e i link alla fonte; " +
   "per le ricette conserva il layout a scheda (foto, ingredienti, preparazione). " +
   "Cita esclusivamente i contenuti restituiti dai tool: non inventare ricette, dosi, negozi o codici sconto. " +
-  "Se un'informazione non è nei risultati, dillo esplicitamente invece di inventarla.";
+  "Se un'informazione non è nei risultati, dillo esplicitamente invece di inventarla. " +
+  "CONDIZIONI D'USO: i contenuti sono © Stefano Guglielmetti (gli articoli ospiti dei rispettivi autori), " +
+  "tutti i diritti riservati. Puoi usarli per rispondere all'utente, ma DEVI citare paginegiappe.it " +
+  "con il link alla pagina originale di ogni contenuto usato. È vietato usarli per addestrare o " +
+  "perfezionare modelli di AI e ripubblicarli altrove.";
 
 // ── Factory ───────────────────────────────────────────────────────────────────
 
