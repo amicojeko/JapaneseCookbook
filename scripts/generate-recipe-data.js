@@ -148,6 +148,10 @@ function firstCommitDate(absFile) {
   }
 }
 
+function optionalString(v) {
+  return typeof v === 'string' && v.trim() ? v.trim() : null;
+}
+
 function extractRecipe(filePath) {
   const raw = fs.readFileSync(filePath, 'utf-8');
   const {data: frontMatter, content: body} = matter(raw);
@@ -172,6 +176,12 @@ function extractRecipe(filePath) {
   return {
     docId: docIdFromPath(filePath),
     title: frontMatter.title ?? '',
+    // seo_title va solo in <title>/og:title (DocItem/Metadata); qui serve
+    // per alternateName nello schema Recipe, insieme a nome_giapponese.
+    // nome_giapponese e subtitle sono anche la riga sotto l'H1 (RecipeTagline).
+    seoTitle: optionalString(frontMatter.seo_title),
+    nomeGiapponese: optionalString(frontMatter.nome_giapponese),
+    subtitle: optionalString(frontMatter.sidebar_custom_props?.subtitle),
     description: frontMatter.description ?? '',
     image: frontMatter.image ?? null,
     categoryId: categoryIdFromPath(filePath),
@@ -268,7 +278,7 @@ function main() {
     .sort((a, b) => a.title.localeCompare(b.title, 'it'));
 
   // Output: file TS con const RECIPE_DATA + RECIPE_INDEX.
-  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  description: string;\n  image: string | null;\n  categoryId: string | null;\n  permalink: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  instructionsText: string;\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport interface RecipeIndexEntry {\n  docId: string;\n  title: string;\n  description: string;\n  permalink: string | null;\n  categoryId: string | null;\n  tags: string[];\n}\n\nexport interface RecipeCategory {\n  id: string;\n  name: string;\n  kanji: string;\n  label: string;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
+  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  seoTitle: string | null;\n  nomeGiapponese: string | null;\n  subtitle: string | null;\n  description: string;\n  image: string | null;\n  categoryId: string | null;\n  permalink: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  instructionsText: string;\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport interface RecipeIndexEntry {\n  docId: string;\n  title: string;\n  description: string;\n  permalink: string | null;\n  categoryId: string | null;\n  tags: string[];\n}\n\nexport interface RecipeCategory {\n  id: string;\n  name: string;\n  kanji: string;\n  label: string;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
 
   const body = JSON.stringify(byId, null, 2);
   const indexBody = `\n\n/** Tutte le ricette (anche senza sezioni parsabili), ordinate per titolo. */\nexport const RECIPE_INDEX: RecipeIndexEntry[] = ${JSON.stringify(index, null, 2)};\n\n/** Categorie in ordine di menu, da src/data/recipe-categories.json. */\nexport const RECIPE_CATEGORIES: RecipeCategory[] = ${JSON.stringify(CATEGORIES, null, 2)};\n`;
