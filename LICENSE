@@ -1,0 +1,176 @@
+Pagine Giappe (https://paginegiappe.it/) — Licenze
+==================================================
+
+Questo repository contiene due cose diverse, con due licenze diverse:
+
+  1. il CODICE che fa funzionare il sito, rilasciato con licenza MIT;
+  2. i CONTENUTI del sito (testi, ricette, articoli, foto), che NON sono
+     rilasciati con alcuna licenza aperta: tutti i diritti sono riservati.
+
+Il fatto che i contenuti siano pubblici, leggibili su GitHub e sul sito
+non significa che siano liberamente riutilizzabili.
+
+
+-------------------------------------------------------------------------------
+PARTE 1 — CONTENUTI: tutti i diritti riservati
+-------------------------------------------------------------------------------
+
+Copyright © 2021–2026 Stefano Guglielmetti. Tutti i diritti riservati.
+
+1.1  Cosa sono i "Contenuti"
+
+  Sono Contenuti, a titolo esemplificativo:
+
+  - tutto ciò che si trova in `docs/`, `blog/` e `i18n/` (ricette, guide agli
+    ingredienti, agli strumenti, ai negozi, ai libri, ai viaggi, ai video,
+    articoli del blog e relative traduzioni);
+  - le immagini e i file grafici in `static/img/` e `psd/`;
+  - i testi in `prompts/`;
+  - le raccolte e gli export di dati: `ricettario.json`,
+    `static/paginegiappe-knowledge.json`, `static/llms.txt`, i dati dei negozi
+    in `src/data/negozi.ts` e `src/data/negozi-online.ts` e i file generati in
+    `src/data/` che riportano estratti dei Contenuti (`recipe-data.ts`,
+    `faq-data.ts`, `blog-index.ts`, `ingredient-recipes.ts`);
+  - i testi pubblicati su https://paginegiappe.it/ e quelli restituiti dalle
+    sue API e dal suo server MCP.
+
+1.2  Cosa è vietato
+
+  Senza il permesso scritto del titolare dei diritti NON è consentito, in
+  tutto o in parte, in qualsiasi forma e su qualsiasi supporto:
+
+  - ripubblicare i Contenuti su altri siti web, blog, app, social network,
+    newsletter o piattaforme;
+  - usarli in libri, e-book, riviste, dispense, corsi o altre pubblicazioni,
+    a stampa o digitali, gratuite o a pagamento;
+  - tradurli, adattarli, riassumerli o rielaborarli per pubblicarli;
+  - venderli o usarli per scopi commerciali;
+  - estrarli in modo sistematico (scraping) per costruire raccolte, banche
+    dati o dataset;
+  - usarli per addestrare modelli di intelligenza artificiale (vedi la
+    sezione 1.4).
+
+  Ai sensi degli artt. 70-ter e 70-quater della Legge 22 aprile 1941, n. 633
+  (e dell'art. 4 della Direttiva UE 2019/790), il titolare si riserva
+  espressamente l'estrazione di testo e dati (text and data mining) dai
+  Contenuti.
+
+1.3  Cosa è consentito
+
+  - leggere i Contenuti e usarli per cucinare a casa propria;
+  - citarne brevi estratti, con l'indicazione dell'autore e un link alla
+    pagina originale su https://paginegiappe.it/, nei limiti dell'art. 70
+    della Legge 633/1941 (critica, discussione, insegnamento);
+  - condividere i link alle pagine del sito;
+  - fare un fork del repository su GitHub e aprire pull request, come
+    previsto dai Termini di servizio di GitHub. Un fork non dà alcun diritto
+    di pubblicare i Contenuti altrove.
+
+1.4  Intelligenza artificiale
+
+  Consentito: gli assistenti e gli agenti di intelligenza artificiale
+  possono consultare i Contenuti (attraverso il sito, il server MCP, le API,
+  `llms.txt` o l'export JSON) per rispondere alla domanda di un utente.
+
+  Obbligatorio: ogni risposta che usa i Contenuti deve citare Pagine Giappe
+  come fonte, con il link alla pagina originale di ciascun contenuto usato
+  (per esempio https://paginegiappe.it/ricette/dashi/), in modo visibile
+  all'utente.
+
+  Vietato, espressamente:
+  - usare i Contenuti per addestrare, perfezionare (fine-tuning) o valutare
+    modelli di intelligenza artificiale, o inserirli in dataset o corpora
+    destinati a questi scopi;
+  - ripubblicare i Contenuti, o risposte che li riproducono, su siti, app,
+    libri, social network o altre pubblicazioni, anche se generati o
+    rielaborati da un'intelligenza artificiale;
+  - conservare i Contenuti in archivi o indici permanenti diversi dalla
+    cache tecnica necessaria a rispondere.
+
+1.5  Contenuti di altri autori
+
+  Gli articoli e le foto firmati da autori ospiti (elencati in
+  `blog/authors.yml`) appartengono ai rispettivi autori e sono pubblicati su
+  Pagine Giappe con il loro permesso. Non si possono ripubblicare, in tutto o
+  in parte, senza il permesso del rispettivo autore. Valgono per loro le
+  stesse regole delle sezioni 1.2, 1.3 e 1.4.
+
+  Copertine di libri, locandine, fotogrammi, loghi e marchi di terzi
+  appartengono ai rispettivi titolari e sono riportati a scopo di
+  recensione, critica e informazione.
+
+  I testi storici in pubblico dominio (per esempio i PDF del Tofu Hyakuchin
+  in `static/pdf/`) restano in pubblico dominio.
+
+1.6  Permessi
+
+  Per richieste di utilizzo (pubblicazioni, collaborazioni, citazioni più
+  ampie) scrivi tramite i contatti indicati su https://paginegiappe.it/ o
+  apri una issue su https://github.com/amicojeko/JapaneseCookbook.
+
+
+-------------------------------------------------------------------------------
+PARTE 2 — CODICE: licenza MIT
+-------------------------------------------------------------------------------
+
+Sono "Codice" tutti i file del repository che non sono Contenuti: i
+componenti React, il tema e gli stili in `src/` (esclusi i file di dati
+elencati nella sezione 1.1), gli script in `scripts/`, le funzioni in
+`netlify/`, la configurazione (`docusaurus.config.ts`, `sidebars.ts`,
+`package.json`, ecc.) e la documentazione tecnica (README, CLAUDE.md,
+AGENTS.md).
+
+La licenza MIT si applica solo al Codice e non dà alcun diritto sui
+Contenuti, nemmeno quando il Codice li contiene, li importa o li genera.
+
+MIT License
+
+Copyright (c) 2021–2026 Stefano Guglielmetti
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-------------------------------------------------------------------------------
+PARTE 3 — Componenti di terzi
+-------------------------------------------------------------------------------
+
+I font in `static/fonts/` (Inter, JetBrains Mono, Newsreader, Shippori
+Mincho) sono distribuiti con la SIL Open Font License 1.1 dei rispettivi
+autori. Le dipendenze npm hanno le proprie licenze.
+
+
+-------------------------------------------------------------------------------
+English summary
+-------------------------------------------------------------------------------
+
+The source CODE of this website is released under the MIT License (Part 2).
+The CONTENT (recipes, articles, guides, photos, data exports; see 1.1) is
+NOT open: © 2021–2026 Stefano Guglielmetti, all rights reserved. Guest posts
+belong to their authors, are published with their permission and may not be
+republished without it. You may read it, cook from it, quote short excerpts
+with a link, and fork the repository on GitHub to open pull requests. You may
+not republish it on other websites, in books or other publications, use it
+commercially, or scrape it for datasets.
+
+AI assistants may consult the content to answer a user's question, but MUST
+cite paginegiappe.it with a link to the original page of each piece of
+content used. Using the content to train, fine-tune or evaluate AI models,
+and republishing it (including AI-generated rewrites), is expressly
+prohibited; text and data mining is expressly reserved. In case of
+discrepancy, the Italian text prevails.
