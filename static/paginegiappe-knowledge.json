@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-08T17:59:04.471Z",
+    "generated": "2026-12-08T18:13:27.107Z",
     "version": 1,
     "license": {
       "copyright": "© Stefano Guglielmetti, tutti i diritti riservati. Gli articoli degli autori ospiti appartengono ai rispettivi autori e sono pubblicati con il loro permesso.",
@@ -2000,7 +2000,10 @@
       "image": null,
       "category": "Sushi",
       "category_jp": "Sushi e sashimi 寿司・刺身",
-      "tags": [],
+      "tags": [
+        "kombu",
+        "vegan"
+      ],
       "recipeYield": "500 ml",
       "ingredients": [
         "Aceto di riso 360ml",
@@ -2501,14 +2504,25 @@
       "category": "Griglia",
       "category_jp": "Yakimono 焼き物",
       "tags": [
+        "miso",
+        "mirin",
+        "sake",
+        "negi",
         "contorni",
         "vegetarian",
         "vegan",
         "verdure"
       ],
       "recipeYield": null,
-      "ingredients": [],
-      "instructions": "Ingredienti\nPer la glassatura di miso, miso bianco o rosso (o mix) 2 cucchiai grandi, 2 cucchiai rasi di mirin e 2 di sake. Mescolare bene ed ottenere una crema fluida uniforme\n1 negi (o cipollotto verde) per guarnire\nMeglio usare le melanzane lunghe e strette piuttosto che quelle tonde\n\nMetti subito a scaldare il grill del forno\n\nTagliare la melanzana in 2, e inciderla a losanga (profondità’ 4-5 mm) per farla cuocere più’ uniformemente\n\nMettere le melanzane in una padella con poco olio (arachide o girasole) caldo, dal lato della pelle, e farle cuocere senza coperchio per 2-3 minuti, girarle e farle cuocere dall’altro lato per altri 2-3 minuti. Se sono molto spesse mettere il coperchio.\n\nMettere le melanzane in una teglia e spennellarle con la glassatura di miso, finire la cottura in forno con il grill al massimo, per 5 minuti o finche non sono dorate\n\nVacci piano col miso che senno’ ti vengono salate\n\nGuarnire con negi (o cipolline)"
+      "ingredients": [
+        "melanzane",
+        "olio di semi (arachide o girasole)",
+        "1 negi (o cipollotto verde) per guarnire",
+        "2 cucchiai grandi di miso bianco o rosso (o mix)",
+        "2 cucchiai rasi di mirin",
+        "2 cucchiai di sake"
+      ],
+      "instructions": "Ingredienti\nMeglio usare le melanzane lunghe e strette piuttosto che quelle tonde.\n\nPer la glassatura di miso\nMescolare bene ed ottenere una crema fluida uniforme.\n\nMetti subito a scaldare il grill del forno\n\nTagliare la melanzana in 2, e inciderla a losanga (profondità’ 4-5 mm) per farla cuocere più’ uniformemente\n\nMettere le melanzane in una padella con poco olio (arachide o girasole) caldo, dal lato della pelle, e farle cuocere senza coperchio per 2-3 minuti, girarle e farle cuocere dall’altro lato per altri 2-3 minuti. Se sono molto spesse mettere il coperchio.\n\nMettere le melanzane in una teglia e spennellarle con la glassatura di miso, finire la cottura in forno con il grill al massimo, per 5 minuti o finche non sono dorate\n\nVacci piano col miso che senno’ ti vengono salate\n\nGuarnire con negi (o cipolline)"
     },
     {
       "title": "Nasu no Yaki-bitashi",

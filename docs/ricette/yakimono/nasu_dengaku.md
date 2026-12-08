@@ -7,7 +7,18 @@ sidebar_custom_props:
 description: "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice."
 slug: /ricette/nasu_dengaku
 image: /img/ricette/nasudengaku.jpg
+ingredients:
+- Melanzane
+- Olio di semi
+- Miso
+- Mirin
+- Sake
+- Negi
 tags:
+- miso
+- mirin
+- sake
+- negi
 - contorni
 - vegetarian
 - vegan
@@ -17,11 +28,19 @@ tags:
 
 ## Ingredienti
 
-Per la glassatura di miso, miso bianco o rosso (o mix) 2 cucchiai grandi, 2 cucchiai rasi di [mirin](/ingredienti/mirin) e 2 di [sake](/ingredienti/sake). Mescolare bene ed ottenere una crema fluida uniforme
+- melanzane
+- olio di semi (arachide o girasole)
+- 1 [negi](/ingredienti/negi) (o cipollotto verde) per guarnire
 
-1 [negi](/ingredienti/negi) (o cipollotto verde) per guarnire
+Meglio usare le melanzane lunghe e strette piuttosto che quelle tonde.
 
-Meglio usare le melanzane lunghe e strette piuttosto che quelle tonde
+### Per la glassatura di miso
+
+- 2 cucchiai grandi di [miso](/ingredienti/miso) bianco o rosso (o mix)
+- 2 cucchiai rasi di [mirin](/ingredienti/mirin)
+- 2 cucchiai di [sake](/ingredienti/sake)
+
+Mescolare bene ed ottenere una crema fluida uniforme.
 
 ## Preparazione
 

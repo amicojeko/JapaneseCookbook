@@ -6,6 +6,14 @@ sidebar_custom_props:
   subtitle: Il condimento per il riso per il sushi
 description: "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero."
 slug: /ricette/sushisu
+ingredients:
+- Aceto di riso
+- Zucchero
+- Sale
+- Alga Kombu
+tags:
+- kombu
+- vegan
 ---
 ## Ingredienti
 
