@@ -32,7 +32,9 @@ tags:
 - olio di semi (arachide o girasole)
 - 1 [negi](/ingredienti/negi) (o cipollotto verde) per guarnire
 
+:::tip
 Meglio usare le melanzane lunghe e strette piuttosto che quelle tonde.
+:::
 
 ### Per la glassatura di miso
 
