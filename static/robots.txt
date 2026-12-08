@@ -1,4 +1,32 @@
+# Pagine Giappe — i contenuti sono © Stefano Guglielmetti, tutti i diritti riservati.
+# Licenza: https://github.com/amicojeko/JapaneseCookbook/blob/main/LICENSE
+#
+# Motori di ricerca e assistenti AI che consultano il sito per rispondere a un
+# utente sono benvenuti, a patto di citare la fonte con il link alla pagina.
+# L'estrazione di testo e dati (text and data mining) è riservata
+# (art. 70-quater L. 633/1941, art. 4 Direttiva UE 2019/790): i crawler che
+# raccolgono contenuti per addestrare modelli di AI non sono autorizzati.
+# Vedi anche /.well-known/tdmrep.json e /llms.txt.
+
 User-agent: *
 Allow: /
+
+# Crawler di addestramento AI
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: img2dataset
+Disallow: /
+
 Sitemap: https://paginegiappe.it/sitemap.xml
 # Algolia-Crawler-Verif: F13DE14DB6B06763

@@ -104,7 +104,18 @@ export default function Footer(): React.ReactElement {
       </div>
 
       <div className={styles.copy}>
-        <span>© {year} Stefano Guglielmetti · Built with Docusaurus</span>
+        <span>
+          © 2021–{year} Stefano Guglielmetti e autori ospiti · Testi e foto:
+          tutti i diritti riservati ·{' '}
+          <a
+            href="https://github.com/amicojeko/JapaneseCookbook/blob/main/LICENSE"
+            target="_blank"
+            rel="noopener noreferrer license"
+          >
+            Licenza
+          </a>{' '}
+          · Built with Docusaurus
+        </span>
         <span>made with ❤️ in Italia</span>
       </div>
     </footer>

@@ -91,6 +91,12 @@ const config: Config = {
         crossorigin: 'anonymous',
       },
     },
+    // TDM Reservation Protocol: text and data mining riservato (see LICENSE).
+    // Also sent as an HTTP header (netlify.toml) and in /.well-known/tdmrep.json.
+    {
+      tagName: 'meta',
+      attributes: {name: 'tdm-reservation', content: '1'},
+    },
   ],
 
   presets: [
