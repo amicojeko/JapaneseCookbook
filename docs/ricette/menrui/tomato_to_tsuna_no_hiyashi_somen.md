@@ -19,6 +19,7 @@ tags:
 - shiso
 - kombu
 - estivo
+- primi
 recipeYield: 1 persona
 ---
 

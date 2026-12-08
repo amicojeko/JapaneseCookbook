@@ -23,6 +23,7 @@ tags:
 - primaverile
 - carne
 - verdure
+- secondi
 ---
 
 <ImageComponent />

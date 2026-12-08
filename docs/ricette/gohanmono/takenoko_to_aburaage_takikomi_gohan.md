@@ -23,6 +23,7 @@ tags:
 - negi
 - primaverile
 - verdure
+- primi
 ---
 
 import ImageComponent from '@site/src/components/ImageComponent';

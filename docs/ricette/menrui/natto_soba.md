@@ -20,6 +20,7 @@ tags:
   - nori
   - soba
   - estivo
+  - primi
 recipeYield: 2 persone
 ---
 ## Ingredienti

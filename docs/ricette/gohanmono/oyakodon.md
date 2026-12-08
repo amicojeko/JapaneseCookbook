@@ -23,6 +23,7 @@ tags:
   - sake
   - pollo
   - uova
+  - primi
 recipeYield: 1 persona
 ---
 <ImageComponent />

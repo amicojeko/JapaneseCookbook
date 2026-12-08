@@ -22,6 +22,7 @@ tags:
 - sesame_oil
 - negi
 - manzo
+- primi
 recipeYield: 1 persona
 ---
 

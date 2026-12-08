@@ -56,6 +56,7 @@ function walk(dir, { includeIndex = false } = {}) {
   const files = [];
   if (!fs.existsSync(dir)) return files;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith('_')) continue; // partial MDX (es. _gruppi.mdx), come fa Docusaurus
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       files.push(...walk(full, { includeIndex }));

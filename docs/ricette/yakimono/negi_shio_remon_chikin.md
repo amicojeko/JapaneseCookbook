@@ -20,6 +20,7 @@ tags:
   - negi
   - limone
   - sake
+  - secondi
 recipeYield: 1-2 persone
 ---
 Chi l'ha detto che la cucina giapponese è complicata? Questa ricetta estiva, conosciuta come Negi Shio Remon Chikin, è l'esempio perfetto di come si possa creare un piatto incredibilmente saporito con pochi ingredienti e una semplice cottura in padella. Ideale per le giornate calde, abbina la croccantezza della carne a un condimento fresco e agrumato a base di cipollotto e limone.

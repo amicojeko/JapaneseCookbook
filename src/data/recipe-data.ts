@@ -58,7 +58,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "GSGDzrBpbUQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-03-15T20:04:18+01:00"
   },
   "ricette/aemono/burokkori_no_okaka-ae": {
     "docId": "ricette/aemono/burokkori_no_okaka-ae",
@@ -87,7 +87,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "gCil7EuAVMU"
     ],
-    "datePublished": null
+    "datePublished": "2026-03-03T08:21:17+01:00"
   },
   "ricette/aemono/chuka_tataki_kyuri": {
     "docId": "ricette/aemono/chuka_tataki_kyuri",
@@ -117,7 +117,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "R5SFTwKcVTU"
     ],
-    "datePublished": null
+    "datePublished": "2026-07-10T15:49:56+02:00"
   },
   "ricette/aemono/hiyayakko": {
     "docId": "ricette/aemono/hiyayakko",
@@ -146,7 +146,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "LkaGIe4oocQ"
     ],
-    "datePublished": null
+    "datePublished": "2025-02-15T15:15:08+01:00"
   },
   "ricette/aemono/horenso_no_ohitashi": {
     "docId": "ricette/aemono/horenso_no_ohitashi",
@@ -170,7 +170,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2026-01-01T20:10:53+01:00"
   },
   "ricette/aemono/mugen_piiman": {
     "docId": "ricette/aemono/mugen_piiman",
@@ -205,7 +205,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "ulksO-vcJdA"
     ],
-    "datePublished": null
+    "datePublished": "2026-08-03T16:57:46+02:00"
   },
   "ricette/aemono/nama_harumaki": {
     "docId": "ricette/aemono/nama_harumaki",
@@ -235,7 +235,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "Ls_tcuHzqkQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-03-26T20:17:13+01:00"
   },
   "ricette/aemono/okura_no_shoga-joyu_ae": {
     "docId": "ricette/aemono/okura_no_shoga-joyu_ae",
@@ -264,7 +264,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "7STd-nEVRLg"
     ],
-    "datePublished": null
+    "datePublished": "2026-09-26T18:54:25+02:00"
   },
   "ricette/aemono/potetosarada": {
     "docId": "ricette/aemono/potetosarada",
@@ -298,7 +298,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Mettere a bollire le patate. Tagliare il cetriolo e la cipolla sottilissimi, metterli in uno scolapasta con un po' di sale e metterci sopra un canovaccio con un peso. Far drenare per 15-20 minuti. Dopo, eliminare il sale in eccesso (anche con una sciaquata veloce) e strizzare bene con un canovaccio (mi raccomando bene) Sbollentare le carota sbucciate per qualche minuto, poi tagliarle a fettine o cubetti (come prederite) Una volta che le patate sono pronte, sbucciarle senza scottarsi, metterle in una terrina e schiacciarle con una forchetta come per fare il pure', lasciando dei pezzetti per avere una consistenza piu' varia (aho poi a me piacciono cosi poi voi fate come vi pare) Aggiungere cetriolo, cipolla, carota, la maionese, il mirin e l'aceto di riso, lo zucchero, il sale e il pepe e mescolare. I condimenti finali vanno un po' a piacere, soprattutto per quanto riguarda lo zucchero.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2021-08-04T12:25:47+02:00"
   },
   "ricette/aemono/sunomono": {
     "docId": "ricette/aemono/sunomono",
@@ -330,7 +330,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-09-03T20:09:44+02:00"
   },
   "ricette/aemono/tofu_natto_kimchi_ponzu": {
     "docId": "ricette/aemono/tofu_natto_kimchi_ponzu",
@@ -358,7 +358,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "Z123fdzaRXU"
     ],
-    "datePublished": null
+    "datePublished": "2026-07-13T12:48:06+02:00"
   },
   "ricette/aemono/yamitsuki_kyabesu": {
     "docId": "ricette/aemono/yamitsuki_kyabesu",
@@ -385,7 +385,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Prendere un contenitore di plastica con coperchio. Tagliare il cavolo cappuccio a quadratoni grossolani, senza essere troppo precisi, e separare le foglie con le mani. Mettere il cavolo tagliato nel contenitore. Aggiungere direttamente sul cavolo un cucchiaio di olio di sesamo, il brodo granulare, il sale e una generosa manciata di semi di sesamo. Chiudere il contenitore con il suo coperchio. Adesso arriva la parte divertente: shakerare fortissimo per qualche secondo, in modo da distribuire uniformemente il condimento e ammorbidire leggermente il cavolo. Aprire, trasferire in una ciotola e servire subito. È già pronta.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-10-01T15:36:23+02:00"
   },
   "ricette/agemono/chicken_nanban": {
     "docId": "ricette/agemono/chicken_nanban",
@@ -399,7 +399,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "kewpie",
       "pollo",
-      "yoshoku"
+      "yoshoku",
+      "secondi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -461,7 +462,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "kewpie",
       "sake",
       "pollo",
-      "antipasti"
+      "antipasti",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -501,7 +503,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "Dwru1wxbBek"
     ],
-    "datePublished": null
+    "datePublished": "2026-05-18T12:11:41+02:00"
   },
   "ricette/gohanmono/gyudon": {
     "docId": "ricette/gohanmono/gyudon",
@@ -516,7 +518,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "rice",
       "sake",
-      "manzo"
+      "manzo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -534,7 +537,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "KYZHouOLnr4"
     ],
-    "datePublished": null
+    "datePublished": "2024-05-01T10:21:45+02:00"
   },
   "ricette/gohanmono/hamburger_don": {
     "docId": "ricette/gohanmono/hamburger_don",
@@ -548,7 +551,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "rice",
       "carne",
       "uova",
-      "yoshoku"
+      "yoshoku",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -563,7 +567,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "SJweMEALMks"
     ],
-    "datePublished": null
+    "datePublished": "2025-10-30T12:42:13+01:00"
   },
   "ricette/gohanmono/nira_shio_kombu_onigiri": {
     "docId": "ricette/gohanmono/nira_shio_kombu_onigiri",
@@ -597,7 +601,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "wEFtXLWRuTQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-04-27T08:56:46+02:00"
   },
   "ricette/gohanmono/onigiri": {
     "docId": "ricette/gohanmono/onigiri",
@@ -624,7 +628,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "okzY1FVMwDg"
     ],
-    "datePublished": null
+    "datePublished": "2021-05-23T18:10:27+02:00"
   },
   "ricette/gohanmono/onigiri_kimchi_asiago": {
     "docId": "ricette/gohanmono/onigiri_kimchi_asiago",
@@ -650,7 +654,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "KNOLKWzaFMs"
     ],
-    "datePublished": null
+    "datePublished": "2026-04-01T19:49:18+02:00"
   },
   "ricette/gohanmono/onigiri_sakura_ebi": {
     "docId": "ricette/gohanmono/onigiri_sakura_ebi",
@@ -681,7 +685,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "3kV_q6itqko"
     ],
-    "datePublished": null
+    "datePublished": "2026-07-02T19:26:45+02:00"
   },
   "ricette/gohanmono/oyakodon": {
     "docId": "ricette/gohanmono/oyakodon",
@@ -697,7 +701,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "rice",
       "sake",
       "pollo",
-      "uova"
+      "uova",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -714,7 +719,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "L'Oyakodon va fatto su una padellina monoporzione, perche' poi lo fai scivolare tutto direttamente sulla ciotola di riso (caldo) Taglia la cipolla a fettine secondo la lunghezza della cipolla, il pollo a cubetti, e le cipolline a rondelle o losanghe. Rompi le uova in una ciotolina, e mescolale delicatamente (senza sbatterle) con le bacchette. Marina il pollo nel sake per 20 minuti. Asciuga bene il pollo e fallo rosolare a fuoco basso girandolo una sola volta quando si e' dorato. Quando e' dorato da entrambi i lati, toglierlo dalla padellina e metterlo da parte. Versa il dashi, il mirin e la salsa di soia nel pentolino, accendi il fuoco, aggiungi le cipolle e fai sobollire a fuoco medio-basso per 4 minuti. A questo punto abbassa la fiamma, e aggiungi il pollo. Fai sobollire per altri 2 minuti, fin quando il pollo non e' completamente cotto e il brodo non si e' ristretto un po'. Alza il fuoco a medio, versa delicatamente 2/3 dell'uovo cercando di coprire tutto. Mischia il resto dell'uovo alle cipolline e mettilo da parte. Fai andare 30-40 secondi a fuoco medio, poi abbassa la fiamma e cuoci un altro minuto, il brodo non si deve essere asciugato. Mischia molto delicatamente, e versa il restante uovo con le cipolline. A questo punto, spegni pure la fiamma e fai cuocere con il calore residuo per un altro minuto. La ricetta originale (come piace a me) prevede che l'uovo resti mezzo crudo e bello bavoso. Trasferisci il contenuto del pentolino direttamente sul riso facendocelo scivolare sopra. Servire caldo.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2021-10-12T12:10:43+02:00"
   },
   "ricette/gohanmono/soborodon": {
     "docId": "ricette/gohanmono/soborodon",
@@ -731,7 +736,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "rice",
       "sake",
       "pollo",
-      "uova"
+      "uova",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -750,7 +756,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "K7zTH4QJgds"
     ],
-    "datePublished": null
+    "datePublished": "2026-03-20T08:32:38+01:00"
   },
   "ricette/gohanmono/takenoko_gohan": {
     "docId": "ricette/gohanmono/takenoko_gohan",
@@ -766,7 +772,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "rice",
       "shoyu",
       "primaverile",
-      "verdure"
+      "verdure",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -777,7 +784,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2026-01-01T16:54:52+01:00"
   },
   "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan": {
     "docId": "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan",
@@ -795,7 +802,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "sake",
       "negi",
       "primaverile",
-      "verdure"
+      "verdure",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -813,7 +821,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "2_bqX5GQij0"
     ],
-    "datePublished": null
+    "datePublished": "2026-04-14T15:33:39+02:00"
   },
   "ricette/gohanmono/takikomi_gohan": {
     "docId": "ricette/gohanmono/takikomi_gohan",
@@ -826,7 +834,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeKeywords": [
       "mirin",
       "rice",
-      "shiitake"
+      "shiitake",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -841,7 +850,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Quando lavi il riso poi lascialo a bagno una mezz’ora e poi un quarto d’ora ad asciugare: assorbira’ meglio il condimento Metti gli shiitake a mollo nel dashi tiepido, dopo mezz’ora filtra il tutto, otterrai lo shiitake dashi. Nella risiera metti il riso, il sale (non te lo scordare, molto poco ma ci vuole) la soia e il mirin, lo shiitake dashi (deve essere della stessa quantita’ in volume del riso) e mischia bene, fai depositare il riso e poi sopra metti, a strati, gli ingredienti, dal più duro al piu’ morbido. Accendi la risiera e non toccare, gira solo quando ha finito, e vedrai che ti mangi.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2021-12-09T14:08:28+01:00"
   },
   "ricette/itamemono/kinpira_di_daikon_e_carote": {
     "docId": "ricette/itamemono/kinpira_di_daikon_e_carote",
@@ -877,7 +886,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "yO20Egoclpw"
     ],
-    "datePublished": null
+    "datePublished": "2026-06-21T22:45:09+02:00"
   },
   "ricette/itamemono/kinpira_gobo": {
     "docId": "ricette/itamemono/kinpira_gobo",
@@ -912,7 +921,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "YX9zj6b2YR0"
     ],
-    "datePublished": null
+    "datePublished": "2026-09-21T14:56:29+02:00"
   },
   "ricette/itamemono/mugen_oba_nasu": {
     "docId": "ricette/itamemono/mugen_oba_nasu",
@@ -936,7 +945,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "In una ciotola capiente, unire tutti gli ingredienti per la salsa: salsa di soia, aceto, zucchero, brodo granulare, aglio, zenzero e semi di sesamo. Mescolare bene e mettere da parte. Rimuovere il gambo dalle foglie di shiso e tagliarle a julienne. Tagliare le melanzane: rimuovere il picciolo, dividerle a metà per il lungo e poi tagliare ogni metà in 3 o 4 spicchi a forma di ventaglio. Immergere gli spicchi in acqua per 5-10 minuti per eliminare l'amaro, quindi scolarli e asciugarli molto bene. Mettere le melanzane asciutte in una padella, aggiungere l'olio e mescolare per ungerle uniformemente. Cuocere a fuoco medio, prima dal lato della buccia e poi su tutti i lati, finché non saranno tenere e ben dorate. Trasferire le melanzane ancora calde direttamente nella ciotola con la salsa. Aggiungere la maggior parte dello shiso (tenendone un po' da parte per la guarnizione) e mescolare bene il tutto. Impiattare subito e guarnire con lo shiso rimasto.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-10-27T22:43:02+01:00"
   },
   "ricette/itamemono/nasu_niku_miso": {
     "docId": "ricette/itamemono/nasu_niku_miso",
@@ -955,7 +964,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "sake",
       "carne",
-      "verdure"
+      "verdure",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -974,7 +984,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "oMWKn_h63x4"
     ],
-    "datePublished": null
+    "datePublished": "2026-07-30T18:00:47+02:00"
   },
   "ricette/itamemono/shiitake_no_miso_itame": {
     "docId": "ricette/itamemono/shiitake_no_miso_itame",
@@ -1008,7 +1018,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "bvqFXW57a9E"
     ],
-    "datePublished": null
+    "datePublished": "2026-11-30T17:52:13+01:00"
   },
   "ricette/itamemono/takenoko_niku_miso": {
     "docId": "ricette/itamemono/takenoko_niku_miso",
@@ -1025,7 +1035,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "negi",
       "primaverile",
       "carne",
-      "verdure"
+      "verdure",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1043,7 +1054,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "0CdyqA8cCfQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-06-08T12:56:37+02:00"
   },
   "ricette/menrui/bukkake_udon": {
     "docId": "ricette/menrui/bukkake_udon",
@@ -1056,7 +1067,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeKeywords": [
       "udon",
       "daikon",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1087,7 +1099,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "sake",
       "shiso",
       "estivo",
-      "pollo"
+      "pollo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
@@ -1110,7 +1123,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "negi",
       "nori",
       "soba",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -1139,7 +1153,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "tsuyu",
       "sesame_oil",
       "negi",
-      "manzo"
+      "manzo",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -1171,7 +1186,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "somen",
       "tororo",
       "nagaimo",
-      "ponzu"
+      "ponzu",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1204,7 +1220,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "dashi",
       "potato_starch",
       "negi",
-      "uova"
+      "uova",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [],
@@ -1227,7 +1244,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "shoyu",
       "limone",
       "somen",
-      "vegan"
+      "vegan",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -1260,7 +1278,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "tsuyu",
       "shiso",
       "kombu",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -1287,7 +1306,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "permalink": "/ricette/tori_dashi_no_nyumen/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
-      "pollo"
+      "pollo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -1322,7 +1342,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "shiso",
       "negi",
       "shoyu",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1351,7 +1372,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "udon",
       "katsuobushi",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1375,7 +1397,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
-      "vegan"
+      "vegan",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
@@ -1396,7 +1419,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "katsuobushi",
       "beni_shoga",
-      "maiale"
+      "maiale",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1430,7 +1454,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "aonori",
       "katsuobushi",
       "shiitake",
-      "maiale"
+      "maiale",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1460,7 +1485,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "daikon",
       "kizami_nori",
       "nori",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -1484,7 +1510,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "udon",
       "estivo",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -1528,7 +1555,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "koIokEwbbMQ"
     ],
-    "datePublished": null
+    "datePublished": "2025-10-27T22:43:02+01:00"
   },
   "ricette/mushimono/hiyashi_nasu": {
     "docId": "ricette/mushimono/hiyashi_nasu",
@@ -1553,7 +1580,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Sbucciare completamente la melanzana con un pelapatate. Avvolgerla poi molto stretta in un foglio di carta da cucina. Passare la melanzana avvolta sotto l'acqua corrente, bagnando uniformemente la carta. Strizzarla bene per eliminare l'acqua in eccesso. Avvolgere nuovamente il tutto, ben stretto, con della pellicola per alimenti adatta al microonde. Cuocere la melanzana nel microonde per 3 minuti alla massima potenza. Questo metodo è una scorciatoia per la classica cottura al vapore. Appena finita la cottura, scartare immediatamente la melanzana dalla pellicola e dalla carta. Lasciarla raffreddare prima a temperatura ambiente, poi metterla in un contenitore e trasferirla in frigorifero finché non sarà completamente fredda. Prendere la melanzana fredda dal frigo e tagliarla a fette o a tocchetti. Disporla su un piattino. Guarnire con le cipolline affettate finemente, condire con un po' di salsa di soia e completare con una generosa manciata di katsuobushi. Provate assolutamente a rifarlo perché è veramente buono, buono, buono. Itadakimasu!",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-08-04T10:18:26+02:00"
   },
   "ricette/mushimono/sudako_negi_vapore": {
     "docId": "ricette/mushimono/sudako_negi_vapore",
@@ -1578,7 +1605,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Metti i moscardini in una ciotola di terracotta (o una ciotola capiente). Aggiungi abbondante sale e massaggiali con cura ed energia. Fallo finché non ti sembra di star esagerando: quella è la quantità giusta di frizione. Sciacquali molto bene sotto l'acqua corrente per rimuovere tutto il sale e le impurità. Porta a bollore una pentola d'acqua e aggiungi sale. Immergi i moscardini tenendoli per la testa e bagnando prima solo le punte dei tentacoli ripetutamente (\"choi choi\"). Facendo così, i tentacoli si arricceranno verso l'esterno e prenderanno una bella forma una volta cotti. Quando la testa diventa dura e compatta al tatto, sono pronti. Scolali. Prendi il negi e taglialo diagonalmente a pezzi grossolani. Mettili in un cestello per la cottura al vapore e cuocili finché non diventano teneri e dolci. Nel frattempo prepara la salsa: in un pentolino metti un cucchiaio di zucchero e il doppio della quantità di aceto. Scalda leggermente solo per far sciogliere lo zucchero. Lascia raffreddare e aggiungi una piccolissima quantità di shoyu. Taglia i moscardini bolliti a pezzi facili da mangiare (la tecnica di taglio dipende dai gusti). Impiattamento: disponi il negi cotto al vapore sul fondo del piatto, spargi sopra i pezzi di moscardino. Condisci versando la salsa agrodolce (amazu) e completa con una spolverata di pepe nero. Itadakimasu!",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-12-14T11:29:36+01:00"
   },
   "ricette/nimono/chikuzenni": {
     "docId": "ricette/nimono/chikuzenni",
@@ -1698,7 +1725,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "negi",
       "sake",
       "invernale",
-      "maiale"
+      "maiale",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -1727,7 +1755,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeKeywords": [
       "mirin",
       "invernale",
-      "manzo"
+      "manzo",
+      "secondi"
     ],
     "recipeYield": "4 persone",
     "recipeIngredient": [
@@ -1766,7 +1795,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "5G_gZjRIQqg"
     ],
-    "datePublished": null
+    "datePublished": "2026-12-07T18:34:08+01:00"
   },
   "ricette/okashi/oshiruko": {
     "docId": "ricette/okashi/oshiruko",
@@ -1779,7 +1808,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeKeywords": [
       "azuki",
       "mochi",
-      "vegan"
+      "vegan",
+      "dolci"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
@@ -1787,7 +1817,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "0Mcg9AhAKbQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-05-21T14:55:29+02:00"
   },
   "ricette/okashi/warabi_mochi": {
     "docId": "ricette/okashi/warabi_mochi",
@@ -1800,13 +1830,14 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeKeywords": [
       "wagashi",
       "potato_starch",
-      "vegan"
+      "vegan",
+      "dolci"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
     "instructionsText": "Versate tutti gli ingredienti direttamente in una padella e mescolate per sciogliere eventuali grumi. Accendete il fuoco e, a fuoco basso, fate addensare lentamente mescolando costantemente. Quando diventa denso e inizia a solidificarsi, spegnete il fuoco e continuate a mescolare per circa 30 secondi. Preparate una ciotola con acqua e ghiaccio e trasferiteci dentro il composto. Aspettate che si raffreddi per poterlo toccare senza scottarvi. Da dentro l'acqua staccate i mochi della dimensione che preferite con le mani e riponeteli in un vassoio o piatto. Fateli raffreddare in frigo per almeno 10 minuti. Spolverateli con del kinako o del matcha, versateci sopra abbondante kuromitsu o sciroppo d'acero e gustateli freddi in una calda giornata estiva. — Aki",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2026-07-24T17:48:00+02:00"
   },
   "ricette/preparazioni_di_base/brodi/dashi": {
     "docId": "ricette/preparazioni_di_base/brodi/dashi",
@@ -2187,7 +2218,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "ESa_qRjoKsI"
     ],
-    "datePublished": null
+    "datePublished": "2025-10-27T22:43:02+01:00"
   },
   "ricette/shirumono/osuimono": {
     "docId": "ricette/shirumono/osuimono",
@@ -2213,7 +2244,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Tagliare il daikon a spicchietti e la carotina a mezze lune. Affettare la cipollina, separando la parte bianca (che andrà in cottura) da quella verde (che terremo da parte per guarnire). Mettere a scaldare il dashi vegano in una pentola. Mi raccomando, aggiungere subito il sale, non ve lo dimenticate! Appena il dashi bolle, buttare dentro tutte le verdurine tagliate: daikon, carota e la parte bianca della cipollina. Chiudere con il coperchio e cuocere per circa 10 minuti. La zuppa sarà pronta quando il daikon diventerà traslucido e stupendo. Servire la zuppa ben calda in una ciotola, guarnire con la parte verde della cipollina e completare con un filo d'olio di sesamo.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-09-03T20:16:10+02:00"
   },
   "ricette/shirumono/renkon_no_misoshiru": {
     "docId": "ricette/shirumono/renkon_no_misoshiru",
@@ -2235,7 +2266,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "0cFg1HvIVDE"
     ],
-    "datePublished": null
+    "datePublished": "2026-10-12T09:31:33+02:00"
   },
   "ricette/shirumono/supu_gyoza": {
     "docId": "ricette/shirumono/supu_gyoza",
@@ -2259,7 +2290,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "X80q1xm1eqU"
     ],
-    "datePublished": null
+    "datePublished": "2026-11-02T15:09:56+01:00"
   },
   "ricette/shirumono/tofu_and_eggs": {
     "docId": "ricette/shirumono/tofu_and_eggs",
@@ -2291,7 +2322,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Preparare il brodo di cottura mescolando in una ciotola il dashi, la salsa di soia, il mirin e lo zucchero. Tagliare le verdure: affettare le carote a julienne, tagliare le cipolline a tocchetti grossolani e affettare i funghi shiitake dopo aver rimosso il gambo. Tagliare il tofu a cubetti non troppo piccoli. Versare il brodo preparato in un pentolino e aggiungere subito i cubetti di tofu, facendo attenzione a non romperli. Coprire e scaldare a fuoco medio per circa 10 minuti, finché non inizia a bollire. Togliere delicatamente il tofu cotto dal pentolino e metterlo da parte in un piatto fondo. Versare tutte le verdure tagliate (carote, funghi e cipolline) nello stesso brodo di cottura, coprire e cuocere per circa 5 minuti. Nel frattempo, sbattere leggermente un uovo in una ciotolina. In un'altra piccola ciotola, sciogliere la fecola di patate con un paio di cucchiai d'acqua fredda. Trascorsi i 5 minuti, versare la fecola sciolta nel pentolino con le verdure e mescolare per addensare leggermente il brodo. Creare un vortice nel brodo e versare a filo l'uovo sbattuto per creare l'effetto \"stracciatella\". Versare le verdure e il brodo sopra il tofu messo da parte nel piatto. La ricetta è pronta, e daje!",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-10-01T15:17:03+02:00"
   },
   "ricette/shirumono/tonjiru": {
     "docId": "ricette/shirumono/tonjiru",
@@ -2332,7 +2363,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "StmMRRErSLQ"
     ],
-    "datePublished": null
+    "datePublished": "2025-02-15T15:15:08+01:00"
   },
   "ricette/shirumono/vegan-misoshiru": {
     "docId": "ricette/shirumono/vegan-misoshiru",
@@ -2357,7 +2388,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Mettere in ammollo una manciata di alghe wakame in acqua fredda per farle rinvenire. Tagliare il tofu a cubetti. Portare a bollore il dashi vegano in una pentola. Appena bolle, aggiungere il tofu a cubetti e le alghe wakame reidratate. Cuocere per un paio di minuti. In una ciotolina a parte (o in un mestolo), stemperare il miso con un po' di brodo caldo per scioglierlo bene. È importante farlo a fuoco spento per non rovinare i fermenti. Spegnere il fuoco sotto la pentola e versare il miso sciolto nella zuppa. Mescolare bene. Servire subito in una ciotola e guarnire con delle cipolline fresche tagliate sottili.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-09-05T10:46:48+02:00"
   },
   "ricette/shirumono/wakatake": {
     "docId": "ricette/shirumono/wakatake",
@@ -2387,7 +2418,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "0CdyqA8cCfQ"
     ],
-    "datePublished": null
+    "datePublished": "2026-06-08T12:56:57+02:00"
   },
   "ricette/shirumono/zuppa_di_miso_e_funghi": {
     "docId": "ricette/shirumono/zuppa_di_miso_e_funghi",
@@ -2415,7 +2446,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Questa ricetta si prepara in due fasi: la preparazione del dashi (giorno 1) e la cottura della zuppa (giorno 2).",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-11-16T17:49:50+01:00"
   },
   "ricette/tsukemono/daikon": {
     "docId": "ricette/tsukemono/daikon",
@@ -2550,7 +2581,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Per iniziare, prendi il mazzetto di funghi Enoki e rimuovi con un coltello la base del cespo (la parte con le radici), quindi taglia i funghi restanti in tre parti uguali. Trasferisci tutto in un pentolino e aggiungi direttamente a freddo i condimenti: la salsa di soia, il mirin, il sake e il cucchiaino di zucchero. Accendi il fornello e fai cuocere a fuoco medio per circa 5 minuti, mescolando di tanto in tanto; noterai che i funghi rilasceranno la loro acqua e si ammorbidiranno rapidamente. Quando la salsa di cottura si sarà leggermente ritirata e addensata, versa un cucchiaio di aceto di riso e lascia andare sul fuoco ancora per un paio di minuti per far amalgamare bene i sapori. A questo punto il Nametake è pronto: puoi servirlo immediatamente sopra una ciotola di riso fumante o trasferirlo in un barattolo per conservarlo in frigorifero.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-12-28T19:43:10+01:00"
   },
   "ricette/tsukemono/ninniku-no-misozuke": {
     "docId": "ricette/tsukemono/ninniku-no-misozuke",
@@ -2615,7 +2646,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "sesamo",
       "shiitake",
       "maiale",
-      "chuka"
+      "chuka",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2713,7 +2745,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeIngredient": [],
     "instructionsText": "Metti subito a scaldare il grill del forno Tagliare la melanzana in 2, e inciderla a losanga (profondità’ 4-5 mm) per farla cuocere più’ uniformemente Mettere le melanzane in una padella con poco olio (arachide o girasole) caldo, dal lato della pelle, e farle cuocere senza coperchio per 2-3 minuti, girarle e farle cuocere dall’altro lato per altri 2-3 minuti. Se sono molto spesse mettere il coperchio. Mettere le melanzane in una teglia e spennellarle con la glassatura di miso, finire la cottura in forno con il grill al massimo, per 5 minuti o finche non sono dorate Vacci piano col miso che senno’ ti vengono salate Guarnire con negi (o cipolline)",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2021-06-07T17:54:44+02:00"
   },
   "ricette/yakimono/nasu_no_yaki-bitashi": {
     "docId": "ricette/yakimono/nasu_no_yaki-bitashi",
@@ -2735,7 +2767,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeIngredient": [],
     "instructionsText": "Preparare il brodo di marinatura mescolando in una caraffa l'acqua, la salsa di soia, il mirin, lo zucchero, il dashi in polvere e lo zenzero grattugiato. Lavare e asciugare molto bene le melanzane. Rimuovere il picciolo e tagliarle a metà per il lungo. Con un coltello, incidere la superficie della buccia con tagli diagonali poco profondi, per favorire la cottura e l'assorbimento del sapore. Disporre le melanzane in una padella capiente. Spennellarle uniformemente su tutta la superficie (prima la buccia, poi la polpa) con i due cucchiai di olio. Cuocere a fuoco medio con la buccia rivolta verso il basso per circa 2-3 minuti. Girare le melanzane, abbassare la fiamma al minimo, coprire con un coperchio e cuocere lentamente finché la polpa non sarà tenera e ben dorata. Versare il brodo preparato direttamente nella padella sopra le melanzane. Alzare la fiamma a fuoco medio e portare a ebollizione. Appena il liquido bolle, spegnere immediatamente il fuoco. Trasferire con delicatezza le melanzane e tutto il loro brodo in un contenitore per alimenti. Lasciare raffreddare completamente a temperatura ambiente, dopodiché coprire e riporre in frigorifero a insaporire per almeno 3 ore. Servire le melanzane fredde, irrorandole con il loro brodo di marinatura e guarnendo a piacere con foglie di shiso tritate o katsuobushi.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-10-27T22:43:02+01:00"
   },
   "ricette/yakimono/negi_shio_remon_chikin": {
     "docId": "ricette/yakimono/negi_shio_remon_chikin",
@@ -2750,7 +2782,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "estivo",
       "negi",
       "limone",
-      "sake"
+      "sake",
+      "secondi"
     ],
     "recipeYield": "1-2 persone",
     "recipeIngredient": [
@@ -2782,7 +2815,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "potato_starch",
       "sake",
-      "maiale"
+      "maiale",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2804,7 +2838,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "permalink": "/ricette/pollo_teriyaki/",
     "recipeCategory": "Griglia",
     "recipeKeywords": [
-      "pollo"
+      "pollo",
+      "secondi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -2830,7 +2865,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "recipeCategory": "Griglia",
     "recipeKeywords": [
       "sake",
-      "pesce"
+      "pesce",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2844,7 +2880,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Condire il salmone con sale e pepe nero appena macinato, poi passarlo leggermente nella farina bianca. Scaldare l'olio da cucina o il burro in una padella e cuocere il salmone per 3 minuti da un lato fino a doratura. Girare il salmone, aggiungere 1 cucchiaio di sake e coprire la padella per cuocere per altri 3 minuti. Rimuovere il coperchio, versare la salsa Teriyaki e cospargere il salmone con la salsa per ricoprirlo uniformemente.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2021-08-13T18:10:22+02:00"
   },
   "ricette/yakimono/unagi-di-melanzane": {
     "docId": "ricette/yakimono/unagi-di-melanzane",
@@ -2863,7 +2899,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "rice",
       "sake",
       "sesamo",
-      "verdure"
+      "verdure",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2880,7 +2917,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "instructionsText": "Sbucciare una striscia sì e una striscia no (come la divisa della Juve). Poi incartarla in un foglio di carta da cucina bagnato e strizzato, e poi nella pellicola per alimenti. Così avvolta, metterla in un microonde per 2-3 minuti alla massima potenza per accelerare la cottura. Scartarla e, con una forchetta, incidere dei solchi sulla polpa nel senso della lunghezza per imitare la consistenza di un'anguilla. Dopodiché, spennellarla con della fecola di patate, spennellando via l'eccesso. La salsa di cottura: In una ciotolina prepariamo la salsa mescolando sakè, mirin, salsa di soia e lo zucchero. In padella!: Metterla in una padella con un filo d'olio di semi e ripassarla a fuoco medio da ambo i lati, per farla diventare fuori croccantissima e dentro morbidissima. La glassatura: A questo punto, le concediamo un bel bagnetto versando la salsa di cottura direttamente in padella. A fuoco lentissimo, lasciamo che la salsa si riduca e glassi la melanzana. Ecco la trasformazione. Il gran finale: \"Sono un'anguilla, sono un'anguilla!\" gridava la nostra melanzana. E le fu preparato un letto di riso trionfale su cui fu dolcemente adagiata. Per guarnirla, come farle mancare dei semi di sesamo appena tostati e delle gloriose cipolline verdi? E la nostra melanzana è diventata un'anguilla.",
     "videoIds": [],
-    "datePublished": null
+    "datePublished": "2025-09-03T20:09:44+02:00"
   },
   "ricette/yakimono/yurin_butakoma": {
     "docId": "ricette/yakimono/yurin_butakoma",
@@ -2896,7 +2933,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "potato_starch",
       "negi",
       "maiale",
-      "chuka"
+      "chuka",
+      "secondi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [],
@@ -2930,7 +2968,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "udon",
       "daikon",
-      "estivo"
+      "estivo",
+      "primi"
     ]
   },
   {
@@ -2960,7 +2999,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "negi",
       "sake",
       "invernale",
-      "maiale"
+      "maiale",
+      "secondi"
     ]
   },
   {
@@ -2988,7 +3028,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "kewpie",
       "pollo",
-      "yoshoku"
+      "yoshoku",
+      "secondi"
     ]
   },
   {
@@ -3141,7 +3182,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "sesamo",
       "shiitake",
       "maiale",
-      "chuka"
+      "chuka",
+      "secondi"
     ]
   },
   {
@@ -3155,7 +3197,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "rice",
       "sake",
-      "manzo"
+      "manzo",
+      "primi"
     ]
   },
   {
@@ -3168,7 +3211,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "rice",
       "carne",
       "uova",
-      "yoshoku"
+      "yoshoku",
+      "primi"
     ]
   },
   {
@@ -3211,7 +3255,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "sake",
       "shiso",
       "estivo",
-      "pollo"
+      "pollo",
+      "primi"
     ]
   },
   {
@@ -3297,7 +3342,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "kewpie",
       "sake",
       "pollo",
-      "antipasti"
+      "antipasti",
+      "secondi"
     ]
   },
   {
@@ -3456,7 +3502,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "sake",
       "carne",
-      "verdure"
+      "verdure",
+      "secondi"
     ]
   },
   {
@@ -3487,7 +3534,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "negi",
       "nori",
       "soba",
-      "estivo"
+      "estivo",
+      "primi"
     ]
   },
   {
@@ -3501,7 +3549,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "estivo",
       "negi",
       "limone",
-      "sake"
+      "sake",
+      "secondi"
     ]
   },
   {
@@ -3516,7 +3565,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "tsuyu",
       "sesame_oil",
       "negi",
-      "manzo"
+      "manzo",
+      "primi"
     ]
   },
   {
@@ -3528,7 +3578,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "mirin",
       "invernale",
-      "manzo"
+      "manzo",
+      "secondi"
     ]
   },
   {
@@ -3630,7 +3681,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "azuki",
       "mochi",
-      "vegan"
+      "vegan",
+      "dolci"
     ]
   },
   {
@@ -3658,7 +3710,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "rice",
       "sake",
       "pollo",
-      "uova"
+      "uova",
+      "primi"
     ]
   },
   {
@@ -3668,7 +3721,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "permalink": "/ricette/pollo_teriyaki/",
     "categoryId": "yakimono",
     "tags": [
-      "pollo"
+      "pollo",
+      "secondi"
     ]
   },
   {
@@ -3727,7 +3781,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "categoryId": "yakimono",
     "tags": [
       "sake",
-      "pesce"
+      "pesce",
+      "secondi"
     ]
   },
   {
@@ -3848,7 +3903,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "potato_starch",
       "sake",
-      "maiale"
+      "maiale",
+      "secondi"
     ]
   },
   {
@@ -3876,7 +3932,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "rice",
       "sake",
       "pollo",
-      "uova"
+      "uova",
+      "primi"
     ]
   },
   {
@@ -3889,7 +3946,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "somen",
       "tororo",
       "nagaimo",
-      "ponzu"
+      "ponzu",
+      "primi"
     ]
   },
   {
@@ -3957,7 +4015,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "negi",
       "primaverile",
       "carne",
-      "verdure"
+      "verdure",
+      "secondi"
     ]
   },
   {
@@ -3972,7 +4031,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "rice",
       "shoyu",
       "primaverile",
-      "verdure"
+      "verdure",
+      "primi"
     ]
   },
   {
@@ -3989,7 +4049,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "sake",
       "negi",
       "primaverile",
-      "verdure"
+      "verdure",
+      "primi"
     ]
   },
   {
@@ -4001,7 +4062,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "mirin",
       "rice",
-      "shiitake"
+      "shiitake",
+      "primi"
     ]
   },
   {
@@ -4017,7 +4079,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "dashi",
       "potato_starch",
       "negi",
-      "uova"
+      "uova",
+      "primi"
     ]
   },
   {
@@ -4035,7 +4098,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "sake",
       "negi",
       "maiale",
-      "chuka"
+      "chuka",
+      "primi"
     ]
   },
   {
@@ -4063,7 +4127,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "shoyu",
       "limone",
       "somen",
-      "vegan"
+      "vegan",
+      "primi"
     ]
   },
   {
@@ -4077,7 +4142,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "tsuyu",
       "shiso",
       "kombu",
-      "estivo"
+      "estivo",
+      "primi"
     ]
   },
   {
@@ -4103,7 +4169,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "permalink": "/ricette/tori_dashi_no_nyumen/",
     "categoryId": "menrui",
     "tags": [
-      "pollo"
+      "pollo",
+      "primi"
     ]
   },
   {
@@ -4119,7 +4186,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "shiso",
       "negi",
       "shoyu",
-      "estivo"
+      "estivo",
+      "primi"
     ]
   },
   {
@@ -4132,7 +4200,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "udon",
       "katsuobushi",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ]
   },
   {
@@ -4143,7 +4212,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "categoryId": "menrui",
     "tags": [
       "udon",
-      "vegan"
+      "vegan",
+      "primi"
     ]
   },
   {
@@ -4161,7 +4231,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "rice",
       "sake",
       "sesamo",
-      "verdure"
+      "verdure",
+      "secondi"
     ]
   },
   {
@@ -4188,7 +4259,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "wagashi",
       "potato_starch",
-      "vegan"
+      "vegan",
+      "dolci"
     ]
   },
   {
@@ -4202,7 +4274,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "katsuobushi",
       "beni_shoga",
-      "maiale"
+      "maiale",
+      "primi"
     ]
   },
   {
@@ -4215,7 +4288,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "aonori",
       "katsuobushi",
       "shiitake",
-      "maiale"
+      "maiale",
+      "primi"
     ]
   },
   {
@@ -4255,7 +4329,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "potato_starch",
       "negi",
       "maiale",
-      "chuka"
+      "chuka",
+      "secondi"
     ]
   },
   {
@@ -4268,7 +4343,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "daikon",
       "kizami_nori",
       "nori",
-      "estivo"
+      "estivo",
+      "primi"
     ]
   },
   {
@@ -4281,7 +4357,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "udon",
       "estivo",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ]
   },
   {

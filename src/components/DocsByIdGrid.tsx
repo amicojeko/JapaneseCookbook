@@ -5,6 +5,7 @@ import DocCardGrid from './DocCardGrid';
 
 interface DocByIdCardProps {
   id: string;
+  headingAs?: 'h3' | 'h4';
 }
 
 /**
@@ -15,12 +16,13 @@ interface DocByIdCardProps {
  * per MVP: se passi un id sbagliato il build fallisce subito con il nome
  * del doc mancante.
  */
-function DocByIdCard({id}: DocByIdCardProps): React.ReactElement | null {
+function DocByIdCard({id, headingAs}: DocByIdCardProps): React.ReactElement | null {
   const doc = useDocById(id);
   const layoutDoc = useLayoutDoc(id);
   if (!doc || !layoutDoc) return null;
   return (
     <DocCard
+      headingAs={headingAs}
       doc={{
         id: doc.id,
         title: doc.title,
@@ -38,6 +40,8 @@ interface DocsByIdGridProps {
    */
   ids: string[];
   className?: string;
+  /** Livello del titolo delle card: h4 quando la griglia sta sotto un h3. */
+  cardHeading?: 'h3' | 'h4';
 }
 
 /**
@@ -52,11 +56,12 @@ interface DocsByIdGridProps {
 export default function DocsByIdGrid({
   ids,
   className,
+  cardHeading,
 }: DocsByIdGridProps): React.ReactElement {
   return (
     <DocCardGrid className={className}>
       {ids.map((id) => (
-        <DocByIdCard key={id} id={id} />
+        <DocByIdCard key={id} id={id} headingAs={cardHeading} />
       ))}
     </DocCardGrid>
   );

@@ -17,6 +17,7 @@ ingredients:
 tags:
 - sake
 - pesce
+- secondi
 ---
 ## Ingredienti
 

@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-07T21:40:28.543Z",
+    "generated": "2026-12-08T09:40:47.204Z",
     "version": 1
   },
   "ricette": [
@@ -318,7 +318,8 @@
         "mirin",
         "kewpie",
         "pollo",
-        "yoshoku"
+        "yoshoku",
+        "secondi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -372,7 +373,8 @@
         "kewpie",
         "sake",
         "pollo",
-        "antipasti"
+        "antipasti",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -417,7 +419,8 @@
         "mirin",
         "rice",
         "sake",
-        "manzo"
+        "manzo",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -444,7 +447,8 @@
         "rice",
         "carne",
         "uova",
-        "yoshoku"
+        "yoshoku",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -568,7 +572,8 @@
         "rice",
         "sake",
         "pollo",
-        "uova"
+        "uova",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -599,7 +604,8 @@
         "rice",
         "sake",
         "pollo",
-        "uova"
+        "uova",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -629,7 +635,8 @@
         "rice",
         "shoyu",
         "primaverile",
-        "verdure"
+        "verdure",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -655,7 +662,8 @@
         "sake",
         "negi",
         "primaverile",
-        "verdure"
+        "verdure",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -681,7 +689,8 @@
       "tags": [
         "mirin",
         "rice",
-        "shiitake"
+        "shiitake",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -794,7 +803,8 @@
         "mirin",
         "sake",
         "carne",
-        "verdure"
+        "verdure",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -854,7 +864,8 @@
         "negi",
         "primaverile",
         "carne",
-        "verdure"
+        "verdure",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -880,7 +891,8 @@
       "tags": [
         "udon",
         "daikon",
-        "estivo"
+        "estivo",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -908,7 +920,8 @@
         "sake",
         "shiso",
         "estivo",
-        "pollo"
+        "pollo",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [],
@@ -928,7 +941,8 @@
         "negi",
         "nori",
         "soba",
-        "estivo"
+        "estivo",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -954,7 +968,8 @@
         "tsuyu",
         "sesame_oil",
         "negi",
-        "manzo"
+        "manzo",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -981,7 +996,8 @@
         "somen",
         "tororo",
         "nagaimo",
-        "ponzu"
+        "ponzu",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1009,7 +1025,8 @@
         "dashi",
         "potato_starch",
         "negi",
-        "uova"
+        "uova",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -1041,7 +1058,8 @@
         "sake",
         "negi",
         "maiale",
-        "chuka"
+        "chuka",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -1077,7 +1095,8 @@
         "shoyu",
         "limone",
         "somen",
-        "vegan"
+        "vegan",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -1105,7 +1124,8 @@
         "tsuyu",
         "shiso",
         "kombu",
-        "estivo"
+        "estivo",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -1127,7 +1147,8 @@
       "category": "Noodles",
       "category_jp": "Menrui 麺類",
       "tags": [
-        "pollo"
+        "pollo",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -1157,7 +1178,8 @@
         "shiso",
         "negi",
         "shoyu",
-        "estivo"
+        "estivo",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1181,7 +1203,8 @@
         "udon",
         "katsuobushi",
         "kizami_nori",
-        "nori"
+        "nori",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1202,7 +1225,8 @@
       "category_jp": "Menrui 麺類",
       "tags": [
         "udon",
-        "vegan"
+        "vegan",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1225,7 +1249,8 @@
         "mirin",
         "katsuobushi",
         "beni_shoga",
-        "maiale"
+        "maiale",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1254,7 +1279,8 @@
         "aonori",
         "katsuobushi",
         "shiitake",
-        "maiale"
+        "maiale",
+        "primi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1281,7 +1307,8 @@
         "daikon",
         "kizami_nori",
         "nori",
-        "estivo"
+        "estivo",
+        "primi"
       ],
       "recipeYield": "2 persone",
       "ingredients": [
@@ -1300,7 +1327,8 @@
         "udon",
         "estivo",
         "kizami_nori",
-        "nori"
+        "nori",
+        "primi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -1483,7 +1511,8 @@
         "negi",
         "sake",
         "invernale",
-        "maiale"
+        "maiale",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1509,7 +1538,8 @@
       "tags": [
         "mirin",
         "invernale",
-        "manzo"
+        "manzo",
+        "secondi"
       ],
       "recipeYield": "4 persone",
       "ingredients": [
@@ -1557,7 +1587,8 @@
       "tags": [
         "azuki",
         "mochi",
-        "vegan"
+        "vegan",
+        "dolci"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -1578,7 +1609,8 @@
       "tags": [
         "wagashi",
         "potato_starch",
-        "vegan"
+        "vegan",
+        "dolci"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -2308,7 +2340,8 @@
         "sesamo",
         "shiitake",
         "maiale",
-        "chuka"
+        "chuka",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -2424,7 +2457,8 @@
         "estivo",
         "negi",
         "limone",
-        "sake"
+        "sake",
+        "secondi"
       ],
       "recipeYield": "1-2 persone",
       "ingredients": [
@@ -2451,7 +2485,8 @@
         "mirin",
         "potato_starch",
         "sake",
-        "maiale"
+        "maiale",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -2468,7 +2503,8 @@
       "category": "Griglia",
       "category_jp": "Yakimono 焼き物",
       "tags": [
-        "pollo"
+        "pollo",
+        "secondi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [
@@ -2489,7 +2525,8 @@
       "category_jp": "Yakimono 焼き物",
       "tags": [
         "sake",
-        "pesce"
+        "pesce",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -2519,7 +2556,8 @@
         "rice",
         "sake",
         "sesamo",
-        "verdure"
+        "verdure",
+        "secondi"
       ],
       "recipeYield": null,
       "ingredients": [
@@ -2564,7 +2602,8 @@
         "potato_starch",
         "negi",
         "maiale",
-        "chuka"
+        "chuka",
+        "secondi"
       ],
       "recipeYield": "1 persona",
       "ingredients": [

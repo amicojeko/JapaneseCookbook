@@ -14,6 +14,7 @@ tags:
 - wagashi
 - potato_starch
 - vegan
+- dolci
 ---
 
 Il termine "mochi" deriva dall'aggettivo onomatopeico *mochi-mochi*, che significa morbido e gommoso. In senso stretto indica il riso glutinoso pestato, ma nella cultura gastronomica giapponese e nel mondo dei dolci tradizionali viene usato per indicare alimenti in cui farina (di riso o cereali) o amido (di radici o vegetali) vengono impastati o compattati per ottenere una consistenza gommosa.

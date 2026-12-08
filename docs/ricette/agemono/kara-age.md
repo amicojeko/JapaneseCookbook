@@ -22,6 +22,7 @@ tags:
 - sake
 - pollo
 - antipasti
+- secondi
 ---
 <ImageComponent />
 

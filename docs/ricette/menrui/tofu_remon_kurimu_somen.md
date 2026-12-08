@@ -21,6 +21,7 @@ tags:
   - limone
   - somen
   - vegan
+  - primi
 recipeYield: 1 persona
 ---
 

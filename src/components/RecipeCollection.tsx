@@ -1,6 +1,5 @@
 import React from 'react';
-import Heading from '@theme/Heading';
-import {RECIPE_CATEGORIES, RECIPE_INDEX, type RecipeIndexEntry} from '@site/src/data/recipe-data';
+import {RECIPE_INDEX, type RecipeIndexEntry} from '@site/src/data/recipe-data';
 import DocsByIdGrid from './DocsByIdGrid';
 import ItemListStructuredData from './ItemListStructuredData';
 
@@ -9,8 +8,12 @@ interface RecipeCollectionProps {
   tags: string[];
   /** Esclude le ricette che hanno uno di questi tag. */
   exclude?: string[];
-  /** Divide la griglia in sezioni per categoria (Gohanmono, Shirumono…). */
-  groupByCategory?: boolean;
+  /** Solo le ricette di questa categoria (id cartella: gohanmono, agemono…). */
+  category?: string;
+  /** Livello del titolo delle card: h4 quando la griglia sta sotto un h3. */
+  cardHeading?: 'h3' | 'h4';
+  /** Emette solo lo schema ItemList, senza griglia. */
+  structuredDataOnly?: boolean;
   /** Nome dello schema ItemList; di default nessuno. */
   name?: string;
 }
@@ -25,49 +28,48 @@ function select(tags: string[], exclude: string[]): RecipeIndexEntry[] {
  * Pagina raccolta (Pesce, Carne, Antipasti, Vegane…): griglia di card delle
  * ricette che hanno uno dei tag indicati. I dati arrivano da RECIPE_INDEX,
  * generato dal prebuild, quindi una nuova ricetta col tag giusto compare qui
- * da sola. Con `groupByCategory` le card sono divise per categoria, nello
- * stesso ordine del menu.
+ * da sola.
+ *
+ * Le pagine divise per categoria non usano questo componente direttamente:
+ * il frontmatter `recipe_groups` fa generare al prebuild il partial
+ * `_gruppi.mdx`, con un titolo Markdown per categoria (così va nell'indice a
+ * destra) e sotto `<RecipeCollection category="…" />`. Lo schema ItemList
+ * della pagina intera lo emette una sola volta `structuredDataOnly`.
  */
 export default function RecipeCollection({
   tags,
   exclude = [],
-  groupByCategory = false,
+  category,
+  cardHeading,
+  structuredDataOnly = false,
   name,
 }: RecipeCollectionProps): React.ReactElement {
-  const recipes = select(tags, exclude);
+  const all = select(tags, exclude);
+
+  if (category) {
+    return (
+      <DocsByIdGrid
+        ids={all.filter((r) => r.categoryId === category).map((r) => r.docId)}
+        cardHeading={cardHeading}
+      />
+    );
+  }
+
   const structuredData = (
     <ItemListStructuredData
       name={name}
-      docs={recipes
+      docs={all
         .filter((r) => r.permalink)
         .map((r) => ({id: r.docId, title: r.title, description: r.description, permalink: r.permalink!}))}
     />
   );
 
-  if (!groupByCategory) {
-    return (
-      <>
-        {structuredData}
-        <DocsByIdGrid ids={recipes.map((r) => r.docId)} />
-      </>
-    );
-  }
+  if (structuredDataOnly) return structuredData;
 
   return (
     <>
       {structuredData}
-      {RECIPE_CATEGORIES.map((c) => {
-        const ids = recipes.filter((r) => r.categoryId === c.id).map((r) => r.docId);
-        if (ids.length === 0) return null;
-        return (
-          <section key={c.id}>
-            <Heading as="h3" id={`${tags[0]}-${c.id}`}>
-              {c.name} <span lang="ja">{c.kanji}</span> – {c.label.toLowerCase()}
-            </Heading>
-            <DocsByIdGrid ids={ids} />
-          </section>
-        );
-      })}
+      <DocsByIdGrid ids={all.map((r) => r.docId)} />
     </>
   );
 }

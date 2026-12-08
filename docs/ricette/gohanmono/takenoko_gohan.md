@@ -20,6 +20,7 @@ tags:
   - shoyu
   - primaverile
   - verdure
+  - primi
 recipeYield: 2 persone
 ---
 <ImageComponent />

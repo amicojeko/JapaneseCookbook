@@ -20,6 +20,7 @@ tags:
 - negi
 - shoyu
 - estivo
+- primi
 ---
 
 <ImageComponent />

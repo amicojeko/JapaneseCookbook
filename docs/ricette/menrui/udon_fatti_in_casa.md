@@ -13,6 +13,7 @@ ingredients:
 tags:
 - udon
 - vegan
+- primi
 ---
 
 Gli udon sono spessi noodle di frumento originari del Giappone. "Udon" indica il tipo di pasta, non il piatto: l'impasto è molto semplice — farina, sale e acqua — ma viene preparato e servito in modi molto diversi tra loro, freddi o caldi, in brodo, asciutti, saltati o immersi in salse. Con questa ricetta potete preparare gli udon perfetti per la vostra versione preferita.

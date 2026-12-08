@@ -24,7 +24,7 @@ Per tecnica di cottura (classificazione della cucina giapponese):
 
 Raccolte per ingrediente, portata e stile:
 - [Pesce](/ricette/fish/), [Carne](/ricette/carne/), [Verdure](/ricette/verdure/), [Tofu e uova](/ricette/tofu-e-uova/)
-- [Antipasti](/ricette/antipasti/), [Contorni](/ricette/sides/)
+- [Per portata](/ricette/per-portata/) (adattamento all'italiana: in Giappone non esistono le portate): [Antipasti](/ricette/antipasti/), [Primi](/ricette/primi/), [Secondi](/ricette/secondi/), [Contorni](/ricette/sides/), [Dolci](/ricette/dolci/)
 - [Vegane e vegetariane](/ricette/vegane/), [Yōshoku — cucina occidentale alla giapponese](/ricette/yoshoku/), [Chūka — cucina cinese alla giapponese](/ricette/chuka/)
 
 ## Ingredienti

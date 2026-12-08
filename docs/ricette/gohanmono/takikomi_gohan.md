@@ -18,6 +18,7 @@ tags:
   - mirin
   - rice
   - shiitake
+  - primi
 recipeYield: 1 persona
 ---
 Il Takikomi gohan e' il riso misto con quello che vuoi dentro, cotto direttamente nella risiera.

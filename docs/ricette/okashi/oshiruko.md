@@ -14,6 +14,7 @@ tags:
 - azuki
 - mochi
 - vegan
+- dolci
 ---
 
 In Giappone ci sono dei dolci che proprio non ti aspetti, ed è il caso dell'Oshiruko. Si tratta di una vera e propria zuppa dolce a base di fagioli azuki e mochi. È così buona e iconica che nell'anime *One Piece* è il tema principale di molti episodi, e un sacco di personaggi ne sono letteralmente ossessionati! Questa speciale ricetta è stata preparata in collaborazione con il mitico Sam di [@pranzoakonoha](https://www.instagram.com/pranzoakonoha/).

@@ -21,6 +21,7 @@ tags:
   - carne
   - uova
   - yoshoku
+  - primi
 recipeYield: 1 persona
 ---
 In giappone esiste un tipo di cucina ispirato alla cucina occidentale chiamato Yoshoku (洋食), che letteralmente significa "cibo occidentale". Si tratta di piatti che sono stati adattati ai gusti giapponesi, spesso con ingredienti locali e tecniche di cottura giapponesi. Questo piatto, chiamato Hamburger Don (ハンバーグ丼), è un esempio perfetto di Yoshoku. Ed e' una mezza svolta per quando volete fare una cosa al volo, buona e sostanziosa.

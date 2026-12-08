@@ -30,6 +30,7 @@ const FAQ_HEADER_RE = /^#{2,3}\s+Domande\s+frequenti\b.*$/im;
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+    if (entry.name.startsWith('_')) continue; // partial MDX (es. _gruppi.mdx), come fa Docusaurus
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full, files);
     else if (entry.name.endsWith('.md') || entry.name.endsWith('.mdx')) {

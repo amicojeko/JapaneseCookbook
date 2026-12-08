@@ -21,6 +21,7 @@ tags:
   - negi
   - maiale
   - chuka
+  - secondi
 recipeYield: 1 persona
 ---
 

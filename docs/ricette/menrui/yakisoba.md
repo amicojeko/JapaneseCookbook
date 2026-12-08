@@ -22,6 +22,7 @@ tags:
 - katsuobushi
 - shiitake
 - maiale
+- primi
 ---
 ## Ingredienti
 

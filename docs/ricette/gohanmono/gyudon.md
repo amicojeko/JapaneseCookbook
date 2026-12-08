@@ -21,6 +21,7 @@ tags:
   - rice
   - sake
   - manzo
+  - primi
 recipeYield: 2 persone
 ---
 Il gyudon e' un piatto molto popolare in Giappone, e' una ciotola di riso con carne di manzo e cipolla. E' molto semplice da preparare e molto gustoso, ed ha fatto la fortuna di una delle catene di ristoranti piu' famose in Giappone, il Yoshinoya.

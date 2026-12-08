@@ -23,6 +23,7 @@ tags:
   - potato_starch
   - negi
   - uova
+  - primi
 recipeYield: 1 persona
 ---
 

@@ -20,6 +20,7 @@ tags:
 - potato_starch
 - sake
 - maiale
+- secondi
 ---
 Gli Shogayaki sono delle scaloppine di maiale allo zenzero, una ricetta giapponese molto semplice e veloce da preparare.
 

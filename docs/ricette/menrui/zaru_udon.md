@@ -15,6 +15,7 @@ tags:
   - estivo
   - kizami_nori
   - nori
+  - primi
 recipeYield: 1 persona
 ---
 Questa è in assoluto la ricetta giapponese più veloce che possiate preparare, ideale per chi cerca un pasto fresco e immediato. Gli Zaru Udon prendono il nome dal caratteristico vassoio di bambù (lo [zaru](/strumenti/zaru)) su cui vengono tradizionalmente serviti. È una preparazione essenziale e purista, pensata per esaltare al massimo la consistenza elastica dei noodles freschi, accompagnati dal sapore intenso della salsa e dalla spinta piccante del wasabi.

@@ -26,6 +26,7 @@ tags:
 - sake
 - carne
 - verdure
+- secondi
 ---
 
 <ImageComponent />

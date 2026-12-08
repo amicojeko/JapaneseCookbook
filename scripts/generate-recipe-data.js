@@ -28,6 +28,7 @@ const CATEGORY_MAP = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+    if (entry.name.startsWith('_')) continue; // partial MDX (es. _gruppi.mdx), come fa Docusaurus
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full, files);
     else if ((entry.name.endsWith('.md') || entry.name.endsWith('.mdx')) && entry.name !== 'index.md') {
@@ -186,6 +187,63 @@ function extractRecipe(filePath) {
   };
 }
 
+/**
+ * Pagine raccolta divise per categoria (Carne, Verdure, Vegane…).
+ * Il frontmatter `recipe_groups: {tags, exclude?, heading?}` di un index.md
+ * produce accanto a lui il partial _gruppi.mdx: un titolo Markdown per ogni
+ * categoria che ha ricette, seguito dalla sua griglia di card. Sono titoli
+ * veri, non resi da un componente, così Docusaurus li mette nell'indice a
+ * destra. L'index.md lo importa con `import Gruppi from './_gruppi.mdx'`.
+ */
+const GROUPS_FILE = '_gruppi.mdx';
+
+function indexPages(dir, files = []) {
+  for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) indexPages(full, files);
+    else if (entry.name === 'index.md') files.push(full);
+  }
+  return files;
+}
+
+function writeRecipeGroups(index) {
+  let count = 0;
+  for (const file of indexPages(RICETTE_DIR)) {
+    const {data} = matter(fs.readFileSync(file, 'utf-8'));
+    const target = path.join(path.dirname(file), GROUPS_FILE);
+    if (!data.recipe_groups) {
+      if (fs.existsSync(target)) fs.unlinkSync(target);
+      continue;
+    }
+    const {tags, exclude = [], heading = 2} = data.recipe_groups;
+    if (!Array.isArray(tags) || tags.length === 0) {
+      throw new Error(`${path.relative(ROOT, file)}: recipe_groups.tags è obbligatorio`);
+    }
+    const selected = index.filter(
+      (r) => r.tags.some((t) => tags.includes(t)) && !r.tags.some((t) => exclude.includes(t)),
+    );
+    const props = `tags={${JSON.stringify(tags)}}` + (exclude.length ? ` exclude={${JSON.stringify(exclude)}}` : '');
+    const sections = CATEGORIES.filter((c) => selected.some((r) => r.categoryId === c.id)).map(
+      (c) =>
+        `${'#'.repeat(heading)} ${c.name} <span lang="ja">${c.kanji}</span>` +
+        // "Brodi – brodi" no: la glossa solo se aggiunge qualcosa al nome
+        (c.label.toLowerCase() === c.name.toLowerCase() ? '' : ` – ${c.label.toLowerCase()}`) +
+        ` {#${c.id}}\n\n` +
+        // card un livello sotto il titolo di gruppo (h2 → h3 di default, h3 → h4)
+        `<RecipeCollection ${props} category="${c.id}"${heading >= 3 ? ` cardHeading="h${heading + 1}"` : ''} />`,
+    );
+    const out = [
+      "import RecipeCollection from '@site/src/components/RecipeCollection';",
+      '{/* Generato da scripts/generate-recipe-data.js dal frontmatter recipe_groups di index.md: non modificare a mano. */}',
+      `<RecipeCollection ${props} structuredDataOnly />`,
+      ...sections,
+    ].join('\n\n');
+    fs.writeFileSync(target, out + '\n', 'utf-8');
+    count++;
+  }
+  console.log(`✅ Generated ${count} ${GROUPS_FILE} partial(s) for collection pages.`);
+}
+
 function main() {
   const files = walk(RICETTE_DIR);
   const all = files.map(extractRecipe).filter((r) => r !== null);
@@ -219,6 +277,8 @@ function main() {
   fs.writeFileSync(OUTPUT_FILE, header + body + ';' + indexBody, 'utf-8');
 
   console.log(`✅ Generated ${path.relative(ROOT, OUTPUT_FILE)} with ${Object.keys(byId).length} recipes (${index.length} in index).`);
+
+  writeRecipeGroups(index);
 }
 
 main();

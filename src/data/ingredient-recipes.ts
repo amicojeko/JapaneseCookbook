@@ -1709,6 +1709,98 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/tofu-natto-kimchi-ponzu"
     }
   ],
+  "secondi": [
+    {
+      "id": "ricette/agemono/chicken_nanban",
+      "title": "Chicken Nanban",
+      "description": "Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara",
+      "permalink": "/ricette/chicken-nanban"
+    },
+    {
+      "id": "ricette/agemono/kara-age",
+      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
+      "permalink": "/ricette/kara-age"
+    },
+    {
+      "id": "ricette/itamemono/nasu_niku_miso",
+      "title": "Nasu no Niku Miso",
+      "description": "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco.",
+      "permalink": "/ricette/nasu-no-niku-miso"
+    },
+    {
+      "id": "ricette/itamemono/takenoko_niku_miso",
+      "title": "Takenoko e Niku Miso",
+      "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
+      "permalink": "/ricette/takenoko-niku-miso"
+    },
+    {
+      "id": "ricette/nimono/chikuzenni",
+      "title": "Chikuzenni",
+      "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
+      "permalink": "/ricette/chikuzenni"
+    },
+    {
+      "id": "ricette/nimono/kakuni",
+      "title": "Buta Kaku-ni",
+      "description": "Pancia di maiale cotta lentamente in salsa di soia",
+      "permalink": "/ricette/buta_kakuni"
+    },
+    {
+      "id": "ricette/nimono/nikujaga",
+      "title": "Nikujaga",
+      "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
+      "permalink": "/ricette/nikujaga"
+    },
+    {
+      "id": "ricette/yakimono/gyoza",
+      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
+      "permalink": "/ricette/gyoza"
+    },
+    {
+      "id": "ricette/yakimono/harami_kushi",
+      "title": "Harami Kushi",
+      "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
+      "permalink": "/ricette/harami_kushi"
+    },
+    {
+      "id": "ricette/yakimono/negi_shio_remon_chikin",
+      "title": "Negi Shio Remon Chikin",
+      "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
+      "permalink": "/ricette/negi-shio-remon-chikin"
+    },
+    {
+      "id": "ricette/yakimono/shogayaki",
+      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
+      "permalink": "/ricette/shogayaki"
+    },
+    {
+      "id": "ricette/yakimono/teriyaki_chicken",
+      "title": "Pollo teriyaki: ricetta giapponese originale",
+      "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
+      "permalink": "/ricette/pollo_teriyaki"
+    },
+    {
+      "id": "ricette/yakimono/teriyaki_salmon",
+      "title": "Salmone teriyaki: ricetta in padella",
+      "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
+      "permalink": "/ricette/salmone_teriyaki"
+    },
+    {
+      "id": "ricette/yakimono/unagi-di-melanzane",
+      "title": "Unagi di melanzane",
+      "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
+      "permalink": "/ricette/unagi_di_melanzane"
+    },
+    {
+      "id": "ricette/yakimono/yurin_butakoma",
+      "title": "Yurin Butakoma",
+      "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
+      "permalink": "/ricette/yurin_butakoma"
+    }
+  ],
   "enoki": [
     {
       "id": "ricette/agemono/enoki_tatsuta-age",
@@ -1993,6 +2085,152 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Harami Kushi",
       "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
       "permalink": "/ricette/harami_kushi"
+    }
+  ],
+  "primi": [
+    {
+      "id": "ricette/gohanmono/gyudon",
+      "title": "Gyudon",
+      "description": "La ciotola di riso con carne di manzo e cipolla",
+      "permalink": "/ricette/gyudon"
+    },
+    {
+      "id": "ricette/gohanmono/hamburger_don",
+      "title": "Hamburger Don",
+      "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
+      "permalink": "/ricette/hamburger-donburi"
+    },
+    {
+      "id": "ricette/gohanmono/oyakodon",
+      "title": "Oyakodon",
+      "description": "L'Oyakodon e' la carbonara giapponese",
+      "permalink": "/ricette/oyakodon"
+    },
+    {
+      "id": "ricette/gohanmono/soborodon",
+      "title": "Soboro Don",
+      "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
+      "permalink": "/ricette/soboro-don"
+    },
+    {
+      "id": "ricette/gohanmono/takenoko_gohan",
+      "title": "Takenoko Gohan",
+      "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
+      "permalink": "/ricette/takenoko_gohan"
+    },
+    {
+      "id": "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan",
+      "title": "Takenoko to Aburaage no Takikomi Gohan",
+      "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
+      "permalink": "/ricette/takenoko_to_aburaage_no_takikomi_gohan"
+    },
+    {
+      "id": "ricette/gohanmono/takikomi_gohan",
+      "title": "Takikomi Gohan",
+      "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
+      "permalink": "/ricette/takikomi_gohan"
+    },
+    {
+      "id": "ricette/menrui/bukkake_udon",
+      "title": "Bukkake Udon",
+      "description": "Udon freddi con condimento versato sopra.",
+      "permalink": "/ricette/bukkake_udon"
+    },
+    {
+      "id": "ricette/menrui/hiyashi_tori_dashi_somen",
+      "title": "Hiyashi Tori Dashi Somen",
+      "description": "Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.",
+      "permalink": "/ricette/hiyashi_tori_dashi_somen"
+    },
+    {
+      "id": "ricette/menrui/natto_soba",
+      "title": "Natto Soba",
+      "description": "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie",
+      "permalink": "/ricette/natto_soba"
+    },
+    {
+      "id": "ricette/menrui/niku_udon",
+      "title": "Niku Udon",
+      "description": "Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.",
+      "permalink": "/ricette/niku_udon"
+    },
+    {
+      "id": "ricette/menrui/somen_tororo_lime",
+      "title": "Somen Freddi con Tororo e Lime",
+      "description": "Una ricetta estiva freschissima e \"neba neba\", a base di somen ghiacciati, nagaimo grattugiato, tuorlo crudo e lime.",
+      "permalink": "/ricette/somen-tororo-lime"
+    },
+    {
+      "id": "ricette/menrui/tamago_ankake_udon",
+      "title": "Tamago Ankake Udon",
+      "description": "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso.",
+      "permalink": "/ricette/tamago_ankake_udon"
+    },
+    {
+      "id": "ricette/menrui/tantanmen",
+      "title": "Tantanmen",
+      "description": "Tantanmen: il ramen giapponese nato dal dandanmian del Sichuan, con brodo cremoso al sesamo e latte di soia, carne di maiale piccante, bok choy e cipollotto.",
+      "permalink": "/ricette/tantanmen"
+    },
+    {
+      "id": "ricette/menrui/tofu_remon_kurimu_somen",
+      "title": "Tōfu remon kurīmu sōmen",
+      "description": "Una ricetta vegana fresca e avvolgente, dove i classici somen giapponesi vengono serviti con una ricca crema fredda a base di tofu e limone.",
+      "permalink": "/ricette/tofu-remon-kurimu-somen"
+    },
+    {
+      "id": "ricette/menrui/tomato_to_tsuna_no_hiyashi_somen",
+      "title": "Tomato to Tsuna no Hiyashi Somen",
+      "description": "Una ricetta estiva semplicissima e velocissima, un mix perfetto tra i sapori mediterranei e la dispensa giapponese.",
+      "permalink": "/ricette/tomato-tsuna-hiyashi-somen"
+    },
+    {
+      "id": "ricette/menrui/tori_dashi_no_nyumen",
+      "title": "Tori dashi no nyūmen",
+      "description": "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese",
+      "permalink": "/ricette/tori_dashi_no_nyumen"
+    },
+    {
+      "id": "ricette/menrui/tororo_natto_shiso_udon",
+      "title": "Tororo Natto Shiso Udon",
+      "description": "Una ricetta estiva veloce, nutriente e ricca di consistenze uniche grazie al contrasto tra il cremoso tororo e il natto.",
+      "permalink": "/ricette/tororo-natto-shiso-udon"
+    },
+    {
+      "id": "ricette/menrui/udon_burro_e_shoyu",
+      "title": "Udon con Burro e Salsa di Soia",
+      "description": "Il comfort food perfetto, l'equivalente giapponese del nostro \"burro e parmigiano\".",
+      "permalink": "/ricette/udon_burro_e_shoyu"
+    },
+    {
+      "id": "ricette/menrui/udon_fatti_in_casa",
+      "title": "Udon fatti in casa",
+      "description": "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa.",
+      "permalink": "/ricette/udon_fatti_in_casa"
+    },
+    {
+      "id": "ricette/menrui/yaki_udon",
+      "title": "Yaki Udon",
+      "description": "Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.",
+      "permalink": "/ricette/yaki-udon"
+    },
+    {
+      "id": "ricette/menrui/yakisoba",
+      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
+      "permalink": "/ricette/yakisoba"
+    },
+    {
+      "id": "ricette/menrui/zaru_soba",
+      "title": "Zaru Soba",
+      "description": "Spaghetti di grano saraceno freddi",
+      "permalink": "/ricette/zaru_soba"
+    },
+    {
+      "id": "ricette/menrui/zaru_udon",
+      "title": "Zaru Udon",
+      "description": "Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.",
+      "permalink": "/ricette/zaru-udon"
     }
   ],
   "carne": [
@@ -2795,20 +3033,6 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/salmone_teriyaki"
     }
   ],
-  "secondi": [
-    {
-      "id": "ricette/nimono/chikuzenni",
-      "title": "Chikuzenni",
-      "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
-      "permalink": "/ricette/chikuzenni"
-    },
-    {
-      "id": "ricette/yakimono/harami_kushi",
-      "title": "Harami Kushi",
-      "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
-      "permalink": "/ricette/harami_kushi"
-    }
-  ],
   "tradizionale": [
     {
       "id": "ricette/nimono/chikuzenni",
@@ -2915,6 +3139,20 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Oshiruko",
       "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
       "permalink": "/ricette/oshiruko"
+    }
+  ],
+  "dolci": [
+    {
+      "id": "ricette/okashi/oshiruko",
+      "title": "Oshiruko",
+      "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
+      "permalink": "/ricette/oshiruko"
+    },
+    {
+      "id": "ricette/okashi/warabi_mochi",
+      "title": "Warabi Mochi",
+      "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
+      "permalink": "/ricette/warabi-mochi"
     }
   ],
   "wagashi": [
