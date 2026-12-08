@@ -1,6 +1,8 @@
 ---
 title: Tori dashi no nyūmen
-description: "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese"
+seo_title: "Nyumen: ricetta dei somen in brodo di pollo caldo"
+nome_giapponese: "鶏だしのにゅうめん"
+description: "Ricetta del nyūmen, somen in un brodo caldo di ossa di pollo, zenzero e porro: la versione confortante e super economica di un classico giapponese."
 slug: /ricette/tori_dashi_no_nyumen
 sidebar_custom_props:
   subtitle: Somen in brodo di pollo caldo

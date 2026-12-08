@@ -1,8 +1,10 @@
 ---
 title: Hiyayakko
+seo_title: "Hiyayakko: ricetta del tofu freddo giapponese"
+nome_giapponese: "冷奴"
 sidebar_custom_props:
   subtitle: Tofu freddo con condimento
-description: Tofu freddo con condimento
+description: "Ricetta dell'hiyayakko, il tofu morbido servito freddo con zenzero, cipollina, katsuobushi e salsa ponzu: un antipasto estivo giapponese senza cottura."
 slug: /ricette/hiyayakko
 image: /img/ricette/hiyayakko.jpg
 ingredients:

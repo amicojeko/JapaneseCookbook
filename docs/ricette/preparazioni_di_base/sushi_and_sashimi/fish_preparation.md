@@ -1,8 +1,9 @@
 ---
 title: Prepare il pesce per sushi e sashimi
+seo_title: "Come preparare il pesce per sushi e sashimi in casa"
 sidebar_custom_props:
   subtitle: Tecniche di preparazione pesce
-description: Come preparare il pesce per sushi e sashimi
+description: "Come preparare in casa il pesce per sushi e sashimi: salmone e sgombro sotto sale, sciacquati, marinati nell'aceto di riso e congelati, passo passo."
 slug: /ricette/preparazione_pesce_sushi_sashimi
 ---
 ## Salmone

@@ -1,8 +1,10 @@
 ---
 title: Hiyashi Nasu
+seo_title: "Melanzane al vapore fredde (hiyashi nasu): ricetta"
+nome_giapponese: "冷やしなす"
 sidebar_custom_props:
   subtitle: Melanzane fredde con salsa di soia
-description: Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.
+description: "Ricetta delle hiyashi nasu, melanzane cotte al vapore e servite fredde con salsa di soia, katsuobushi e cipolline: un piatto da izakaya semplicissimo."
 slug: "/ricette/hiyashi_nasu"
 image: /img/ricette/hiyashi_nasu.jpg
 ingredients:

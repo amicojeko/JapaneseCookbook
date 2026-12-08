@@ -1,8 +1,9 @@
 ---
 title: Zuppa di Miso Vegana
+seo_title: "Zuppa di miso vegana con wakame: ricetta facile"
 sidebar_custom_props:
   subtitle: Miso vegano con wakame
-description: La versione vegana della zuppa di miso.
+description: "Ricetta della zuppa di miso vegana con dashi vegetale, alga wakame, tofu e cipolline: il misoshiru senza pesce, facile e pronto in pochi minuti."
 slug: /ricette/zuppa_di_miso_vegana
 image: /img/ricette/vegan_misoshiru.jpg
 ingredients:

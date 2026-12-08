@@ -1,8 +1,9 @@
 ---
 title: Onigiri Kimchi e Asiago
+seo_title: "Onigiri con kimchi e asiago: ricetta in padella"
 sidebar_custom_props:
   subtitle: Onigiri fusion croccanti in padella
-description: Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.
+description: "Ricetta degli onigiri con kimchi e formaggio asiago, rosolati in padella finché diventano croccanti: una contaminazione nippo-coreana-italiana golosissima."
 slug: /ricette/onigiri-kimchi-asiago
 image: /img/ricette/onigiri_kimchi_asiago.jpg
 ingredients:

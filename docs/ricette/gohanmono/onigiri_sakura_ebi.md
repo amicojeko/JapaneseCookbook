@@ -1,5 +1,7 @@
 ---
 title: Onigiri ai Sakura Ebi
+seo_title: "Onigiri ai sakura ebi: ricetta con gamberetti essiccati"
+nome_giapponese: "桜えびの混ぜおにぎり"
 sidebar_custom_props:
   subtitle: Onigiri con microgamberetti rosa e shiso
 description: Una ricetta deliziosa per preparare i "maze onigiri" con Sakura Ebi (microgamberetti rosa), erba cipollina, sesamo e alga shio kombu.

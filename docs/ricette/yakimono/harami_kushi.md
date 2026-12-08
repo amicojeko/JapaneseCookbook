@@ -1,8 +1,10 @@
 ---
 title: Harami Kushi
+seo_title: "Spiedini di diaframma (harami kushi): ricetta"
+nome_giapponese: "ハラミ串"
 sidebar_custom_props:
   subtitle: Spiedini di diaframma in tre varianti
-description: "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra."
+description: "Ricetta degli harami kushi, spiedini di diaframma di manzo cotti in padella di ferro in tre varianti: sale e pepe, marinati, teriyaki e aceto."
 slug: /ricette/harami_kushi
 image: /img/ricette/harami_kushi.jpg
 ingredients:

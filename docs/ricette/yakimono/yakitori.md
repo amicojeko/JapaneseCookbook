@@ -1,8 +1,10 @@
 ---
 title: Yakitori
+seo_title: "Yakitori: ricetta degli spiedini di pollo giapponesi"
+nome_giapponese: "焼き鳥"
 sidebar_custom_props:
   subtitle: Spiedini giapponesi
-description: Spiedini giapponesi
+description: "Ricetta degli yakitori, gli spiedini di pollo grigliati dello street food giapponese: i tagli più usati, dalla coscia alla pelle, con sale o tare."
 slug: /ricette/yakitori
 image: /img/ricette/yakitori.webp
 tags:

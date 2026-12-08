@@ -1,8 +1,10 @@
 ---
 title: Sūpu Gyōza
+seo_title: "Gyoza in brodo (supu gyoza): ricetta della zuppa"
+nome_giapponese: "スープ餃子"
 sidebar_custom_props:
   subtitle: Gyoza in brodo con cavolo cinese
-description: "Sūpu Gyōza: una variante calda e confortante dei classici gyoza, cotti direttamente in un saporito brodo di dashi, soia e mirin con cavolo cinese e carote."
+description: "Ricetta dei sūpu gyōza, i gyoza cotti direttamente in un brodo di dashi, soia e mirin con cavolo cinese e carote: una zuppa calda e confortante."
 slug: /ricette/supu_gyoza
 image: /img/ricette/supu_gyoza.jpg
 ingredients:

@@ -1,5 +1,7 @@
 ---
 title: Tomato to Tsuna no Hiyashi Somen
+seo_title: "Somen freddi con tonno e pomodoro: ricetta veloce"
+nome_giapponese: "トマトとツナの冷やしそうめん"
 sidebar_custom_props:
   subtitle: Somen freddi con tonno e pomodoro
 description: Una ricetta estiva semplicissima e velocissima, un mix perfetto tra i sapori mediterranei e la dispensa giapponese.

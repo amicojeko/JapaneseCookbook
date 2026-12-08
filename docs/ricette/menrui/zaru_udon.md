@@ -1,8 +1,10 @@
 ---
 title: Zaru Udon
+seo_title: "Zaru udon: ricetta degli udon freddi con salsa tsuyu"
+nome_giapponese: "ざるうどん"
 sidebar_custom_props:
   subtitle: La ricetta giapponese più veloce con udon freddi
-description: Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.
+description: "Ricetta degli zaru udon, gli udon freddi serviti sul vassoio di bambù con salsa tsuyu, nori e wasabi: il primo piatto estivo giapponese più veloce."
 slug: /ricette/zaru-udon
 image: /img/ricette/zaru_udon.jpg
 ingredients:

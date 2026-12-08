@@ -2,13 +2,13 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-08T15:57:52.701Z",
+    "generated": "2026-12-08T16:10:34.015Z",
     "version": 1
   },
   "ricette": [
     {
       "title": "Bieta gialla ohitashi",
-      "description": "Un contorno di verdure vegano, senza grassi e ricco di storia",
+      "description": "Ricetta dell'ohitashi di bieta gialla, sbollentata e lasciata insaporire in dashi, mirin e salsa di soia: un contorno giapponese vegano e senza grassi.",
       "url": "https://paginegiappe.it/ricette/bieta-gialla-ohitashi/",
       "image": "https://paginegiappe.it/img/ricette/bieta-ohitashi.jpg",
       "category": "Piatti conditi",
@@ -29,7 +29,7 @@
     },
     {
       "title": "Burokkori no okaka-ae",
-      "description": "Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.",
+      "description": "Ricetta dei broccoli okaka-ae, conditi con katsuobushi, salsa di soia e sesamo: un contorno giapponese velocissimo, dal colore brillante e ricco di umami.",
       "url": "https://paginegiappe.it/ricette/burokkori-no-okaka-ae/",
       "image": "https://paginegiappe.it/img/ricette/burokkori_no_okaka-ae.png",
       "category": "Piatti conditi",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Chūka-fū tataki kyūri",
-      "description": "Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.",
+      "description": "Ricetta del tataki kyuri alla cinese: cetriolo schiacciato e marinato con soia, aceto di riso e olio di sesamo. Un antipasto estivo pronto in pochi minuti.",
       "url": "https://paginegiappe.it/ricette/chuka_tataki_kyuri/",
       "image": "https://paginegiappe.it/img/ricette/chuka_tataki_kyuri.jpg",
       "category": "Piatti conditi",
@@ -78,7 +78,7 @@
     },
     {
       "title": "Hiyayakko",
-      "description": "Tofu freddo con condimento",
+      "description": "Ricetta dell'hiyayakko, il tofu morbido servito freddo con zenzero, cipollina, katsuobushi e salsa ponzu: un antipasto estivo giapponese senza cottura.",
       "url": "https://paginegiappe.it/ricette/hiyayakko/",
       "image": "https://paginegiappe.it/img/ricette/hiyayakko.jpg",
       "category": "Piatti conditi",
@@ -102,7 +102,7 @@
     },
     {
       "title": "Hōrensō no ohitashi",
-      "description": "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato.",
+      "description": "Ricetta dell'ohitashi di spinaci, sbollentati e marinati in un dashi delicato con salsa di soia e mirin: un contorno fondamentale della cucina giapponese.",
       "url": "https://paginegiappe.it/ricette/horenso_no_ohitashi/",
       "image": "https://paginegiappe.it/img/ricette/horenso_no_ohitashi.jpg",
       "category": "Piatti conditi",
@@ -153,7 +153,7 @@
     },
     {
       "title": "Nama Harumaki",
-      "description": "Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki",
+      "description": "Ricetta dei nama harumaki, gli involtini primavera giapponesi in carta di riso, freschi e non fritti, con pollo teriyaki, carote, mizuna e maionese Kewpie.",
       "url": "https://paginegiappe.it/ricette/nama-harumaki/",
       "image": "https://paginegiappe.it/img/ricette/nama_harumaki.jpg",
       "category": "Piatti conditi",
@@ -178,7 +178,7 @@
     },
     {
       "title": "Okura no shōga-jōyu ae",
-      "description": "Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.",
+      "description": "Ricetta dell'okra alla giapponese, sbollentata e condita con salsa di soia e zenzero fresco: un contorno vegano velocissimo, leggero e salutare.",
       "url": "https://paginegiappe.it/ricette/okura-no-shoga-joyu-ae/",
       "image": "https://paginegiappe.it/img/ricette/okura-no-shoga-joyu-ae.jpg",
       "category": "Piatti conditi",
@@ -202,7 +202,7 @@
     },
     {
       "title": "Potetosarada",
-      "description": "Insalata di patate",
+      "description": "Ricetta della potetosarada, l'insalata di patate giapponese con cetriolo, carote, cipolla e maionese Kewpie: cremosa, perfetta per bento e contorni.",
       "url": "https://paginegiappe.it/ricette/potetosarada/",
       "image": "https://paginegiappe.it/img/ricette/potetosarada.jpg",
       "category": "Piatti conditi",
@@ -233,7 +233,7 @@
     },
     {
       "title": "Sunomono di Cetrioli e Wakame (con variante al Polpo)",
-      "description": "Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.",
+      "description": "Ricetta del sunomono, l'insalata giapponese di cetrioli e alga wakame condita con aceto per sushi, anche nella variante con polpo: fresca, leggera, estiva.",
       "url": "https://paginegiappe.it/ricette/sunomono/",
       "image": "https://paginegiappe.it/img/ricette/sunomono.jpg",
       "category": "Piatti conditi",
@@ -262,7 +262,7 @@
     },
     {
       "title": "Hiyayakko con Natto e Kimchi",
-      "description": "Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.",
+      "description": "Ricetta del tofu freddo con natto, kimchi e salsa ponzu: un hiyayakko senza cottura, dall'accostamento caotico solo in apparenza e dal sapore sorprendente.",
       "url": "https://paginegiappe.it/ricette/tofu-natto-kimchi-ponzu/",
       "image": "https://paginegiappe.it/img/ricette/tofu_natto_kimchi_ponzu.jpg",
       "category": "Piatti conditi",
@@ -285,7 +285,7 @@
     },
     {
       "title": "Yamitsuki Kyabesu",
-      "description": "Il cavolo che te da la rota!",
+      "description": "Ricetta della yamitsuki kyabesu, cavolo cappuccio crudo condito con olio di sesamo, sale e sesamo: un antipasto giapponese vegano che crea dipendenza.",
       "url": "https://paginegiappe.it/ricette/yamitsuki_kyabesu/",
       "image": "https://paginegiappe.it/img/ricette/yamitsuki_kyabesu.jpg",
       "category": "Piatti conditi",
@@ -309,7 +309,7 @@
     },
     {
       "title": "Chicken Nanban",
-      "description": "Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara",
+      "description": "Ricetta del chicken nanban, il pollo fritto di Miyazaki passato nell'uovo, immerso nella salsa agrodolce nanban-zu e servito con salsa tartara giapponese.",
       "url": "https://paginegiappe.it/ricette/chicken-nanban/",
       "image": "https://paginegiappe.it/img/ricette/chicken_nanban.jpg",
       "category": "Fritti",
@@ -334,7 +334,7 @@
     },
     {
       "title": "Enoki Tatsuta-age",
-      "description": "Funghi enoki croccanti e saporiti, il contorno perfetto \"ladro di riso\"",
+      "description": "Ricetta degli enoki tatsuta-age, funghi enoki marinati con aglio e zenzero, passati nella fecola e fritti: croccanti, saporiti, «ladri di riso».",
       "url": "https://paginegiappe.it/ricette/enoki-tatsuta-age/",
       "image": "https://paginegiappe.it/img/ricette/enoki-tatsuta-age.jpg",
       "category": "Fritti",
@@ -391,7 +391,7 @@
     },
     {
       "title": "Riso giapponese in pentola",
-      "description": "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto.",
+      "description": "Come cuocere il riso giapponese in pentola sul fornello, senza cuociriso: la ricetta passo passo, con dosi di acqua e tempi per un risultato perfetto.",
       "url": "https://paginegiappe.it/ricette/riso-giapponese-in-pentola/",
       "image": "https://paginegiappe.it/img/ricette/ciotola-di-riso.jpg",
       "category": "Riso",
@@ -409,7 +409,7 @@
     },
     {
       "title": "Gyudon",
-      "description": "La ciotola di riso con carne di manzo e cipolla",
+      "description": "Ricetta del gyudon, la ciotola di riso giapponese con manzo e cipolla cotti in dashi, salsa di soia, mirin e sake, servita con lo zenzero rosso beni shoga.",
       "url": "https://paginegiappe.it/ricette/gyudon/",
       "image": "https://paginegiappe.it/img/ricette/gyudon.jpg",
       "category": "Riso",
@@ -438,7 +438,7 @@
     },
     {
       "title": "Hamburger Don",
-      "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
+      "description": "Ricetta dell'hamburger don, una ciotola di riso con carne macinata, uova e salsa al ketchup e Worcestershire: un donburi yoshoku facile e veloce.",
       "url": "https://paginegiappe.it/ricette/hamburger-donburi/",
       "image": "https://paginegiappe.it/img/ricette/hamburger_don.jpg",
       "category": "Riso",
@@ -463,7 +463,7 @@
     },
     {
       "title": "Nira shio kombu no maze onigiri",
-      "description": "Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.",
+      "description": "Ricetta dei maze onigiri con erba aglina (nira), shio kombu, katsuobushi e olio di sesamo mescolati al riso caldo: polpette di riso ricche di umami.",
       "url": "https://paginegiappe.it/ricette/nira-shio-kombu-maze-onigiri/",
       "image": "https://paginegiappe.it/img/ricette/nira_shio_kombu_onigiri.jpg",
       "category": "Riso",
@@ -514,7 +514,7 @@
     },
     {
       "title": "Onigiri Kimchi e Asiago",
-      "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
+      "description": "Ricetta degli onigiri con kimchi e formaggio asiago, rosolati in padella finché diventano croccanti: una contaminazione nippo-coreana-italiana golosissima.",
       "url": "https://paginegiappe.it/ricette/onigiri-kimchi-asiago/",
       "image": "https://paginegiappe.it/img/ricette/onigiri_kimchi_asiago.jpg",
       "category": "Riso",
@@ -561,7 +561,7 @@
     },
     {
       "title": "Oyakodon",
-      "description": "L'Oyakodon e' la carbonara giapponese",
+      "description": "Ricetta dell'oyakodon: riso con pollo, cipolla e uova cotti nel dashi con salsa di soia e mirin. La «carbonara giapponese», facile e veloce.",
       "url": "https://paginegiappe.it/ricette/oyakodon/",
       "image": "https://paginegiappe.it/img/ricette/oyakodon.jpg",
       "category": "Riso",
@@ -592,7 +592,7 @@
     },
     {
       "title": "Soboro Don",
-      "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
+      "description": "Ricetta del soboro don, la ciotola di riso giapponese con pollo macinato allo zenzero, uova strapazzate e piselli: colorata, sfiziosa e ricca di proteine.",
       "url": "https://paginegiappe.it/ricette/soboro-don/",
       "image": "https://paginegiappe.it/img/ricette/soboro_don.jpg",
       "category": "Riso",
@@ -624,7 +624,7 @@
     },
     {
       "title": "Takenoko Gohan",
-      "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
+      "description": "Ricetta del takenoko gohan, il riso giapponese di primavera cotto con germogli di bambù, aburaage e dashi, profumato con le foglioline di kinome.",
       "url": "https://paginegiappe.it/ricette/takenoko_gohan/",
       "image": "https://paginegiappe.it/img/ricette/takenoko_gohan.jpg",
       "category": "Riso",
@@ -649,7 +649,7 @@
     },
     {
       "title": "Takenoko to Aburaage no Takikomi Gohan",
-      "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
+      "description": "Ricetta del takikomi gohan con germogli di bambù e aburaage (tofu fritto): riso cotto nel cuociriso con dashi, soia e mirin. Facile e primaverile.",
       "url": "https://paginegiappe.it/ricette/takenoko_to_aburaage_no_takikomi_gohan/",
       "image": "https://paginegiappe.it/img/ricette/takenoko_to_aburaage_no_takikomi_gohan.jpg",
       "category": "Riso",
@@ -681,7 +681,7 @@
     },
     {
       "title": "Takikomi Gohan",
-      "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
+      "description": "Ricetta del takikomi gohan, il riso giapponese cotto nel cuociriso insieme a pollo, shiitake, carote e dashi: un piatto svuotafrigo facile e saporito.",
       "url": "https://paginegiappe.it/ricette/takikomi_gohan/",
       "image": null,
       "category": "Riso",
@@ -738,7 +738,7 @@
     },
     {
       "title": "Kinpira Gobo",
-      "description": "Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.",
+      "description": "Ricetta della kinpira gobo, bardana e carote saltate in padella con salsa di soia, mirin e sesamo: un contorno giapponese vegano, croccante e agrodolce.",
       "url": "https://paginegiappe.it/ricette/kinpira_gobo/",
       "image": "https://paginegiappe.it/img/ricette/kinpira_gobo.jpg",
       "category": "Saltati in padella",
@@ -768,7 +768,7 @@
     },
     {
       "title": "Mugen Oba Nasu",
-      "description": "Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.",
+      "description": "Ricetta delle mugen ōba nasu, melanzane saltate in padella con foglie di shiso e una salsa agrodolce di soia e aceto: un contorno giapponese velocissimo.",
       "url": "https://paginegiappe.it/ricette/mugen_oba_nasu/",
       "image": null,
       "category": "Saltati in padella",
@@ -852,7 +852,7 @@
     },
     {
       "title": "Takenoko e Niku Miso",
-      "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
+      "description": "Ricetta dei germogli di bambù saltati con carne trita, zenzero e glassa al miso: un secondo giapponese di primavera, ricco e saporito, da servire col riso.",
       "url": "https://paginegiappe.it/ricette/takenoko-niku-miso/",
       "image": "https://paginegiappe.it/img/ricette/takenoko_niku_miso.jpg",
       "category": "Saltati in padella",
@@ -883,7 +883,7 @@
     },
     {
       "title": "Bukkake Udon",
-      "description": "Udon freddi con condimento versato sopra.",
+      "description": "Ricetta dei bukkake udon, udon freddi con la salsa versata sopra, daikon grattugiato, zenzero e cipolline: un primo piatto estivo facile e fresco.",
       "url": "https://paginegiappe.it/ricette/bukkake_udon/",
       "image": "https://paginegiappe.it/img/ricette/bukkake_udon.jpg",
       "category": "Noodles",
@@ -909,7 +909,7 @@
     },
     {
       "title": "Hiyashi Tori Dashi Somen",
-      "description": "Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.",
+      "description": "Ricetta dei somen freddi in brodo di pollo e kombu con un tocco di aceto, myoga e shiso: noodles giapponesi rinfrescanti, perfetti per l'estate.",
       "url": "https://paginegiappe.it/ricette/hiyashi_tori_dashi_somen/",
       "image": null,
       "category": "Noodles",
@@ -929,7 +929,7 @@
     },
     {
       "title": "Natto Soba",
-      "description": "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie",
+      "description": "Ricetta dei natto soba, spaghetti di grano saraceno freddi con natto, uovo, cipolline, alga nori e katsuobushi: un primo piatto giapponese estivo e veloce.",
       "url": "https://paginegiappe.it/ricette/natto_soba/",
       "image": "https://paginegiappe.it/img/ricette/natto_soba.jpg",
       "category": "Noodles",
@@ -1013,7 +1013,7 @@
     },
     {
       "title": "Tamago Ankake Udon",
-      "description": "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso.",
+      "description": "Ricetta dei tamago ankake udon: brodo addensato con fecola, uovo filante e zenzero. Una ciotola calda e confortante, ideale quando hai il raffreddore.",
       "url": "https://paginegiappe.it/ricette/tamago_ankake_udon/",
       "image": "https://paginegiappe.it/img/ricette/tamago_ankake_udon.jpg",
       "category": "Noodles",
@@ -1044,7 +1044,7 @@
     },
     {
       "title": "Tantanmen",
-      "description": "Tantanmen: il ramen giapponese nato dal dandanmian del Sichuan, con brodo cremoso al sesamo e latte di soia, carne di maiale piccante, bok choy e cipollotto.",
+      "description": "Ricetta del tantanmen, il ramen giapponese nato dal dandanmian del Sichuan: brodo cremoso al sesamo e latte di soia, maiale piccante e bok choy.",
       "url": "https://paginegiappe.it/ricette/tantanmen/",
       "image": "https://paginegiappe.it/img/ricette/tantanmen.jpg",
       "category": "Noodles",
@@ -1141,7 +1141,7 @@
     },
     {
       "title": "Tori dashi no nyūmen",
-      "description": "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese",
+      "description": "Ricetta del nyūmen, somen in un brodo caldo di ossa di pollo, zenzero e porro: la versione confortante e super economica di un classico giapponese.",
       "url": "https://paginegiappe.it/ricette/tori_dashi_no_nyumen/",
       "image": "https://paginegiappe.it/img/ricette/tori-dashi-nyumen.jpg",
       "category": "Noodles",
@@ -1194,7 +1194,7 @@
     },
     {
       "title": "Udon con Burro e Salsa di Soia",
-      "description": "Il comfort food perfetto, l'equivalente giapponese del nostro \"burro e parmigiano\".",
+      "description": "Ricetta degli udon con burro e salsa di soia, katsuobushi e nori: il comfort food giapponese più semplice, l'equivalente del nostro burro e parmigiano.",
       "url": "https://paginegiappe.it/ricette/udon_burro_e_shoyu/",
       "image": "https://paginegiappe.it/img/ricette/udon_burro_e_shoyu.jpg",
       "category": "Noodles",
@@ -1218,7 +1218,7 @@
     },
     {
       "title": "Udon fatti in casa",
-      "description": "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa.",
+      "description": "Ricetta degli udon fatti in casa con farina, sale e acqua, impastati a mano: la base per ogni piatto di udon, in brodo, freddi, saltati o con la salsa.",
       "url": "https://paginegiappe.it/ricette/udon_fatti_in_casa/",
       "image": "https://paginegiappe.it/img/ricette/udon_fatti_in_casa.jpg",
       "category": "Noodles",
@@ -1239,7 +1239,7 @@
     },
     {
       "title": "Yaki Udon",
-      "description": "Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.",
+      "description": "Ricetta degli yaki udon, saltati in padella con maiale, cavolo, carote e salsa di soia e finiti con katsuobushi: un piatto unico economico e velocissimo.",
       "url": "https://paginegiappe.it/ricette/yaki-udon/",
       "image": "https://paginegiappe.it/img/ricette/yaki_udon.jpg",
       "category": "Noodles",
@@ -1298,7 +1298,7 @@
     },
     {
       "title": "Zaru Soba",
-      "description": "Spaghetti di grano saraceno freddi",
+      "description": "Ricetta degli zaru soba, spaghetti di grano saraceno freddi da intingere nella mentsuyu con nori, cipolline, wasabi e daikon: un classico estivo.",
       "url": "https://paginegiappe.it/ricette/zaru_soba/",
       "image": "https://paginegiappe.it/img/ricette/zaru_soba.jpg",
       "category": "Noodles",
@@ -1318,7 +1318,7 @@
     },
     {
       "title": "Zaru Udon",
-      "description": "Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.",
+      "description": "Ricetta degli zaru udon, gli udon freddi serviti sul vassoio di bambù con salsa tsuyu, nori e wasabi: il primo piatto estivo giapponese più veloce.",
       "url": "https://paginegiappe.it/ricette/zaru-udon/",
       "image": "https://paginegiappe.it/img/ricette/zaru_udon.jpg",
       "category": "Noodles",
@@ -1341,7 +1341,7 @@
     },
     {
       "title": "Chawanmushi",
-      "description": "Budino di uova cotto al vapore",
+      "description": "Ricetta del chawanmushi, il budino salato di uova e dashi cotto al vapore con gamberi, shiitake, ginnan ed edamame: delicato, setoso, un classico.",
       "url": "https://paginegiappe.it/ricette/chawanmushi/",
       "image": "https://paginegiappe.it/img/ricette/chawanmushi.jpg",
       "category": "Al vapore",
@@ -1367,7 +1367,7 @@
     },
     {
       "title": "Hiyashi Nasu",
-      "description": "Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.",
+      "description": "Ricetta delle hiyashi nasu, melanzane cotte al vapore e servite fredde con salsa di soia, katsuobushi e cipolline: un piatto da izakaya semplicissimo.",
       "url": "https://paginegiappe.it/ricette/hiyashi_nasu/",
       "image": "https://paginegiappe.it/img/ricette/hiyashi_nasu.jpg",
       "category": "Al vapore",
@@ -1389,7 +1389,7 @@
     },
     {
       "title": "Sudako con Negi al Vapore",
-      "description": "Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero",
+      "description": "Ricetta dei moscardini con negi al vapore, conditi con una salsa agrodolce di aceto, soia e pepe nero: un antipasto giapponese di mare semplice.",
       "url": "https://paginegiappe.it/ricette/sudako_negi_vapore/",
       "image": null,
       "category": "Al vapore",
@@ -1411,7 +1411,7 @@
     },
     {
       "title": "Chikuzenni",
-      "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
+      "description": "Ricetta del chikuzenni, lo stufato giapponese di Fukuoka con pollo, gobo, radice di loto, konnyaku e shiitake cotti nel dashi: ricco e confortante.",
       "url": "https://paginegiappe.it/ricette/chikuzenni/",
       "image": "https://paginegiappe.it/img/ricette/chikuzenni.jpg",
       "category": "Stufati",
@@ -1473,7 +1473,7 @@
     },
     {
       "title": "Kabocha no Nimono",
-      "description": "La zucca giapponese stufata, un classico contorno autunnale vegano",
+      "description": "Ricetta della kabocha no nimono, la zucca giapponese stufata nel dashi con salsa di soia, mirin e sake: un contorno autunnale vegano, dolce e semplice.",
       "url": "https://paginegiappe.it/ricette/kabocha-no-nimono/",
       "image": "https://paginegiappe.it/img/ricette/kabocha_no_nimono.jpg",
       "category": "Stufati",
@@ -1499,7 +1499,7 @@
     },
     {
       "title": "Buta Kaku-ni",
-      "description": "Pancia di maiale cotta lentamente in salsa di soia",
+      "description": "Ricetta del buta kakuni, pancia di maiale cotta lentamente in salsa di soia, sake, mirin e zenzero, servita con uova sode e daikon: tenera e laccata.",
       "url": "https://paginegiappe.it/ricette/buta_kakuni/",
       "image": "https://paginegiappe.it/img/ricette/kakuni.jpg",
       "category": "Stufati",
@@ -1530,7 +1530,7 @@
     },
     {
       "title": "Nikujaga",
-      "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
+      "description": "Ricetta del nikujaga, lo stufato giapponese di manzo, patate, carote e cipolle cotti nel dashi con soia e mirin: il comfort food della cucina di casa.",
       "url": "https://paginegiappe.it/ricette/nikujaga/",
       "image": "https://paginegiappe.it/img/ricette/nikujaga.jpg",
       "category": "Stufati",
@@ -1557,7 +1557,7 @@
     },
     {
       "title": "Shogayu",
-      "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+      "description": "Ricetta dello shogayu, la bevanda calda giapponese con zenzero fresco grattugiato, amido di patate, miele e limone: ideale per scaldarsi in inverno.",
       "url": "https://paginegiappe.it/ricette/shogayu/",
       "image": "https://paginegiappe.it/img/ricette/shogayu.jpg",
       "category": "Bevande",
@@ -1579,7 +1579,7 @@
     },
     {
       "title": "Oshiruko",
-      "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
+      "description": "Ricetta dell'oshiruko, la zuppa dolce giapponese di fagioli azuki con mochi grigliati: un dolce invernale vegano, reso celebre dall'anime One Piece.",
       "url": "https://paginegiappe.it/ricette/oshiruko/",
       "image": "https://paginegiappe.it/img/ricette/oshiruko.jpg",
       "category": "Dolci",
@@ -1601,7 +1601,7 @@
     },
     {
       "title": "Warabi Mochi",
-      "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
+      "description": "Ricetta del warabi mochi, il dolce estivo giapponese gelatinoso e quasi trasparente, fatto con fecola di patate e servito freddo con kinako e kuromitsu.",
       "url": "https://paginegiappe.it/ricette/warabi-mochi/",
       "image": "https://paginegiappe.it/img/ricette/warabi_mochi.jpg",
       "category": "Dolci",
@@ -1642,7 +1642,7 @@
     },
     {
       "title": "Mentsuyu",
-      "description": "Il brodo per immergere soba e udon",
+      "description": "Ricetta della mentsuyu fatta in casa con salsa di soia, mirin, sake, kombu e katsuobushi: la base concentrata per soba, udon e somen, freddi o in brodo.",
       "url": "https://paginegiappe.it/ricette/mentsuyu/",
       "image": "https://paginegiappe.it/img/ricette/mentsuyu.jpg",
       "category": "Brodi",
@@ -1667,7 +1667,7 @@
     },
     {
       "title": "Dashi Vegano",
-      "description": "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake.",
+      "description": "Ricetta del dashi vegano con alga kombu e funghi shiitake: il brodo base della cucina giapponese in versione vegetale, ricco di umami per zuppe e salse.",
       "url": "https://paginegiappe.it/ricette/dashi_vegan/",
       "image": null,
       "category": "Brodi",
@@ -1688,7 +1688,7 @@
     },
     {
       "title": "Furikake",
-      "description": "Condimento secco per riso",
+      "description": "Ricetta del furikake fatto in casa con alga kombu, nori, katsuobushi e sesamo: il condimento secco giapponese da spolverare sul riso bianco.",
       "url": "https://paginegiappe.it/ricette/furikake/",
       "image": "https://paginegiappe.it/img/ricette/furikake.jpg",
       "category": "Condimenti",
@@ -1706,11 +1706,11 @@
         "Semi di Sesamo",
         "Alga nori"
       ],
-      "instructions": "Il furikake e' un condimento per il riso, ed e' estremamente popolare.\nIo lo uso per recuperare il katsuobushi e l'alga kombu che uso per il dashi.\nSiccome e' secco si conserva per un sacco, e' supercomodo, e ci potete condire il riso bianco o gli onigiri quando andate di fretta o non avete niente da mangiare.\n\nPer il condimento\n- 1 parte di zucchero\n- 2 parti di aceto di riso (devo provare a sostituirlo con il sake)\n- 2 parti di mirin\n- 2.5 parti di salsa di soia\n- 1 parte di acqua\n\n(I piu' attenti avranno notato che praticamente e' salsa Teriyaki)\n\nSe il Katsuobushi e' nuovo, prendetene una bella manciata e tostatelo in padella, come si fa col sesamo (ovvero a fuoco medio, senza coperchio, muovendolo spesso e togliendolo quando inizia a imbrunire)\n\nSe invece e' usato, strizzatelo benissimo, e cercate di sfilacciarlo il piu' possibile prima di metterlo in padella. Poi mettetelo in una padella bella ampia, in modo che non tenda ad appallottolarsi, e fare come sopra, ma con molto piu' tempo ed attenzione.\n\nQuando il Katsuobushi e' bello tostato, sbriciolatelo senza pieta' (si ma fate pezzetti, non sabbia...)\n\nL'alga kombu, se e' nuova ed essiccata, mettetela a bagno un po' per ammorbidirla, senno' finisce che ci rompete il coltello. E poi, nuova o usata che sia, fatela a quadratini di mezzo centimetro di lato.\n\nTostate i semi di sesamo (come se fosse Katsuobushi), senza distrarvi e a fuoco medio-basso, perche' come vi distraete si carbonizzano immediatamente.\n\nSbriciolate l'alga nori con le mani, da molta soddisfazione. Anche qui attenti a non fare l'Aonori per sbaglio.\n\nComunque, siccome la kombu, cosi come e', e' dura da morire, mettetela in una padella, e metteteci tutto il condimento.\nFate andare a fuoco basso, finche' il liquido non si sara' ritirato, e l'alga kombu ammorbidita. Se l'alga kombu e' ancora dura, aggiungete un po' di acqua e fate andare ancora.\n\nQuando il liquido avra' raggiunto la densita' della salsa Teriyaki quando e' pronta (ho imparato da mia madre a dare sempre istruzioni utilissime), spegnete il fuoco e aggiungete il katsuobushi, i semi di sesamo e l'alga nori, e mescolate bene.\n\nAlla fine vengono tutte palline ammappazzate ma non vi preccupate. Mettete tutto in forno su un bel foglio di carta da forno, a bassa temperatura (70-75 gradi), e ogni tanto aprite il forno, mescolate, sfragnate, e richiudete, finche' non sara' tutto bello secco e croccante. A questo punto dategli un'ultima sfragnata e mettete in un barattolo, e ciaone dal Giappone."
+      "instructions": "Il furikake e' un condimento per il riso, ed e' estremamente popolare.\nIo lo uso per recuperare il katsuobushi e l'alga kombu che uso per il dashi.\nSiccome e' secco si conserva per un sacco, e' supercomodo, e ci potete condire il riso bianco o gli onigiri quando andate di fretta o non avete niente da mangiare.\n\nSe vuoi sapere cos'è il furikake, quali varianti esistono e dove comprarlo già pronto, leggi la guida al furikake.\n\nPer il condimento\n- 1 parte di zucchero\n- 2 parti di aceto di riso (devo provare a sostituirlo con il sake)\n- 2 parti di mirin\n- 2.5 parti di salsa di soia\n- 1 parte di acqua\n\n(I piu' attenti avranno notato che praticamente e' salsa Teriyaki)\n\nSe il Katsuobushi e' nuovo, prendetene una bella manciata e tostatelo in padella, come si fa col sesamo (ovvero a fuoco medio, senza coperchio, muovendolo spesso e togliendolo quando inizia a imbrunire)\n\nSe invece e' usato, strizzatelo benissimo, e cercate di sfilacciarlo il piu' possibile prima di metterlo in padella. Poi mettetelo in una padella bella ampia, in modo che non tenda ad appallottolarsi, e fare come sopra, ma con molto piu' tempo ed attenzione.\n\nQuando il Katsuobushi e' bello tostato, sbriciolatelo senza pieta' (si ma fate pezzetti, non sabbia...)\n\nL'alga kombu, se e' nuova ed essiccata, mettetela a bagno un po' per ammorbidirla, senno' finisce che ci rompete il coltello. E poi, nuova o usata che sia, fatela a quadratini di mezzo centimetro di lato.\n\nTostate i semi di sesamo (come se fosse Katsuobushi), senza distrarvi e a fuoco medio-basso, perche' come vi distraete si carbonizzano immediatamente.\n\nSbriciolate l'alga nori con le mani, da molta soddisfazione. Anche qui attenti a non fare l'Aonori per sbaglio.\n\nComunque, siccome la kombu, cosi come e', e' dura da morire, mettetela in una padella, e metteteci tutto il condimento.\nFate andare a fuoco basso, finche' il liquido non si sara' ritirato, e l'alga kombu ammorbidita. Se l'alga kombu e' ancora dura, aggiungete un po' di acqua e fate andare ancora.\n\nQuando il liquido avra' raggiunto la densita' della salsa Teriyaki quando e' pronta (ho imparato da mia madre a dare sempre istruzioni utilissime), spegnete il fuoco e aggiungete il katsuobushi, i semi di sesamo e l'alga nori, e mescolate bene.\n\nAlla fine vengono tutte palline ammappazzate ma non vi preccupate. Mettete tutto in forno su un bel foglio di carta da forno, a bassa temperatura (70-75 gradi), e ogni tanto aprite il forno, mescolate, sfragnate, e richiudete, finche' non sara' tutto bello secco e croccante. A questo punto dategli un'ultima sfragnata e mettete in un barattolo, e ciaone dal Giappone."
     },
     {
       "title": "Kinako",
-      "description": "Il kinako è la farina di soia tostata giallo dorata dei dolci giapponesi: come prepararla in casa con soia secca, una padella e un tritatutto.",
+      "description": "Ricetta del kinako fatto in casa: la farina di soia tostata, giallo dorata, dei dolci giapponesi, preparata con soia secca, una padella e un tritatutto.",
       "url": "https://paginegiappe.it/ricette/kinako/",
       "image": "https://paginegiappe.it/img/ricette/kinako.jpg",
       "category": "Condimenti",
@@ -1791,7 +1791,7 @@
     },
     {
       "title": "Salsa Takoyaki",
-      "description": "Salsa per i takoyaki",
+      "description": "Ricetta della salsa takoyaki fatta in casa con ketchup, salsa Worcestershire, mentsuyu e zucchero: densa e agrodolce, pronta in pochi minuti.",
       "url": "https://paginegiappe.it/ricette/salsa_takoyaki/",
       "image": null,
       "category": "Salse",
@@ -1910,7 +1910,7 @@
     },
     {
       "title": "Prepare il pesce per sushi e sashimi",
-      "description": "Come preparare il pesce per sushi e sashimi",
+      "description": "Come preparare in casa il pesce per sushi e sashimi: salmone e sgombro sotto sale, sciacquati, marinati nell'aceto di riso e congelati, passo passo.",
       "url": "https://paginegiappe.it/ricette/preparazione_pesce_sushi_sashimi/",
       "image": null,
       "category": "Sushi",
@@ -1922,7 +1922,7 @@
     },
     {
       "title": "Sushisu",
-      "description": "Il condimento per il riso per il sushi",
+      "description": "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero.",
       "url": "https://paginegiappe.it/ricette/sushisu/",
       "image": null,
       "category": "Sushi",
@@ -1957,7 +1957,7 @@
     },
     {
       "title": "Osuimono Vegano",
-      "description": "Zuppa trasparente e delicatissima, una versione vegana facile facile.",
+      "description": "Ricetta dell'osuimono vegano, la zuppa giapponese trasparente e delicatissima a base di dashi con daikon, carota e cipolline: leggera e facile.",
       "url": "https://paginegiappe.it/ricette/osuimono/",
       "image": null,
       "category": "Zuppe",
@@ -2002,7 +2002,7 @@
     },
     {
       "title": "Sūpu Gyōza",
-      "description": "Sūpu Gyōza: una variante calda e confortante dei classici gyoza, cotti direttamente in un saporito brodo di dashi, soia e mirin con cavolo cinese e carote.",
+      "description": "Ricetta dei sūpu gyōza, i gyoza cotti direttamente in un brodo di dashi, soia e mirin con cavolo cinese e carote: una zuppa calda e confortante.",
       "url": "https://paginegiappe.it/ricette/supu_gyoza/",
       "image": "https://paginegiappe.it/img/ricette/supu_gyoza.jpg",
       "category": "Zuppe",
@@ -2030,7 +2030,7 @@
     },
     {
       "title": "Tofu in \"stracciatella\" con verdure",
-      "description": "Una ricetta buona, economica, sana, proteica e facile da fare.",
+      "description": "Ricetta della zuppa di tofu e uova in «stracciatella» con carote, shiitake e cipolline in dashi addensato: economica, sana, proteica e facile.",
       "url": "https://paginegiappe.it/ricette/zuppa_di_tofu_e_uova/",
       "image": "https://paginegiappe.it/img/ricette/tofu_and_eggs.jpg",
       "category": "Zuppe",
@@ -2059,7 +2059,7 @@
     },
     {
       "title": "Tonjiru",
-      "description": "La zuppa giapponese più confortante, un \"reset dell'anima\" ricco di maiale e verdure di radice.",
+      "description": "Ricetta del tonjiru, la zuppa di miso giapponese con pancetta di maiale, daikon, carote, taro e konnyaku: un piatto unico invernale caldo e confortante.",
       "url": "https://paginegiappe.it/ricette/tonjiru/",
       "image": "https://paginegiappe.it/img/ricette/tonjiru.jpg",
       "category": "Zuppe",
@@ -2095,7 +2095,7 @@
     },
     {
       "title": "Zuppa di Miso Vegana",
-      "description": "La versione vegana della zuppa di miso.",
+      "description": "Ricetta della zuppa di miso vegana con dashi vegetale, alga wakame, tofu e cipolline: il misoshiru senza pesce, facile e pronto in pochi minuti.",
       "url": "https://paginegiappe.it/ricette/zuppa_di_miso_vegana/",
       "image": "https://paginegiappe.it/img/ricette/vegan_misoshiru.jpg",
       "category": "Zuppe",
@@ -2117,7 +2117,7 @@
     },
     {
       "title": "Wakatake",
-      "description": "Una zuppa giapponese facilissima, velocissima e buonissima a base di germogli di bambù e alga wakame.",
+      "description": "Ricetta della zuppa wakatake, con germogli di bambù e alga wakame in un brodo dashi leggero: una zuppa giapponese di primavera facile e velocissima.",
       "url": "https://paginegiappe.it/ricette/wakatake/",
       "image": "https://paginegiappe.it/img/ricette/wakatake.jpg",
       "category": "Zuppe",
@@ -2142,7 +2142,7 @@
     },
     {
       "title": "Zuppa di Miso e Funghi Vegana",
-      "description": "Una zuppa di miso vegana, perfetta per l'autunno, con shiitake, enoki e miso rosso.",
+      "description": "Ricetta della zuppa di miso vegana ai funghi, con shiitake secchi, enoki, alga kombu e miso rosso: calda, profonda di umami, perfetta per l'autunno.",
       "url": "https://paginegiappe.it/ricette/zuppa-miso-funghi-vegana/",
       "image": "https://paginegiappe.it/img/ricette/zuppa-miso-funghi.jpg",
       "category": "Zuppe",
@@ -2167,7 +2167,7 @@
     },
     {
       "title": "Daikon-dzuke (大根の漬物)",
-      "description": "Daikon piccante sott'aceto",
+      "description": "Ricetta del daikon sottaceto piccante giapponese con aceto di riso, sake, sale e peperoncino: uno tsukemono vegano e croccante da preparare in casa.",
       "url": "https://paginegiappe.it/ricette/daikon_dzuke/",
       "image": null,
       "category": "Marinati",
@@ -2191,7 +2191,7 @@
     },
     {
       "title": "Daikon Shiokombuzuke",
-      "description": "Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!",
+      "description": "Ricetta del daikon marinato con shio kombu, sesamo, olio di sesamo e salsa di soia: uno tsukemono vegano veloce, croccante e una vera bomba di umami.",
       "url": "https://paginegiappe.it/ricette/daikon_shiokombuzuke/",
       "image": "https://paginegiappe.it/img/ricette/daikon_shiokombuzuke.jpg",
       "category": "Marinati",
@@ -2218,7 +2218,7 @@
     },
     {
       "title": "Gari",
-      "description": "Zenzero marinato",
+      "description": "Ricetta del gari, lo zenzero sottaceto che accompagna il sushi: fettine sottili di zenzero fresco salate, sbollentate e marinate nell'amazu agrodolce.",
       "url": "https://paginegiappe.it/ricette/gari/",
       "image": null,
       "category": "Marinati",
@@ -2235,7 +2235,7 @@
     },
     {
       "title": "Kyuri no Tsukemono",
-      "description": "Cetrioli sottaceto veloci",
+      "description": "Ricetta dei kyuri no tsukemono, cetrioli giapponesi sottaceto veloci con sale, aceto per sushi e senape karashi: croccanti e pronti in poco tempo.",
       "url": "https://paginegiappe.it/ricette/kyuri_no_tsukemono/",
       "image": "https://paginegiappe.it/img/ricette/kyuri_no_tsukemono.jpg",
       "category": "Marinati",
@@ -2281,7 +2281,7 @@
     },
     {
       "title": "Ninniku no Misozuke",
-      "description": "Aglio conservato sotto miso",
+      "description": "Ricetta del ninniku no misozuke, spicchi d'aglio conservati nel miso chiaro con mirin e sake: un condimento giapponese vegano da preparare in casa.",
       "url": "https://paginegiappe.it/ricette/ninniku_no_misozuke/",
       "image": null,
       "category": "Marinati",
@@ -2303,7 +2303,7 @@
     },
     {
       "title": "Ninniku Shoyuzuke (ニンニク醤油漬け)",
-      "description": "Aglio conservato in salsa di soia",
+      "description": "Ricetta del ninniku shoyuzuke, aglio conservato in salsa di soia con aceto di riso e zucchero: un condimento vegano e una salsa all'aglio pronta all'uso.",
       "url": "https://paginegiappe.it/ricette/ninniku_shoyuzuke/",
       "image": null,
       "category": "Marinati",
@@ -2361,7 +2361,7 @@
     },
     {
       "title": "Harami Kushi",
-      "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
+      "description": "Ricetta degli harami kushi, spiedini di diaframma di manzo cotti in padella di ferro in tre varianti: sale e pepe, marinati, teriyaki e aceto.",
       "url": "https://paginegiappe.it/ricette/harami_kushi/",
       "image": "https://paginegiappe.it/img/ricette/harami_kushi.jpg",
       "category": "Griglia",
@@ -2389,7 +2389,7 @@
     },
     {
       "title": "Isobeyaki",
-      "description": "Mochi grigliato avvolto nell'alga nori, uno snack semplice e \"pericolosamente\" buono",
+      "description": "Ricetta dell'isobeyaki, il mochi grigliato spennellato di salsa di soia e avvolto nell'alga nori: uno snack giapponese vegano semplice e irresistibile.",
       "url": "https://paginegiappe.it/ricette/isobeyaki/",
       "image": "https://paginegiappe.it/img/ricette/isobeyaki.jpg",
       "category": "Griglia",
@@ -2411,7 +2411,7 @@
     },
     {
       "title": "Nasu Dengaku",
-      "description": "Melanzane al miso",
+      "description": "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice.",
       "url": "https://paginegiappe.it/ricette/nasu_dengaku/",
       "image": "https://paginegiappe.it/img/ricette/nasudengaku.jpg",
       "category": "Griglia",
@@ -2428,7 +2428,7 @@
     },
     {
       "title": "Nasu no Yaki-bitashi",
-      "description": "Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.",
+      "description": "Ricetta delle nasu no yaki-bitashi, melanzane grigliate con due cucchiai d'olio e lasciate in un brodo di dashi, soia e mirin: tenere, succose e leggere.",
       "url": "https://paginegiappe.it/ricette/nasu_no_yaki-bitashi/",
       "image": null,
       "category": "Griglia",
@@ -2576,7 +2576,7 @@
     },
     {
       "title": "Yakitori",
-      "description": "Spiedini giapponesi",
+      "description": "Ricetta degli yakitori, gli spiedini di pollo grigliati dello street food giapponese: i tagli più usati, dalla coscia alla pelle, con sale o tare.",
       "url": "https://paginegiappe.it/ricette/yakitori/",
       "image": "https://paginegiappe.it/img/ricette/yakitori.webp",
       "category": "Griglia",
@@ -2591,7 +2591,7 @@
     },
     {
       "title": "Yurin Butakoma",
-      "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
+      "description": "Ricetta dello yurin butakoma: fettine di maiale passate nella fecola, saltate in padella e glassate con ponzu, soia, aglio e sake. Pronto in 5 minuti.",
       "url": "https://paginegiappe.it/ricette/yurin_butakoma/",
       "image": "https://paginegiappe.it/img/ricette/yurin_butakoma.jpg",
       "category": "Griglia",
@@ -2672,7 +2672,7 @@
       "url": "https://paginegiappe.it/ingredienti/furikake/",
       "image": "https://paginegiappe.it/img/ingredienti/furikake.jpg",
       "tags": [],
-      "content": "Il furikake è una granella secca usata per condire il riso. In pratica è uno di quei condimenti giapponesi che sembrano semplici, ma dietro hanno un mondo intero. Nasce come accompagnamento per il riso bianco, quello “plain”, ma oggi è una presenza fissa ovunque: in casa, nei bento, nelle mense e nei konbini.\n\nSoprattutto sugli onigiri, il furikake serve sia a dare una spinta di sapore immediata, sia a rendere il riso visivamente meno monotono. Se mangi riso spesso, prima o poi il furikake entra nella tua vita come una delle scorciatoie migliori per variare i pasti senza stravolgere la cucina.\n\nLe Varianti\n\nLa cosa bella è che non esiste un solo furikake. È più una categoria di prodotto che una ricetta univoca. Può essere fatto con ingredienti completamente vegetali oppure contenere pesce o carne. Spesso tra gli ingredienti troviamo anche zucchero, sale, salsa di soia in polvere, mirin e vari aromi. Il risultato è sempre un mix bilanciato di sapido, umami e, a volte, dolce.\n\nEcco alcuni esempi classici:\n\n* Nori e Sesamo: Il più classico, con alga nori e semi di sesamo.\n* Katsuobushi: Con scaglie di tonnetto essiccato (katsuobushi), per un sapore affumicato e intenso.\n* Tamago: Versioni dolci a base di uova.\n* Pesce: Versioni con salmone o merluzzo essiccati.\n* Wasabi: Varianti più pungenti a base di wasabi\n* Gusto piatto: Esistono furikake ispirati a piatti famosi, come il Sukiyaki o l'Unagi (anguilla), dolci e intensi.\n\nCome usarlo (non solo sul riso)\n\nAnche se nasce per il riso, in Giappone è normalissimo usarlo in modo creativo ovunque serva un colpo di sapore veloce:\n\n* Sugli onigiri\n* Sulle uova strapazzate o omelette\n* Sulle verdure saltate\n* Sull'insalata di patate (potetosarada)\n* Sul tofu fresco\n* Sui popcorn (sì, davvero!)\n\nVideo\n\nDomande frequenti sul furikake\n\nCos'è il furikake?\nIl furikake è una granella secca giapponese usata per condire il riso bianco. È un mix bilanciato di alga nori, sesamo, sale, a volte zucchero e spesso katsuobushi (tonnetto essiccato), pesce o vegetali aromatici, che aggiunge umami e croccantezza al riso e ad altri piatti.\n\nDove comprare il furikake in Italia?\nIl furikake si trova nei negozi di alimentari asiatici e nelle sezioni etniche dei supermercati più forniti. Esistono decine di varianti: la versione \"nori sesamo\" è la più diffusa e versatile per iniziare.\n\nDifferenza tra furikake e kizami nori?\nIl kizami nori è semplicemente alga nori tagliata a striscioline. Il furikake è invece un condimento composto: contiene nori, ma anche sesamo, sale, zucchero e altri ingredienti macinati o essiccati. Il furikake è un condimento \"completo\", il kizami nori è una guarnizione mono-ingrediente."
+      "content": "Il furikake è una granella secca usata per condire il riso. In pratica è uno di quei condimenti giapponesi che sembrano semplici, ma dietro hanno un mondo intero. Nasce come accompagnamento per il riso bianco, quello “plain”, ma oggi è una presenza fissa ovunque: in casa, nei bento, nelle mense e nei konbini.\n\nSoprattutto sugli onigiri, il furikake serve sia a dare una spinta di sapore immediata, sia a rendere il riso visivamente meno monotono. Se mangi riso spesso, prima o poi il furikake entra nella tua vita come una delle scorciatoie migliori per variare i pasti senza stravolgere la cucina.\n\nSe preferisci prepararlo da te, ecco la ricetta del furikake fatto in casa, che recupera il katsuobushi e il kombu avanzati dal dashi.\n\nLe Varianti\n\nLa cosa bella è che non esiste un solo furikake. È più una categoria di prodotto che una ricetta univoca. Può essere fatto con ingredienti completamente vegetali oppure contenere pesce o carne. Spesso tra gli ingredienti troviamo anche zucchero, sale, salsa di soia in polvere, mirin e vari aromi. Il risultato è sempre un mix bilanciato di sapido, umami e, a volte, dolce.\n\nEcco alcuni esempi classici:\n\n* Nori e Sesamo: Il più classico, con alga nori e semi di sesamo.\n* Katsuobushi: Con scaglie di tonnetto essiccato (katsuobushi), per un sapore affumicato e intenso.\n* Tamago: Versioni dolci a base di uova.\n* Pesce: Versioni con salmone o merluzzo essiccati.\n* Wasabi: Varianti più pungenti a base di wasabi\n* Gusto piatto: Esistono furikake ispirati a piatti famosi, come il Sukiyaki o l'Unagi (anguilla), dolci e intensi.\n\nCome usarlo (non solo sul riso)\n\nAnche se nasce per il riso, in Giappone è normalissimo usarlo in modo creativo ovunque serva un colpo di sapore veloce:\n\n* Sugli onigiri\n* Sulle uova strapazzate o omelette\n* Sulle verdure saltate\n* Sull'insalata di patate (potetosarada)\n* Sul tofu fresco\n* Sui popcorn (sì, davvero!)\n\nVideo\n\nDomande frequenti sul furikake\n\nCos'è il furikake?\nIl furikake è una granella secca giapponese usata per condire il riso bianco. È un mix bilanciato di alga nori, sesamo, sale, a volte zucchero e spesso katsuobushi (tonnetto essiccato), pesce o vegetali aromatici, che aggiunge umami e croccantezza al riso e ad altri piatti.\n\nDove comprare il furikake in Italia?\nIl furikake si trova nei negozi di alimentari asiatici e nelle sezioni etniche dei supermercati più forniti. Esistono decine di varianti: la versione \"nori sesamo\" è la più diffusa e versatile per iniziare.\n\nDifferenza tra furikake e kizami nori?\nIl kizami nori è semplicemente alga nori tagliata a striscioline. Il furikake è invece un condimento composto: contiene nori, ma anche sesamo, sale, zucchero e altri ingredienti macinati o essiccati. Il furikake è un condimento \"completo\", il kizami nori è una guarnizione mono-ingrediente."
     },
     {
       "title": "Ginnan",

@@ -1,8 +1,10 @@
 ---
 title: Okura no shōga-jōyu ae
+seo_title: "Okra alla giapponese: ricetta con zenzero e soia"
+nome_giapponese: "オクラの生姜醤油和え"
 sidebar_custom_props:
   subtitle: L'okra sbollentata con zenzero e soia
-description: Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.
+description: "Ricetta dell'okra alla giapponese, sbollentata e condita con salsa di soia e zenzero fresco: un contorno vegano velocissimo, leggero e salutare."
 slug: /ricette/okura-no-shoga-joyu-ae
 image: /img/ricette/okura-no-shoga-joyu-ae.jpg
 ingredients:

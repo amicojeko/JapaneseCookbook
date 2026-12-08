@@ -1,6 +1,7 @@
 ---
 title: "Yakisoba"
 seo_title: "Yakisoba: ricetta dei noodles saltati giapponesi"
+nome_giapponese: "焼きそば"
 sidebar_custom_props:
   subtitle: Noodles saltati in padella
 description: "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo."

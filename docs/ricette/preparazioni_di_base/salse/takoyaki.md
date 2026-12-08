@@ -1,8 +1,10 @@
 ---
 title: Salsa Takoyaki
+seo_title: "Salsa takoyaki: ricetta fatta in casa"
+nome_giapponese: "たこ焼きソース"
 sidebar_custom_props:
   subtitle: Salsa densa per takoyaki
-description: Salsa per i takoyaki
+description: "Ricetta della salsa takoyaki fatta in casa con ketchup, salsa Worcestershire, mentsuyu e zucchero: densa e agrodolce, pronta in pochi minuti."
 slug: /ricette/salsa_takoyaki
 ingredients:
 - ketchup

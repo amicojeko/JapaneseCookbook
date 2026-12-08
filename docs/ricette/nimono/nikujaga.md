@@ -1,8 +1,10 @@
 ---
 title: Nikujaga
+seo_title: "Nikujaga: ricetta dello stufato di carne e patate"
+nome_giapponese: "肉じゃが"
 sidebar_custom_props:
   subtitle: Stufato di carne e patate
-description: "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese"
+description: "Ricetta del nikujaga, lo stufato giapponese di manzo, patate, carote e cipolle cotti nel dashi con soia e mirin: il comfort food della cucina di casa."
 slug: /ricette/nikujaga
 image: /img/ricette/nikujaga.jpg
 ingredients:

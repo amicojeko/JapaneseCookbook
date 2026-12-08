@@ -1,6 +1,9 @@
 ---
 title: Bieta gialla ohitashi
-description: Un contorno di verdure vegano, senza grassi e ricco di storia
+seo_title: "Bietola alla giapponese (ohitashi): ricetta al dashi"
+sidebar_custom_props:
+  subtitle: "Bieta sbollentata nel dashi"
+description: "Ricetta dell'ohitashi di bieta gialla, sbollentata e lasciata insaporire in dashi, mirin e salsa di soia: un contorno giapponese vegano e senza grassi."
 slug: /ricette/bieta-gialla-ohitashi
 image: /img/ricette/bieta-ohitashi.jpg
 ingredients:

@@ -1,8 +1,10 @@
 ---
 title: Tamago Ankake Udon
+seo_title: "Udon con uovo in brodo denso (ankake): ricetta"
+nome_giapponese: "卵あんかけうどん"
 sidebar_custom_props:
   subtitle: Udon con brodo denso e uovo
-description: "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso."
+description: "Ricetta dei tamago ankake udon: brodo addensato con fecola, uovo filante e zenzero. Una ciotola calda e confortante, ideale quando hai il raffreddore."
 slug: /ricette/tamago_ankake_udon
 image: /img/ricette/tamago_ankake_udon.jpg
 ingredients:

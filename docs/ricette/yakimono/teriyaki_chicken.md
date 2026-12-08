@@ -1,6 +1,9 @@
 ---
 title: "Pollo Teriyaki"
 seo_title: "Pollo teriyaki: ricetta giapponese originale"
+nome_giapponese: "照り焼きチキン"
+sidebar_custom_props:
+  subtitle: "Pollo glassato in padella"
 description: "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione."
 slug: /ricette/pollo_teriyaki
 ingredients:

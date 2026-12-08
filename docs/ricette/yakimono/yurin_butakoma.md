@@ -1,8 +1,9 @@
 ---
 title: Yurin Butakoma
+seo_title: "Maiale croccante caramellato (yurin butakoma): ricetta"
 sidebar_custom_props:
   subtitle: Maiale croccante e caramellato in padella
-description: "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso."
+description: "Ricetta dello yurin butakoma: fettine di maiale passate nella fecola, saltate in padella e glassate con ponzu, soia, aglio e sake. Pronto in 5 minuti."
 slug: /ricette/yurin_butakoma
 image: /img/ricette/yurin_butakoma.jpg
 ingredients:

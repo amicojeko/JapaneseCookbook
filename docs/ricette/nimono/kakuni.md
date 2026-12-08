@@ -1,8 +1,10 @@
 ---
 title: Buta Kaku-ni
+seo_title: "Buta kakuni: ricetta della pancia di maiale brasata"
+nome_giapponese: "豚の角煮"
 sidebar_custom_props:
   subtitle: Pancia di maiale stufata
-description: Pancia di maiale cotta lentamente in salsa di soia
+description: "Ricetta del buta kakuni, pancia di maiale cotta lentamente in salsa di soia, sake, mirin e zenzero, servita con uova sode e daikon: tenera e laccata."
 slug: /ricette/buta_kakuni
 image: /img/ricette/kakuni.jpg
 ingredients:

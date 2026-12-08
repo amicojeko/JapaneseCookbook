@@ -1,6 +1,7 @@
 ---
 title: "Nikiri Sauce"
 seo_title: "Salsa nikiri: ricetta per sushi e nigiri"
+nome_giapponese: "煮切り醤油"
 sidebar_custom_props:
   subtitle: Salsa glassante per sushi
 description: "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione."

@@ -1,8 +1,10 @@
 ---
 title: Udon con Burro e Salsa di Soia
+seo_title: "Udon con burro e salsa di soia: ricetta facile"
+nome_giapponese: "バター醤油うどん"
 sidebar_custom_props:
   subtitle: Comfort food semplice giapponese
-description: Il comfort food perfetto, l'equivalente giapponese del nostro "burro e parmigiano".
+description: "Ricetta degli udon con burro e salsa di soia, katsuobushi e nori: il comfort food giapponese più semplice, l'equivalente del nostro burro e parmigiano."
 slug: /ricette/udon_burro_e_shoyu
 image: /img/ricette/udon_burro_e_shoyu.jpg
 ingredients:

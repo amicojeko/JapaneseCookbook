@@ -1,8 +1,9 @@
 ---
 title: Takenoko e Niku Miso
+seo_title: "Germogli di bambù con carne e miso: ricetta giapponese"
 sidebar_custom_props:
   subtitle: Bambù spadellato con carne e miso
-description: Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.
+description: "Ricetta dei germogli di bambù saltati con carne trita, zenzero e glassa al miso: un secondo giapponese di primavera, ricco e saporito, da servire col riso."
 slug: /ricette/takenoko-niku-miso
 image: /img/ricette/takenoko_niku_miso.jpg
 ingredients:

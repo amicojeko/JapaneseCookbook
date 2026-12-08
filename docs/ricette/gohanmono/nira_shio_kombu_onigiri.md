@@ -1,8 +1,10 @@
 ---
 title: Nira shio kombu no maze onigiri
+seo_title: "Maze onigiri con nira e shio kombu: ricetta"
+nome_giapponese: "ニラ塩昆布の混ぜおにぎり"
 sidebar_custom_props:
   subtitle: Onigiri misti con erba aglina e alga kombu
-description: Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.
+description: "Ricetta dei maze onigiri con erba aglina (nira), shio kombu, katsuobushi e olio di sesamo mescolati al riso caldo: polpette di riso ricche di umami."
 slug: /ricette/nira-shio-kombu-maze-onigiri
 image: /img/ricette/nira_shio_kombu_onigiri.jpg
 ingredients:

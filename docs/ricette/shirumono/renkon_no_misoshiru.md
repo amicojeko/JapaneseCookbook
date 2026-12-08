@@ -1,5 +1,7 @@
 ---
 title: Renkon no Misoshiru
+seo_title: "Zuppa di miso con radice di loto: ricetta di Halloween"
+nome_giapponese: "れんこんの味噌汁"
 sidebar_custom_props:
   subtitle: La zuppa di teschi di Halloween
 description: "Zuppa di miso vegana con fette di radice di loto intagliate a teschio: la ricetta di Halloween spaventosamente facile, bella e buona."

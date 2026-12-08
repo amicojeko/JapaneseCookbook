@@ -1,5 +1,7 @@
 ---
 title: Nametake
+seo_title: "Nametake: ricetta dei funghi enoki in salsa di soia"
+nome_giapponese: "なめたけ"
 sidebar_custom_props:
   subtitle: Funghi Enoki glassati in salsa di soia
 description: Una ricetta giapponese "casalinga" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.

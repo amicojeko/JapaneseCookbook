@@ -1,8 +1,10 @@
 ---
 title: Ninniku no Misozuke
+seo_title: "Aglio sotto miso (ninniku no misozuke): ricetta"
+nome_giapponese: "にんにくの味噌漬け"
 sidebar_custom_props:
   subtitle: Aglio fermentato nel miso
-description: Aglio conservato sotto miso
+description: "Ricetta del ninniku no misozuke, spicchi d'aglio conservati nel miso chiaro con mirin e sake: un condimento giapponese vegano da preparare in casa."
 slug: /ricette/ninniku_no_misozuke
 ingredients:
 - mirin

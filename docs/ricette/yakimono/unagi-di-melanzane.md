@@ -1,5 +1,7 @@
 ---
 title: Unagi di melanzane
+seo_title: "Unagi di melanzane: ricetta vegana della finta anguilla"
+nome_giapponese: "なすの蒲焼き"
 sidebar_custom_props:
   subtitle: La melanzana che voleva essere un'anguilla
 description: La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.

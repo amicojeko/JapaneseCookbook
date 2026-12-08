@@ -1,6 +1,8 @@
 ---
 title: Zaru Soba
-description: Spaghetti di grano saraceno freddi
+seo_title: "Zaru soba: ricetta dei noodles di grano saraceno freddi"
+nome_giapponese: "ざるそば"
+description: "Ricetta degli zaru soba, spaghetti di grano saraceno freddi da intingere nella mentsuyu con nori, cipolline, wasabi e daikon: un classico estivo."
 slug: /ricette/zaru_soba
 image: /img/ricette/zaru_soba.jpg
 sidebar_custom_props:

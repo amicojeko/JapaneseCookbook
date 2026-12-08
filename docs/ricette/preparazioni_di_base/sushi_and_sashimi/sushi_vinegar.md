@@ -1,8 +1,10 @@
 ---
 title: Sushisu
+seo_title: "Condimento per riso da sushi (sushisu): ricetta"
+nome_giapponese: "寿司酢"
 sidebar_custom_props:
   subtitle: Il condimento per il riso per il sushi
-description: Il condimento per il riso per il sushi
+description: "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero."
 slug: /ricette/sushisu
 ---
 ## Ingredienti

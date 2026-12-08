@@ -1,8 +1,10 @@
 ---
 title: Kinako
+seo_title: "Kinako: ricetta della farina di soia tostata in casa"
+nome_giapponese: "きな粉"
 sidebar_custom_props:
   subtitle: Farina di soia tostata, per dolci
-description: "Il kinako è la farina di soia tostata giallo dorata dei dolci giapponesi: come prepararla in casa con soia secca, una padella e un tritatutto."
+description: "Ricetta del kinako fatto in casa: la farina di soia tostata, giallo dorata, dei dolci giapponesi, preparata con soia secca, una padella e un tritatutto."
 slug: /ricette/kinako
 image: /img/ricette/kinako.jpg
 ingredients:

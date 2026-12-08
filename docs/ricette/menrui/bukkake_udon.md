@@ -1,6 +1,8 @@
 ---
 title: Bukkake Udon
-description: Udon freddi con condimento versato sopra.
+seo_title: "Bukkake udon: ricetta degli udon freddi con salsa"
+nome_giapponese: "ぶっかけうどん"
+description: "Ricetta dei bukkake udon, udon freddi con la salsa versata sopra, daikon grattugiato, zenzero e cipolline: un primo piatto estivo facile e fresco."
 slug: /ricette/bukkake_udon
 image: /img/ricette/bukkake_udon.jpg
 sidebar_class_name: green

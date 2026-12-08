@@ -1,7 +1,7 @@
 ---
 title: "Dashi"
 seo_title: "Dashi: ricetta del brodo base giapponese"
-nome_giapponese: 出汁
+nome_giapponese: "出汁"
 sidebar_custom_props:
   subtitle: Il brodo base giapponese
 description: "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden."

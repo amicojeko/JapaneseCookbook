@@ -1,8 +1,10 @@
 ---
 title: Yaki Udon
+seo_title: "Yaki udon: ricetta degli udon saltati in padella"
+nome_giapponese: "焼きうどん"
 sidebar_custom_props:
   subtitle: Udon saltati in padella
-description: Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.
+description: "Ricetta degli yaki udon, saltati in padella con maiale, cavolo, carote e salsa di soia e finiti con katsuobushi: un piatto unico economico e velocissimo."
 slug: /ricette/yaki-udon
 image: /img/ricette/yaki_udon.jpg
 ingredients:

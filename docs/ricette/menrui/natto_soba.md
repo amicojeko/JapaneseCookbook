@@ -1,8 +1,10 @@
 ---
 title: Natto Soba
+seo_title: "Natto soba: ricetta dei soba freddi con natto"
+nome_giapponese: "納豆そば"
 sidebar_custom_props:
   subtitle: Soba freddi con natto
-description: "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie"
+description: "Ricetta dei natto soba, spaghetti di grano saraceno freddi con natto, uovo, cipolline, alga nori e katsuobushi: un primo piatto giapponese estivo e veloce."
 slug: /ricette/natto_soba
 image: /img/ricette/natto_soba.jpg
 ingredients:

@@ -1,8 +1,10 @@
 ---
 title: Chicken Nanban
+seo_title: "Chicken nanban: ricetta del pollo fritto con tartara"
+nome_giapponese: "チキン南蛮"
 sidebar_custom_props:
   subtitle: Pollo fritto di Miyazaki con salsa agrodolce e tartara
-description: Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara
+description: "Ricetta del chicken nanban, il pollo fritto di Miyazaki passato nell'uovo, immerso nella salsa agrodolce nanban-zu e servito con salsa tartara giapponese."
 slug: /ricette/chicken-nanban
 image: /img/ricette/chicken_nanban.jpg
 ingredients:

@@ -1,7 +1,7 @@
 ---
 title: "Misoshiru"
 seo_title: "Zuppa di miso (misoshiru): ricetta classica"
-nome_giapponese: 味噌汁
+nome_giapponese: "味噌汁"
 sidebar_custom_props:
   subtitle: La zuppa di miso
 description: "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo."

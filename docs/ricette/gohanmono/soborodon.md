@@ -1,8 +1,10 @@
 ---
 title: Soboro Don
+seo_title: "Soboro don: ricetta del riso con pollo macinato e uova"
+nome_giapponese: "そぼろ丼"
 sidebar_custom_props:
   subtitle: Uova e pollo macinato su una ciotola di riso
-description: "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine"
+description: "Ricetta del soboro don, la ciotola di riso giapponese con pollo macinato allo zenzero, uova strapazzate e piselli: colorata, sfiziosa e ricca di proteine."
 slug: /ricette/soboro-don
 image: /img/ricette/soboro_don.jpg
 ingredients:

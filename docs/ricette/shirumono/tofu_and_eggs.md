@@ -1,8 +1,9 @@
 ---
 title: Tofu in "stracciatella" con verdure
+seo_title: "Zuppa giapponese di tofu e uova: ricetta facile"
 sidebar_custom_props:
   subtitle: Zuppa con tofu e uova
-description: Una ricetta buona, economica, sana, proteica e facile da fare.
+description: "Ricetta della zuppa di tofu e uova in «stracciatella» con carote, shiitake e cipolline in dashi addensato: economica, sana, proteica e facile."
 slug: /ricette/zuppa_di_tofu_e_uova
 image: /img/ricette/tofu_and_eggs.jpg
 ingredients:

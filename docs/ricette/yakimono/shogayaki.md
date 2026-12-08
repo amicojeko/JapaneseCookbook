@@ -1,6 +1,7 @@
 ---
 title: "Shogayaki"
 seo_title: "Shogayaki: ricetta del maiale allo zenzero"
+nome_giapponese: "生姜焼き"
 sidebar_custom_props:
   subtitle: Scaloppine di maiale allo zenzero
 description: "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne."

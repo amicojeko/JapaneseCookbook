@@ -1,5 +1,7 @@
 ---
 title: Daikon no Nimono
+seo_title: "Daikon stufato (daikon no nimono): ricetta giapponese"
+nome_giapponese: "大根の煮物"
 sidebar_custom_props:
   subtitle: Daikon stufato alla maniera di Yoshihiro Murata
 description: Una ricetta gourmet per preparare il daikon stufato, rendendolo tenero, dolce e ricco di umami.

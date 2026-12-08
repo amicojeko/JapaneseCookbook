@@ -1,8 +1,10 @@
 ---
 title: Shogayu
+seo_title: "Shogayu: ricetta della bevanda calda allo zenzero"
+nome_giapponese: "生姜湯"
 sidebar_custom_props:
   subtitle: Acqua calda allo zenzero con miele e limone
-description: "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno."
+description: "Ricetta dello shogayu, la bevanda calda giapponese con zenzero fresco grattugiato, amido di patate, miele e limone: ideale per scaldarsi in inverno."
 slug: /ricette/shogayu
 image: /img/ricette/shogayu.jpg
 ingredients:

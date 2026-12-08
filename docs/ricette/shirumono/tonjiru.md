@@ -1,8 +1,10 @@
 ---
 title: Tonjiru
+seo_title: "Tonjiru: ricetta della zuppa di miso con maiale"
+nome_giapponese: "豚汁"
 sidebar_custom_props:
   subtitle: Zuppa di maiale e verdure di radice
-description: "La zuppa giapponese più confortante, un \"reset dell'anima\" ricco di maiale e verdure di radice."
+description: "Ricetta del tonjiru, la zuppa di miso giapponese con pancetta di maiale, daikon, carote, taro e konnyaku: un piatto unico invernale caldo e confortante."
 slug: /ricette/tonjiru
 image: /img/ricette/tonjiru.jpg
 ingredients:
