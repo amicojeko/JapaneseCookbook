@@ -1,8 +1,10 @@
 ---
 title: Oyakodon
+seo_title: "Oyakodon: ricetta del riso con pollo e uova"
+nome_giapponese: "親子丼"
 sidebar_custom_props:
   subtitle: Riso con pollo e uova
-description: L'Oyakodon e' la carbonara giapponese
+description: "Ricetta dell'oyakodon: riso con pollo, cipolla e uova cotti nel dashi con salsa di soia e mirin. La «carbonara giapponese», facile e veloce."
 slug: /ricette/oyakodon
 image: /img/ricette/oyakodon.jpg
 ingredients:

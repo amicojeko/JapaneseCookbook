@@ -1,8 +1,10 @@
 ---
 title: Sunomono di Cetrioli e Wakame (con variante al Polpo)
+seo_title: "Sunomono: ricetta dell'insalata di cetrioli e wakame"
+nome_giapponese: "酢の物"
 sidebar_custom_props:
   subtitle: Insalatine giapponesi rinfrescanti
-description: Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.
+description: "Ricetta del sunomono, l'insalata giapponese di cetrioli e alga wakame condita con aceto per sushi, anche nella variante con polpo: fresca, leggera, estiva."
 slug: /ricette/sunomono
 image: /img/ricette/sunomono.jpg
 ingredients:

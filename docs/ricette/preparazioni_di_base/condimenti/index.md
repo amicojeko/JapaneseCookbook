@@ -1,5 +1,6 @@
 ---
 title: "🧂 Condimenti"
+seo_title: "Condimenti giapponesi fatti in casa: ricette"
 description: "Condimenti giapponesi di base"
 slug: "/ricette/preparazioni_di_base/condimenti"
 image: /img/ricette/furikake.jpg

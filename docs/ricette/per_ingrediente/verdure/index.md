@@ -1,5 +1,6 @@
 ---
 title: "Ricette giapponesi di verdure"
+seo_title: "Ricette giapponesi di verdure facili e casalinghe"
 sidebar_label: "🥬 Verdure"
 description: "Ricette giapponesi di verdure: melanzane, daikon, spinaci, funghi e radici, in ohitashi, kinpira, nimono e insalate."
 slug: "/ricette/verdure"

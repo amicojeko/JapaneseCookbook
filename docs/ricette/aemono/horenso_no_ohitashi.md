@@ -1,8 +1,10 @@
 ---
 title: Hōrensō no ohitashi
+seo_title: "Horenso no ohitashi: ricetta degli spinaci giapponesi"
+nome_giapponese: "ほうれん草のおひたし"
 sidebar_custom_props:
   subtitle: Spinaci sbollentati e marinati
-description: "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato."
+description: "Ricetta dell'ohitashi di spinaci, sbollentati e marinati in un dashi delicato con salsa di soia e mirin: un contorno fondamentale della cucina giapponese."
 slug: /ricette/horenso_no_ohitashi
 image: /img/ricette/horenso_no_ohitashi.jpg
 ingredients:

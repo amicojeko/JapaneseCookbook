@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi in Liguria"
+seo_title: "Supermercati asiatici e cinesi a Genova e in Liguria"
 description: "5 negozi di alimentari asiatici e giapponesi in Liguria: Genova, Sanremo, Sarzana. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/liguria"
 ---

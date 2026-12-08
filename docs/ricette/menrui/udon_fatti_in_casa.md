@@ -1,8 +1,10 @@
 ---
 title: Udon fatti in casa
+seo_title: "Udon fatti in casa: ricetta dell'impasto a mano"
+nome_giapponese: "手打ちうどん"
 sidebar_custom_props:
   subtitle: Noodle di frumento a mano, l'impasto base
-description: "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa."
+description: "Ricetta degli udon fatti in casa con farina, sale e acqua, impastati a mano: la base per ogni piatto di udon, in brodo, freddi, saltati o con la salsa."
 slug: /ricette/udon_fatti_in_casa
 image: /img/ricette/udon_fatti_in_casa.jpg
 ingredients:

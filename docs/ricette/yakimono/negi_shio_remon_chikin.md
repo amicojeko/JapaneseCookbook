@@ -1,5 +1,7 @@
 ---
 title: Negi Shio Remon Chikin
+seo_title: "Pollo al limone e cipollotto (negi shio): ricetta"
+nome_giapponese: "ねぎ塩レモンチキン"
 sidebar_custom_props:
   subtitle: Pollo croccante con salsa al cipollotto e limone
 description: Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.

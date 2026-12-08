@@ -1,8 +1,10 @@
 ---
 title: Kabocha no Nimono
+seo_title: "Zucca giapponese stufata (kabocha no nimono): ricetta"
+nome_giapponese: "かぼちゃの煮物"
 sidebar_custom_props:
   subtitle: Zucca giapponese stufata
-description: La zucca giapponese stufata, un classico contorno autunnale vegano
+description: "Ricetta della kabocha no nimono, la zucca giapponese stufata nel dashi con salsa di soia, mirin e sake: un contorno autunnale vegano, dolce e semplice."
 slug: /ricette/kabocha-no-nimono
 image: /img/ricette/kabocha_no_nimono.jpg
 ingredients:

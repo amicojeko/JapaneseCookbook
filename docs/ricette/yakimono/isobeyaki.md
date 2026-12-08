@@ -1,8 +1,10 @@
 ---
 title: Isobeyaki
+seo_title: "Isobeyaki: ricetta del mochi grigliato con alga nori"
+nome_giapponese: "磯辺焼き"
 sidebar_custom_props:
   subtitle: Mochi grigliato con nori
-description: Mochi grigliato avvolto nell'alga nori, uno snack semplice e "pericolosamente" buono
+description: "Ricetta dell'isobeyaki, il mochi grigliato spennellato di salsa di soia e avvolto nell'alga nori: uno snack giapponese vegano semplice e irresistibile."
 slug: /ricette/isobeyaki
 image: /img/ricette/isobeyaki.jpg
 ingredients:

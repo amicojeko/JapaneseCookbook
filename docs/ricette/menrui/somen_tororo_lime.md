@@ -1,5 +1,7 @@
 ---
 title: Somen Freddi con Tororo e Lime
+seo_title: "Somen freddi con tororo e lime: ricetta estiva"
+nome_giapponese: "とろろそうめん"
 sidebar_custom_props:
   subtitle: Noodles freddi effetto carbocrema
 description: Una ricetta estiva freschissima e "neba neba", a base di somen ghiacciati, nagaimo grattugiato, tuorlo crudo e lime.

@@ -1,8 +1,10 @@
 ---
 title: Potetosarada
+seo_title: "Insalata di patate giapponese (potetosarada): ricetta"
+nome_giapponese: "ポテトサラダ"
 sidebar_custom_props:
   subtitle: Insalata di patate giapponese
-description: Insalata di patate
+description: "Ricetta della potetosarada, l'insalata di patate giapponese con cetriolo, carote, cipolla e maionese Kewpie: cremosa, perfetta per bento e contorni."
 slug: /ricette/potetosarada
 image: /img/ricette/potetosarada.jpg
 ingredients:

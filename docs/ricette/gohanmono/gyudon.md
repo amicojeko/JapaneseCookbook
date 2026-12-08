@@ -1,8 +1,10 @@
 ---
 title: Gyudon
+seo_title: "Gyudon: ricetta del riso con manzo e cipolla"
+nome_giapponese: "牛丼"
 sidebar_custom_props:
   subtitle: Riso con manzo e cipolla
-description: La ciotola di riso con carne di manzo e cipolla
+description: "Ricetta del gyudon, la ciotola di riso giapponese con manzo e cipolla cotti in dashi, salsa di soia, mirin e sake, servita con lo zenzero rosso beni shoga."
 slug: /ricette/gyudon
 image: /img/ricette/gyudon.jpg
 ingredients:

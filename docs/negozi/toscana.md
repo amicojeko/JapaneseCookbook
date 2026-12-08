@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Firenze, Pisa e in Toscana"
+seo_title: "Supermercati asiatici e cinesi a Firenze, Prato e in Toscana"
 description: "19 negozi e supermercati asiatici in Toscana: Firenze, Prato, Pisa, Grosseto, Siena. Alimentari cinesi e giapponesi, indirizzi e mappa."
 slug: "/negozi_orientali/toscana"
 ---

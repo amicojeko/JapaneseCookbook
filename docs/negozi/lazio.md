@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi a Roma e nel Lazio"
+seo_title: "Supermercati asiatici e cinesi a Roma e nel Lazio"
 description: "27 negozi di alimentari asiatici e giapponesi nel Lazio: Roma (Esquilino, Prati, Tiburtina) e Viterbo. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/lazio"
 ---

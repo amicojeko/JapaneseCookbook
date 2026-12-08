@@ -1,5 +1,7 @@
 ---
 title: Shiitake no Miso Itame
+seo_title: "Funghi shiitake al miso saltati in padella: ricetta"
+nome_giapponese: "しいたけの味噌炒め"
 sidebar_custom_props:
   subtitle: Funghi shiitake saltati con salsa al miso bianco
 description: "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti."

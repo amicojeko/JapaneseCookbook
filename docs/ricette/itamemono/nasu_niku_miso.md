@@ -1,5 +1,7 @@
 ---
 title: Nasu no Niku Miso
+seo_title: "Melanzane al miso con carne (nasu niku miso): ricetta"
+nome_giapponese: "なすの肉味噌"
 sidebar_custom_props:
   subtitle: Il ragù giapponese di melanzane e carne
 description: "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco."

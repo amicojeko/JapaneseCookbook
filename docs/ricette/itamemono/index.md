@@ -1,5 +1,6 @@
 ---
 title: "Itamemono 炒め物 – saltati in padella"
+seo_title: "Saltati in padella giapponesi: ricette facili"
 sidebar_label: "🥢 Itamemono – saltati in padella"
 description: "Itamemono, i saltati in padella della cucina giapponese di casa: kinpira, miso itame e carne trita con verdure."
 slug: "/ricette/itamemono"

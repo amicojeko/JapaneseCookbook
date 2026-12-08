@@ -1,5 +1,7 @@
 ---
 title: Mugen Pīman
+seo_title: "Mugen piiman: ricetta dei friggitelli al microonde"
+nome_giapponese: "無限ピーマン"
 sidebar_custom_props:
   subtitle: Peperoncini verdi veloci al microonde
 description: Una ricetta estiva veloce e senza fornelli per preparare i peperoncini verdi in stile giapponese, perfetti da gustare sul riso.

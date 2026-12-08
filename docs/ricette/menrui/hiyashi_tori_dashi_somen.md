@@ -1,6 +1,8 @@
 ---
 title: Hiyashi Tori Dashi Somen
-description: Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.
+seo_title: "Somen freddi in brodo di pollo (hiyashi somen): ricetta"
+nome_giapponese: "冷やし鶏だしそうめん"
+description: "Ricetta dei somen freddi in brodo di pollo e kombu con un tocco di aceto, myoga e shiso: noodles giapponesi rinfrescanti, perfetti per l'estate."
 slug: /ricette/hiyashi_tori_dashi_somen
 sidebar_custom_props:
   subtitle: "Somen freddi con brodo di pollo e aceto"

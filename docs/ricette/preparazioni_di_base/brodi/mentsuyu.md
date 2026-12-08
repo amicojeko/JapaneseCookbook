@@ -1,8 +1,10 @@
 ---
 title: Mentsuyu
+seo_title: "Mentsuyu: ricetta del brodo per soba e udon"
+nome_giapponese: "めんつゆ"
 sidebar_custom_props:
   subtitle: Il brodo per immergere soba e udon
-description: Il brodo per immergere soba e udon
+description: "Ricetta della mentsuyu fatta in casa con salsa di soia, mirin, sake, kombu e katsuobushi: la base concentrata per soba, udon e somen, freddi o in brodo."
 slug: /ricette/mentsuyu
 image: /img/ricette/mentsuyu.jpg
 ingredients:

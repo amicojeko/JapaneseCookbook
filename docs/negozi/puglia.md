@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi in Puglia"
+seo_title: "Supermercati asiatici e cinesi a Bari e in Puglia"
 description: "4 negozi di alimentari asiatici e giapponesi in Puglia: Bari, Taranto, Cavallino. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/puglia"
 ---

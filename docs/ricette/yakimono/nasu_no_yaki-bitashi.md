@@ -1,8 +1,10 @@
 ---
 title: Nasu no Yaki-bitashi
+seo_title: "Melanzane grigliate in brodo (yakibitashi): ricetta"
+nome_giapponese: "なすの焼きびたし"
 sidebar_custom_props:
   subtitle: Melanzane grigliate in brodo
-description: Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.
+description: "Ricetta delle nasu no yaki-bitashi, melanzane grigliate con due cucchiai d'olio e lasciate in un brodo di dashi, soia e mirin: tenere, succose e leggere."
 slug: /ricette/nasu_no_yaki-bitashi
 ingredients:
 - Melanzane

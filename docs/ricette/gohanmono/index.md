@@ -1,5 +1,6 @@
 ---
 title: "Gohanmono ご飯物 – piatti di riso giapponesi"
+seo_title: "Ricette giapponesi con il riso: onigiri e donburi"
 sidebar_label: "🍚 Gohanmono – riso"
 description: "Gohanmono, i piatti di riso giapponesi: onigiri, donburi come gyudon e oyakodon, takikomi gohan e come cuocere il riso in pentola."
 slug: "/ricette/gohanmono"

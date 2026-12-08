@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Padova, Verona, Vicenza e in Veneto"
+seo_title: "Supermercati asiatici e cinesi a Padova, Verona e in Veneto"
 description: "20 negozi e supermercati asiatici in Veneto: Padova, Vicenza, Treviso, Venezia, Verona. Alimentari cinesi, asian market, indirizzi e mappa."
 slug: "/negozi_orientali/veneto"
 ---

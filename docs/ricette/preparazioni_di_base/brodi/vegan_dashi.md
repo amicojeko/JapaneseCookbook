@@ -1,8 +1,10 @@
 ---
 title: Dashi Vegano
+seo_title: "Dashi vegano: ricetta del brodo con kombu e shiitake"
+nome_giapponese: "精進だし"
 sidebar_custom_props:
   subtitle: Brodo vegetale giapponese
-description: "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake."
+description: "Ricetta del dashi vegano con alga kombu e funghi shiitake: il brodo base della cucina giapponese in versione vegetale, ricco di umami per zuppe e salse."
 slug: /ricette/dashi_vegan
 ingredients:
   - Alga Kombu

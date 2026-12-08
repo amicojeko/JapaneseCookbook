@@ -1,8 +1,10 @@
 ---
 title: Takenoko to Aburaage no Takikomi Gohan
+seo_title: "Takikomi gohan con bambù e aburaage: ricetta"
+nome_giapponese: "たけのこと油揚げの炊き込みご飯"
 sidebar_custom_props:
   subtitle: Riso magico in cuociriso con bambù e tofu fritto
-description: Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.
+description: "Ricetta del takikomi gohan con germogli di bambù e aburaage (tofu fritto): riso cotto nel cuociriso con dashi, soia e mirin. Facile e primaverile."
 slug: /ricette/takenoko_to_aburaage_no_takikomi_gohan
 image: /img/ricette/takenoko_to_aburaage_no_takikomi_gohan.jpg
 ingredients:

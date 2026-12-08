@@ -1,5 +1,6 @@
 ---
 title: "Dolci giapponesi: wagashi e dessert"
+seo_title: "Dolci giapponesi fatti in casa: ricette"
 sidebar_label: "🍡 Dolci"
 description: "Dolci giapponesi fatti in casa: warabi mochi, oshiruko di azuki e mochi, e altri wagashi tradizionali da servire con il tè verde."
 slug: "/ricette/dolci"

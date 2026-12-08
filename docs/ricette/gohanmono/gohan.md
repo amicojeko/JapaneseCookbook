@@ -1,8 +1,10 @@
 ---
 title: Riso giapponese in pentola
+seo_title: "Come cuocere il riso giapponese in pentola: ricetta"
+nome_giapponese: "ご飯"
 sidebar_custom_props:
   subtitle: La cottura del riso sul fornello
-description: "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto."
+description: "Come cuocere il riso giapponese in pentola sul fornello, senza cuociriso: la ricetta passo passo, con dosi di acqua e tempi per un risultato perfetto."
 slug: /ricette/riso-giapponese-in-pentola
 image: /img/ricette/ciotola-di-riso.jpg
 ingredients:

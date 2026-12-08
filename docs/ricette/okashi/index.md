@@ -1,5 +1,6 @@
 ---
 title: "Okashi お菓子 – dolci giapponesi"
+seo_title: "Dolci giapponesi tradizionali (okashi): ricette"
 sidebar_label: "🍡 Okashi – dolci"
 description: "Okashi, i dolci giapponesi: wagashi tradizionali come oshiruko e warabi mochi, mochi, anko e dessert di stagione."
 slug: "/ricette/okashi"

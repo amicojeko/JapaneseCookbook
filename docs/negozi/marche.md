@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi in Marche"
+seo_title: "Supermercati asiatici e cinesi ad Ancona e nelle Marche"
 description: "4 negozi di alimentari asiatici e giapponesi in Marche: Ancona, Civitanova Marche, Porto Sant'Elpidio. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/marche"
 ---

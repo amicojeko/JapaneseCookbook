@@ -1,5 +1,6 @@
 ---
 title: "Contorni giapponesi"
+seo_title: "Contorni giapponesi di verdure: ricette facili"
 sidebar_label: "🥗 Contorni"
 description: "Contorni giapponesi di verdure: ohitashi, kinpira, sunomono, potetosarada e piccoli piatti da abbinare a riso e zuppa."
 slug: "/ricette/sides"

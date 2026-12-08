@@ -1,8 +1,10 @@
 ---
 title: Chawanmushi
+seo_title: "Chawanmushi: ricetta delle uova al vapore giapponesi"
+nome_giapponese: "茶碗蒸し"
 sidebar_custom_props:
   subtitle: Budino di uova cotto al vapore
-description: Budino di uova cotto al vapore
+description: "Ricetta del chawanmushi, il budino salato di uova e dashi cotto al vapore con gamberi, shiitake, ginnan ed edamame: delicato, setoso, un classico."
 slug: /ricette/chawanmushi
 image: /img/ricette/chawanmushi.jpg
 ingredients:

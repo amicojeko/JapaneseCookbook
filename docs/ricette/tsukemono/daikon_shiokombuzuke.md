@@ -1,8 +1,10 @@
 ---
 title: Daikon Shiokombuzuke
+seo_title: "Daikon marinato con shio kombu: ricetta veloce"
+nome_giapponese: "大根の塩昆布漬け"
 sidebar_custom_props:
   subtitle: Daikon marinato con kombu
-description: Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!
+description: "Ricetta del daikon marinato con shio kombu, sesamo, olio di sesamo e salsa di soia: uno tsukemono vegano veloce, croccante e una vera bomba di umami."
 slug: /ricette/daikon_shiokombuzuke
 image: /img/ricette/daikon_shiokombuzuke.jpg
 ingredients:

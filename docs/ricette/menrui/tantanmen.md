@@ -1,8 +1,10 @@
 ---
 title: Tantanmen
+seo_title: "Tantanmen: ricetta del ramen piccante al sesamo"
+nome_giapponese: "担々麺"
 sidebar_custom_props:
   subtitle: Ramen piccante al sesamo con carne di maiale
-description: "Tantanmen: il ramen giapponese nato dal dandanmian del Sichuan, con brodo cremoso al sesamo e latte di soia, carne di maiale piccante, bok choy e cipollotto."
+description: "Ricetta del tantanmen, il ramen giapponese nato dal dandanmian del Sichuan: brodo cremoso al sesamo e latte di soia, maiale piccante e bok choy."
 slug: /ricette/tantanmen
 image: /img/ricette/tantanmen.jpg
 ingredients:

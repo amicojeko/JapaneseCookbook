@@ -1,6 +1,7 @@
 ---
-title: "Gyoza: ricetta dei ravioli giapponesi alla piastra"
-sidebar_label: "Gyoza"
+title: "Gyoza"
+seo_title: "Gyoza: ricetta dei ravioli giapponesi alla piastra"
+nome_giapponese: "餃子"
 sidebar_custom_props:
   subtitle: Ravioli giapponesi croccanti
 description: "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici."

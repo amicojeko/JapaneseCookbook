@@ -1,5 +1,7 @@
 ---
 title: Niku Udon
+seo_title: "Niku udon: ricetta degli udon con carne in brodo"
+nome_giapponese: "肉うどん"
 sidebar_custom_props:
   subtitle: Udon con straccetti di carne
 description: Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.

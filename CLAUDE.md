@@ -60,6 +60,7 @@ This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Cust
 - `RegionsList` — Alphabetical region list rendered on `/negozi_orientali/`. Empty regions (no published page) render as a non-anchor `<div>` so they're not keyboard-focusable.
 - `OnlineShopList` — `/negozi_orientali/online/` page with merged online shops.
 - `IngredientRecipeList` — Ingredient → recipes via the prebuild-generated `ingredient-recipes.ts`.
+- `RecipeTagline` — Line under recipe H1s (`nome_giapponese · subtitle`). Rendered by `src/theme/DocItem/Content/`, or by the `h1` override in `MDXComponents.tsx` when the H1 is written in Markdown.
 
 **Theme overrides (swizzle):**
 - `src/theme/Footer/` — **Fully swizzled** custom 4-column footer (Brand+socials / Esplora / Per approfondire / Supporta). Reads from local `SOCIALS` / `ESPLORA` / `APPROFONDIRE` arrays — does **not** consume `themeConfig.footer`. There is intentionally no `footer:` block in `docusaurus.config.ts`; edit `src/theme/Footer/index.tsx` to change footer content.
@@ -67,11 +68,14 @@ This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Cust
 - `src/theme/DocBreadcrumbs/StructuredData/` — Fixes trailing-slash bug in JSON-LD breadcrumb structured data.
 - `src/theme/DocSidebarItem/Link/` — Custom sidebar link rendering with image support and a subtitle override. The `.subtitle` switches to white when the parent link has `.menu__link--active` (red background) for contrast.
 - `src/theme/Root.tsx` — Adds runtime DNS prefetch/preconnect for GTM/GA. Google Fonts hints are SSR'd via `headTags` instead.
-- `src/theme/MDXComponents.tsx` — Custom MDX component mappings.
+- `src/theme/MDXComponents.tsx` — Custom MDX component mappings (plus an `h1` that appends `RecipeTagline` on recipes).
+- `src/theme/DocItem/Metadata/` — Ejected: `<title>` / `og:title` from frontmatter `seo_title` when present.
 
 ## Recipe taxonomy
 
 The recipe folders are the classes of Japanese cooking (same taxonomy as the `ig-video-recipes` project, plus `itamemono` and `nomimono`). Menu order = meal order, driven by `sidebar_position` in each category `index.md`:
+
+`docs/ricette/index.md` is the hub page at `/ricette/` (H1 "Ricette giapponesi", linked from the navbar): it's the index doc of the Ricette sidebar category, so it's skipped by the prebuild walkers like the other `index.md` files. Its "Tutte le categorie" grid is `<CategoryIndexPage />`, which replaces any sub-category without its own `index.md` with the collections inside it. `per_ingrediente/index.md` (`/ricette/per-ingrediente/`) and `per_stile/index.md` (`/ricette/per-stile/`) are the hubs of their collections; the Per stile hub leads with the vegan recipes and links to `/ricette/vegane/`, which keeps the "ricette giapponesi vegane" query (don't give the hub the same `seo_title`).
 
 `gohanmono` (riso) · `shirumono` (zuppe) · `yakimono` (griglia/piastra) · `itamemono` (saltati in padella) · `nimono` (stufati) · `mushimono` (vapore) · `agemono` (fritti) · `aemono` (piatti conditi a freddo, sunomono, insalate) · `nabemono` (hot pot) · `menrui` (noodles) · `tsukemono` (sottaceti/conserve) · `okashi` (dolci) · `nomimono` (bevande) — plus `preparazioni_di_base/` (brodi, salse, condimenti, sushi).
 
@@ -88,7 +92,11 @@ The recipe folders are the classes of Japanese cooking (same taxonomy as the `ig
 **Recipe frontmatter minimum required fields:**
 ```yaml
 ---
-title: "Recipe Name"
+title: "Tantanmen"                       # original name: H1, sidebar, cards, breadcrumbs
+seo_title: "Tantanmen: ricetta del ramen piccante al sesamo"   # Google/social only
+nome_giapponese: "担々麺"                 # optional, shown under the H1
+sidebar_custom_props:
+  subtitle: "Ramen piccante al sesamo"   # shown in sidebar/cards and under the H1
 description: "Short description"
 slug: /ricette/category/recipe-name
 image: /img/path/to/image.jpg
@@ -99,6 +107,15 @@ tags:
   - tag1
 ---
 ```
+
+**`title` = original name, `seo_title` = title for Google.** `title` is the dish's original (romaji) name and drives the H1, the sidebar, the cards and the breadcrumbs. `seo_title` (optional, any doc) replaces it only in `<title>` and `og:title` — `src/theme/DocItem/Metadata/` (ejected); without it nothing changes. Category and collection `index.md` pages use it too. On recipe pages (docs under `docs/ricette/` with `ingredients`) `RecipeTagline` renders `nome_giapponese · subtitle` as real text right under the H1 (also when the H1 is written in Markdown). The Recipe JSON-LD keeps `name` = `title` and adds `alternateName` (the kanji, plus the part of `seo_title` before the colon when it differs from the name). Changing `title` never changes the URL (`slug` does).
+
+**Writing `seo_title`** (approved rules, Italian copy):
+- Shape `[name people search]: ricetta [what it is, in Italian]`. Lead with the Japanese name when it's known (gyoza, ramen, udon, onigiri). When nobody searches the Japanese name, lead with the Italian description and put the name in brackets: `Zucca giapponese stufata (kabocha no nimono): ricetta`. Keep the original name in it — Google rewrites titles that drift too far from the page.
+- Max 55 characters (the site appends ` · Pagine Giappe`, 16 chars). «ricetta»/«ricette» exactly once, no keyword lists, no Title Case, no restaurant clichés.
+- Use the Italian words people actually search (zucca giapponese, ravioli giapponesi, uova al vapore, spaghetti di grano saraceno, noodles, zuppa, stufato, sottaceti). «fatto in casa», «facile», «veloce», «originale» only where true, varied.
+- `description`: 120–155 characters, contains «ricetta», says what the dish is, the main ingredient and what makes it special.
+- `nome_giapponese`: only when the current Japanese spelling is certain; the author checks every value before publishing. Don't repeat the kanji inside `title`.
 
 **CategoryIndexPage usage** (in `docs/ricette/<category>/index.md`):
 ```markdown

@@ -1,6 +1,7 @@
 ---
-title: "Salsa yakisoba: ricetta fatta in casa"
-sidebar_label: "Salsa Yakisoba"
+title: "Salsa Yakisoba"
+seo_title: "Salsa yakisoba: ricetta fatta in casa"
+nome_giapponese: "焼きそばソース"
 sidebar_custom_props:
   subtitle: Salsa per yakisoba fatta in casa
 description: "Ricetta della salsa yakisoba fatta in casa: agrodolce e umami, si prepara a freddo in pochi minuti. Ingredienti, dosi e consigli per i noodles saltati."

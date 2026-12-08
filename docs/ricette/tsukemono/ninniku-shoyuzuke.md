@@ -1,8 +1,10 @@
 ---
 title: Ninniku Shoyuzuke (ニンニク醤油漬け)
+seo_title: "Aglio in salsa di soia (ninniku shoyuzuke): ricetta"
+nome_giapponese: "にんにく醤油漬け"
 sidebar_custom_props:
   subtitle: Aglio marinato in shoyu
-description: Aglio conservato in salsa di soia
+description: "Ricetta del ninniku shoyuzuke, aglio conservato in salsa di soia con aceto di riso e zucchero: un condimento vegano e una salsa all'aglio pronta all'uso."
 slug: /ricette/ninniku_shoyuzuke
 ingredients:
 - aglio

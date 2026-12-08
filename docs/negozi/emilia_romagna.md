@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Bologna, Modena e in Emilia-Romagna"
+seo_title: "Supermercati asiatici e cinesi a Bologna e in Emilia-Romagna"
 description: "16 supermercati e negozi asiatici in Emilia-Romagna: Bologna, Modena, Piacenza, Rimini, Cesena. Alimentari cinesi e giapponesi, indirizzi e mappa."
 slug: "/negozi_orientali/emilia_romagna"
 ---

@@ -53,6 +53,32 @@ function buildVideoObject(
   return obj;
 }
 
+function normalizeName(s: string): string {
+  return s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9぀-鿿]+/g, '');
+}
+
+/**
+ * Altri nomi del piatto per `alternateName`: il nome in scrittura giapponese
+ * (担々麺) e la parte di `seo_title` prima dei due punti, se è diversa dal
+ * nome originale ("Bietola alla giapponese (ohitashi)"). Il sottotitolo del
+ * menu non va qui: spesso è uno slogan ("Il cavolo che ti crea dipendenza"),
+ * non un nome del piatto. Se seo_title inizia col nome originale
+ * ("Gyoza: ricetta…") quella parte ripeterebbe `name` e viene scartata.
+ */
+function alternateNames(data: RecipeData): string[] {
+  const names: string[] = [];
+  const seen = new Set([normalizeName(data.title)]);
+  const add = (n: string | null | undefined) => {
+    const v = n?.trim();
+    if (!v || seen.has(normalizeName(v))) return;
+    seen.add(normalizeName(v));
+    names.push(v);
+  };
+  add(data.nomeGiapponese);
+  if (data.seoTitle?.includes(':')) add(data.seoTitle.split(':')[0]);
+  return names;
+}
+
 function buildRecipeSchema(
   data: RecipeData,
   permalink: string,
@@ -70,6 +96,8 @@ function buildRecipeSchema(
     recipeCuisine: 'Giapponese',
     keywords: keywordParts.join(', '),
   };
+  const altNames = alternateNames(data);
+  if (altNames.length > 0) schema.alternateName = altNames.length === 1 ? altNames[0] : altNames;
   const imageUrl = absoluteUrl(siteUrl, data.image) ?? absoluteUrl(siteUrl, FALLBACK_IMAGE);
   if (imageUrl) schema.image = [imageUrl];
   if (data.recipeCategory) schema.recipeCategory = data.recipeCategory;

@@ -1,5 +1,6 @@
 ---
 title: "👨🏻‍🍳 Preparazioni di base"
+seo_title: "Basi della cucina giapponese: brodi, salse e condimenti"
 description: "Brodi, salse, condimenti e tecniche di sushi: le preparazioni di base della cucina giapponese."
 slug: "/ricette/preparazioni_di_base"
 image: /img/ricette/dashi.jpg

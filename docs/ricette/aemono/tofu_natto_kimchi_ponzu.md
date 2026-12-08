@@ -1,8 +1,10 @@
 ---
 title: Hiyayakko con Natto e Kimchi
+seo_title: "Hiyayakko con natto e kimchi: ricetta del tofu freddo"
+nome_giapponese: "納豆キムチ冷奴"
 sidebar_custom_props:
   subtitle: Tofu freddo con natto, kimchi e ponzu
-description: Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.
+description: "Ricetta del tofu freddo con natto, kimchi e salsa ponzu: un hiyayakko senza cottura, dall'accostamento caotico solo in apparenza e dal sapore sorprendente."
 slug: /ricette/tofu-natto-kimchi-ponzu
 image: /img/ricette/tofu_natto_kimchi_ponzu.jpg
 ingredients:

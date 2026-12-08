@@ -1,8 +1,10 @@
 ---
 title: Mugen Oba Nasu
+seo_title: "Melanzane allo shiso (mugen oba nasu): ricetta veloce"
+nome_giapponese: "無限大葉なす"
 sidebar_custom_props:
   subtitle: Melanzane infinite con shiso
-description: Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.
+description: "Ricetta delle mugen ōba nasu, melanzane saltate in padella con foglie di shiso e una salsa agrodolce di soia e aceto: un contorno giapponese velocissimo."
 slug: /ricette/mugen_oba_nasu
 ingredients:
 - Melanzane

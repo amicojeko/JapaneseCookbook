@@ -1,8 +1,10 @@
 ---
 title: Kyuri no Tsukemono
+seo_title: "Cetrioli sottaceto giapponesi: ricetta veloce"
+nome_giapponese: "きゅうりの漬物"
 sidebar_custom_props:
   subtitle: Cetrioli sottaceto veloci
-description: Cetrioli sottaceto veloci
+description: "Ricetta dei kyuri no tsukemono, cetrioli giapponesi sottaceto veloci con sale, aceto per sushi e senape karashi: croccanti e pronti in poco tempo."
 slug: /ricette/kyuri_no_tsukemono
 image: /img/ricette/kyuri_no_tsukemono.jpg
 ingredients:

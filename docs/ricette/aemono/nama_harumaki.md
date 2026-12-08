@@ -1,8 +1,10 @@
 ---
 title: Nama Harumaki
+seo_title: "Nama harumaki: ricetta degli involtini in carta di riso"
+nome_giapponese: "生春巻き"
 sidebar_custom_props:
   subtitle: Involtini primavera giapponesi in carta di riso
-description: Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki
+description: "Ricetta dei nama harumaki, gli involtini primavera giapponesi in carta di riso, freschi e non fritti, con pollo teriyaki, carote, mizuna e maionese Kewpie."
 slug: /ricette/nama-harumaki
 image: /img/ricette/nama_harumaki.jpg
 ingredients:

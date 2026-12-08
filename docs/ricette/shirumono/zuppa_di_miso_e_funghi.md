@@ -1,8 +1,10 @@
 ---
 title: Zuppa di Miso e Funghi Vegana
+seo_title: "Zuppa di miso ai funghi: ricetta vegana d'autunno"
+nome_giapponese: "きのこの味噌汁"
 sidebar_custom_props:
   subtitle: con shiitake, enoki e miso rosso
-description: Una zuppa di miso vegana, perfetta per l'autunno, con shiitake, enoki e miso rosso.
+description: "Ricetta della zuppa di miso vegana ai funghi, con shiitake secchi, enoki, alga kombu e miso rosso: calda, profonda di umami, perfetta per l'autunno."
 slug: /ricette/zuppa-miso-funghi-vegana
 image: /img/ricette/zuppa-miso-funghi.jpg
 ingredients:

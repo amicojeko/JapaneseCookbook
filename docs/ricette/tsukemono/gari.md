@@ -1,8 +1,10 @@
 ---
 title: Gari
+seo_title: "Gari: ricetta dello zenzero sottaceto per sushi"
+nome_giapponese: "ガリ"
 sidebar_custom_props:
   subtitle: Zenzero sottaceto per sushi
-description: Zenzero marinato
+description: "Ricetta del gari, lo zenzero sottaceto che accompagna il sushi: fettine sottili di zenzero fresco salate, sbollentate e marinate nell'amazu agrodolce."
 slug: /ricette/gari
 ingredients:
 - sale fino

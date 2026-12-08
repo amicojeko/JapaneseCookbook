@@ -1,8 +1,10 @@
 ---
 title: Oshiruko
+seo_title: "Oshiruko: ricetta della zuppa dolce di azuki e mochi"
+nome_giapponese: "お汁粉"
 sidebar_custom_props:
   subtitle: Zuppa dolce di fagioli azuki e mochi
-description: Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.
+description: "Ricetta dell'oshiruko, la zuppa dolce giapponese di fagioli azuki con mochi grigliati: un dolce invernale vegano, reso celebre dall'anime One Piece."
 slug: /ricette/oshiruko
 image: /img/ricette/oshiruko.jpg
 ingredients:

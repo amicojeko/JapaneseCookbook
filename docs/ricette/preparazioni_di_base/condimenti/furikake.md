@@ -1,8 +1,10 @@
 ---
 title: Furikake
+seo_title: "Furikake fatto in casa: ricetta del condimento per riso"
+nome_giapponese: "ふりかけ"
 sidebar_custom_props:
   subtitle: Granella magica per riso
-description: Condimento secco per riso
+description: "Ricetta del furikake fatto in casa con alga kombu, nori, katsuobushi e sesamo: il condimento secco giapponese da spolverare sul riso bianco."
 slug: /ricette/furikake
 image: /img/ricette/furikake.jpg
 ingredients:
@@ -19,6 +21,8 @@ tags:
 Il furikake e' un condimento per il riso, ed e' estremamente popolare.
 Io lo uso per recuperare il katsuobushi e l'alga kombu che uso per il [dashi](/ricette/dashi).
 Siccome e' secco si conserva per un sacco, e' supercomodo, e ci potete condire il riso bianco o gli onigiri quando andate di fretta o non avete niente da mangiare.
+
+Se vuoi sapere cos'è il furikake, quali varianti esistono e dove comprarlo già pronto, leggi la [guida al furikake](/ingredienti/furikake/).
 
 <ImageComponent />
 

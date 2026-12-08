@@ -1,8 +1,10 @@
 ---
 title: Chūka-fū tataki kyūri
+seo_title: "Tataki kyuri: ricetta dei cetrioli schiacciati"
+nome_giapponese: "中華風たたききゅうり"
 sidebar_custom_props:
   subtitle: Cetriolo schiacciato alla cinese
-description: Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.
+description: "Ricetta del tataki kyuri alla cinese: cetriolo schiacciato e marinato con soia, aceto di riso e olio di sesamo. Un antipasto estivo pronto in pochi minuti."
 slug: /ricette/chuka_tataki_kyuri
 image: /img/ricette/chuka_tataki_kyuri.jpg
 ingredients:

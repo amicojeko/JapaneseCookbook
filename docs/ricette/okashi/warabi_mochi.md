@@ -1,8 +1,10 @@
 ---
 title: Warabi Mochi
+seo_title: "Warabi mochi: ricetta del dolce giapponese con kinako"
+nome_giapponese: "わらび餅"
 sidebar_custom_props:
   subtitle: Mochi gelatinosi estivi con kinako e sciroppo
-description: Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.
+description: "Ricetta del warabi mochi, il dolce estivo giapponese gelatinoso e quasi trasparente, fatto con fecola di patate e servito freddo con kinako e kuromitsu."
 slug: /ricette/warabi-mochi
 image: /img/ricette/warabi_mochi.jpg
 ingredients:

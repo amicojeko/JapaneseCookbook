@@ -1,5 +1,7 @@
 ---
 title: Tōfu remon kurīmu sōmen
+seo_title: "Somen con crema di tofu e limone: ricetta vegana"
+nome_giapponese: "豆腐レモンクリームそうめん"
 sidebar_custom_props:
   subtitle: Somen estivi con crema fredda di tofu e limone
 description: Una ricetta vegana fresca e avvolgente, dove i classici somen giapponesi vengono serviti con una ricca crema fredda a base di tofu e limone.

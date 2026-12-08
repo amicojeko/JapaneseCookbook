@@ -1,5 +1,7 @@
 ---
 title: Tororo Natto Shiso Udon
+seo_title: "Udon freddi con tororo, natto e shiso: ricetta"
+nome_giapponese: "とろろ納豆しそうどん"
 sidebar_custom_props:
   subtitle: Udon freddi con igname, natto e shiso
 description: Una ricetta estiva veloce, nutriente e ricca di consistenze uniche grazie al contrasto tra il cremoso tororo e il natto.

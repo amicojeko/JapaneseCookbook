@@ -1,8 +1,10 @@
 ---
 title: Wakatake
+seo_title: "Wakatake: ricetta della zuppa di bambù e wakame"
+nome_giapponese: "若竹汁"
 sidebar_custom_props:
   subtitle: Zuppa di bambù e alga wakame
-description: Una zuppa giapponese facilissima, velocissima e buonissima a base di germogli di bambù e alga wakame.
+description: "Ricetta della zuppa wakatake, con germogli di bambù e alga wakame in un brodo dashi leggero: una zuppa giapponese di primavera facile e velocissima."
 slug: /ricette/wakatake
 image: /img/ricette/wakatake.jpg
 ingredients:

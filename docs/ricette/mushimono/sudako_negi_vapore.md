@@ -1,8 +1,9 @@
 ---
 title: Sudako con Negi al Vapore
+seo_title: "Moscardini al vapore con cipollotto: ricetta giapponese"
 sidebar_custom_props:
   subtitle: Moscardini e cipollotti al vapore
-description: Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero
+description: "Ricetta dei moscardini con negi al vapore, conditi con una salsa agrodolce di aceto, soia e pepe nero: un antipasto giapponese di mare semplice."
 slug: /ricette/sudako_negi_vapore
 ingredients:
 - Iidako (moscardini)

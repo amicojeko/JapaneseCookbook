@@ -128,6 +128,26 @@ h1, h2, h3, h4, h5, h6,
   line-height: 0.98;
   margin-bottom: 0.4em;
 }
+
+/* Riga sotto l'H1 delle ricette: nome giapponese · cosa è il piatto
+   (src/components/RecipeTagline.tsx). */
+.markdown .recipe-tagline {
+  margin: -0.1em 0 1.6rem;
+  font-family: var(--pg-font-serif);
+  font-style: italic;
+  font-size: clamp(18px, 2.2vw, 22px);
+  line-height: 1.35;
+  color: var(--pg-ink-soft);
+}
+.markdown .recipe-tagline [lang='ja'] {
+  font-family: var(--pg-font-jp);
+  font-style: normal;
+  color: var(--pg-ink);
+}
+.markdown .recipe-tagline__sep {
+  color: var(--pg-red);
+  font-style: normal;
+}
 .markdown h2 {
   font-size: clamp(26px, 3vw, 34px);
   border-bottom: 2px solid var(--pg-ink);

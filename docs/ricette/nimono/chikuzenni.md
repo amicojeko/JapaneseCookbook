@@ -1,8 +1,10 @@
 ---
 title: Chikuzenni
+seo_title: "Chikuzenni: ricetta dello stufato di pollo e verdure"
+nome_giapponese: "筑前煮"
 sidebar_custom_props:
   subtitle: Il tradizionale stufato di pollo, radici e verdure
-description: Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.
+description: "Ricetta del chikuzenni, lo stufato giapponese di Fukuoka con pollo, gobo, radice di loto, konnyaku e shiitake cotti nel dashi: ricco e confortante."
 slug: /ricette/chikuzenni
 image: /img/ricette/chikuzenni.jpg
 ingredients:

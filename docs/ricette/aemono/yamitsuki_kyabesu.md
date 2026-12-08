@@ -1,6 +1,8 @@
 ---
 title: Yamitsuki Kyabesu
-description: Il cavolo che te da la rota!
+seo_title: "Yamitsuki kyabesu: ricetta del cavolo crudo condito"
+nome_giapponese: "やみつきキャベツ"
+description: "Ricetta della yamitsuki kyabesu, cavolo cappuccio crudo condito con olio di sesamo, sale e sesamo: un antipasto giapponese vegano che crea dipendenza."
 sidebar_custom_props:
   subtitle: Il cavolo che ti crea dipendenza
 slug: /ricette/yamitsuki_kyabesu

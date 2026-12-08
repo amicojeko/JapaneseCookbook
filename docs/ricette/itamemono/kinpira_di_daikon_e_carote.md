@@ -1,5 +1,7 @@
 ---
 title: Kinpira di Daikon e Carote
+seo_title: "Kinpira di bucce di daikon e carote: ricetta antispreco"
+nome_giapponese: "大根と人参の皮のきんぴら"
 sidebar_custom_props:
   subtitle: Recupero di bucce di verdure
 description: Il Kinpira è una ricetta tradizionale giapponese velocissima e vegana, perfetta per recuperare le bucce di daikon e carote saltandole in padella.

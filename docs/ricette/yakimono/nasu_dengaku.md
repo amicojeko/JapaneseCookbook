@@ -1,8 +1,10 @@
 ---
 title: Nasu Dengaku
+seo_title: "Nasu dengaku: ricetta delle melanzane al miso"
+nome_giapponese: "なす田楽"
 sidebar_custom_props:
   subtitle: Melanzane glassate al miso
-description: Melanzane al miso
+description: "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice."
 slug: /ricette/nasu_dengaku
 image: /img/ricette/nasudengaku.jpg
 tags:

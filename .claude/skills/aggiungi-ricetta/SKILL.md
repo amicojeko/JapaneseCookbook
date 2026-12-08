@@ -40,6 +40,13 @@ Prima di generare il file, assicurati di avere queste cose. Se manca qualcosa di
 
 4. **Titolo (romanji) e sottotitolo.** Il `title:` deve **richiamare una ricetta giapponese nota**: usa la versione **romanji** del nome del piatto (es. `Oyakodon`, `Tonjiru`, `Dashi`), non la traduzione italiana. Per un piatto-fusione o una variante, aggancialo alla ricetta canonica più vicina invece di inventare un nome descrittivo (es. un tofu freddo caricato con natto e kimchi → `Hiyayakko con Natto e Kimchi`, non `Tofu, natto, kimchi e ponzu`). Il `sidebar_custom_props.subtitle` **spiega in poche parole di che si tratta** in italiano (es. `Tofu freddo con natto, kimchi e ponzu`); la traduzione/descrizione più estesa va nel `description:`.
 
+   **Titolo per Google: `seo_title` (OBBLIGATORIO) e `nome_giapponese`.** Il `title` resta il nome originale (H1, menu, card, breadcrumb). Il `seo_title` va **solo** in `<title>`/`og:title` ed è scritto con le parole che gli italiani cercano. Regole:
+   - Struttura `[nome che la gente cerca]: ricetta [cosa è, in italiano]`, es. `Tantanmen: ricetta del ramen piccante al sesamo`. Se il nome giapponese non lo cerca nessuno, apri con la descrizione italiana e metti il nome tra parentesi: `Zucca giapponese stufata (kabocha no nimono): ricetta`.
+   - Massimo **55 caratteri** (il sito aggiunge « · Pagine Giappe»). «ricetta» una volta sola, niente elenchi di parole chiave né maiuscole su ogni parola, niente cliché da ristorante.
+   - Parole italiane reali: zucca giapponese, ravioli giapponesi, uova al vapore, spaghetti di grano saraceno, noodles, zuppa, stufato, sottaceti. «Fatto in casa», «facile», «veloce» solo dove è vero, variando le formule.
+   - `nome_giapponese`: il nome in kanji/kana (es. `担々麺`), mostrato sotto l'H1 insieme al subtitle. **Proponilo all'utente e fattelo confermare**; se non sei sicuro della grafia lascialo fuori e diglielo.
+   - `description`: 120–155 caratteri, contiene «ricetta», dice cos'è il piatto, l'ingrediente principale e cosa lo rende speciale.
+
 5. **Categoria.** Scegli la sottocartella sotto `docs/ricette/` in base alla **tecnica di cottura** (tassonomia giapponese): `gohanmono` (riso: donburi, onigiri, takikomi gohan), `shirumono` (zuppe), `yakimono` (griglia, piastra, padella con glassa), `itamemono` (saltati in padella), `nimono` (stufati nel dashi), `mushimono` (vapore), `agemono` (fritti), `aemono` (conditi a freddo: ohitashi, sunomono, insalate), `nabemono` (hot pot), `menrui` (noodles), `tsukemono` (sottaceti e conserve), `okashi` (dolci), `nomimono` (bevande), `preparazioni_di_base/{brodi,salse,condimenti,sushi_and_sashimi}`. Se la ricetta sta bene in due categorie, mettila nella principale e aggiungi `also_in: [<altra cartella>]` nel frontmatter. Se serve una categoria che non ha ancora una cartella (`namamono` per sashimi/tataki, `sushimono`, `osake`), creala con il suo `index.md` sul modello delle altre e aggiungila a `src/data/recipe-categories.json`: una cartella che non è lì lascia la ricetta senza categoria, e la build non se ne accorge. Se la cartella ha `draft: true` nel suo `index.md` (oggi `nabemono`) e la ricetta che pubblichi è la prima non in bozza, togli il flag. In dubbio, chiedi all'utente.
 6. **Tag di raccolta (OBBLIGATORIO valutarli).** Le pagine raccolta si riempiono **solo** dai tag: una ricetta senza il tag giusto non compare in Pesce, Primi, Vegane… e nessun controllo lo segnala. Per ogni ricetta decidi esplicitamente queste tre famiglie:
    - **Ingrediente principale** (pagine Per ingrediente): `pesce` (anche molluschi e frutti di mare), `pollo`, `maiale`, `manzo`, `carne` (carne trita o mista; con pollo/maiale/manzo non serve), `verdure` (quando le verdure sono protagoniste), `tofu`, `uova`. Solo se è davvero il protagonista: il tonno in scatola in un onigiri non fa di una ricetta un piatto di pesce.
@@ -66,10 +73,12 @@ Quando l'utente chiede di firmare la ricetta, chiudi il corpo — **dopo ogni al
 
 ```yaml
 ---
-title: Oyakodon                         # romanji del nome giapponese
+title: Oyakodon                         # romanji del nome giapponese (H1, menu, card)
+seo_title: "Oyakodon: ricetta del riso con pollo e uova"   # OBBLIGATORIO: solo <title>/og:title, max 55 caratteri
+nome_giapponese: 親子丼                 # kanji/kana, confermato dall'utente; omettilo se incerto
 sidebar_custom_props:
   subtitle: Riso con pollo e uova       # OBBLIGATORIO: sottotitolo breve in italiano
-description: L'Oyakodon e' la carbonara giapponese   # descrizione SEO 1 frase
+description: "Ricetta dell'oyakodon: riso con pollo, cipolla e uova cotti nel dashi con salsa di soia e mirin. La «carbonara giapponese», facile e veloce."   # 120-155 caratteri, con «ricetta»
 slug: /ricette/oyakodon                 # significativo, derivato dal titolo
 image: /img/ricette/oyakodon.jpg        # OBBLIGATORIO
 ingredients:                            # OBBLIGATORIO: collega la ricetta agli ingredienti
@@ -133,6 +142,9 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 ## Checklist finale
 
 - [ ] `title` = romanji del nome giapponese
+- [ ] `seo_title` presente, ≤ 55 caratteri, con «ricetta» una volta
+- [ ] `nome_giapponese` confermato dall'utente (o omesso se incerto)
+- [ ] `description` di 120–155 caratteri con «ricetta»
 - [ ] `sidebar_custom_props.subtitle` presente
 - [ ] `slug` significativo, assoluto, derivato dal titolo
 - [ ] `image` presente e il master esiste in `static/img/ricette/`

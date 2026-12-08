@@ -1,8 +1,10 @@
 ---
 title: Enoki Tatsuta-age
+seo_title: "Funghi enoki fritti (tatsuta-age): ricetta giapponese"
+nome_giapponese: "えのきの竜田揚げ"
 sidebar_custom_props:
   subtitle: Funghi enoki fritti croccanti
-description: Funghi enoki croccanti e saporiti, il contorno perfetto "ladro di riso"
+description: "Ricetta degli enoki tatsuta-age, funghi enoki marinati con aglio e zenzero, passati nella fecola e fritti: croccanti, saporiti, «ladri di riso»."
 slug: /ricette/enoki-tatsuta-age
 image: /img/ricette/enoki-tatsuta-age.jpg
 ingredients:

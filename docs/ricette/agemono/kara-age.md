@@ -1,6 +1,7 @@
 ---
-title: "Kara-age: ricetta del pollo fritto giapponese"
-sidebar_label: "Kara-Age"
+title: "Kara-Age"
+seo_title: "Kara-age: ricetta del pollo fritto giapponese"
+nome_giapponese: "唐揚げ"
 sidebar_custom_props:
   subtitle: Il pollo fritto giapponese
 description: "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante."

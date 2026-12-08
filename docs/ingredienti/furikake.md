@@ -22,6 +22,8 @@ Il furikake è una granella secca usata per condire il riso. In pratica è uno d
 
 Soprattutto sugli [onigiri](/ricette/onigiri), il furikake serve sia a dare una spinta di sapore immediata, sia a rendere il riso visivamente meno monotono. Se mangi riso spesso, prima o poi il furikake entra nella tua vita come una delle scorciatoie migliori per variare i pasti senza stravolgere la cucina.
 
+Se preferisci prepararlo da te, ecco la [ricetta del furikake fatto in casa](/ricette/furikake/), che recupera il katsuobushi e il kombu avanzati dal dashi.
+
 ## Le Varianti
 
 La cosa bella è che non esiste un solo furikake. È più una categoria di prodotto che una ricetta univoca. Può essere fatto con ingredienti completamente vegetali oppure contenere pesce o carne. Spesso tra gli ingredienti troviamo anche zucchero, sale, salsa di soia in polvere, [mirin](/ingredienti/mirin) e vari aromi. Il risultato è sempre un mix bilanciato di sapido, umami e, a volte, dolce.

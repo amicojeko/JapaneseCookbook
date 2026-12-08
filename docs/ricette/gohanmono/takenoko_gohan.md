@@ -1,8 +1,10 @@
 ---
 title: Takenoko Gohan
+seo_title: "Takenoko gohan: ricetta del riso con germogli di bambù"
+nome_giapponese: "たけのこご飯"
 sidebar_custom_props:
   subtitle: Riso con germogli di bambù
-description: "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi."
+description: "Ricetta del takenoko gohan, il riso giapponese di primavera cotto con germogli di bambù, aburaage e dashi, profumato con le foglioline di kinome."
 slug: /ricette/takenoko_gohan
 image: /img/ricette/takenoko_gohan.jpg
 ingredients:

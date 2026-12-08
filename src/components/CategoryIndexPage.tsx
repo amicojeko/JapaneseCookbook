@@ -15,25 +15,41 @@ export default function CategoryIndexPage(): React.ReactElement {
     // Se la categoria contiene sotto-categorie, mostriamo quelle come card
     // (hub di navigazione). Es. /ricette/preparazioni_di_base/ → 4 card per
     // Brodi/Condimenti/Salse/Sushi anziché flatare tutti i doc nidificati.
-    const subCategories = items.filter(
-      (i): i is PropSidebarItemCategory => i.type === 'category',
-    );
+    const isCategory = (i: PropSidebarItem): i is PropSidebarItemCategory => i.type === 'category';
+    const categoryCard = (sub: PropSidebarItemCategory): DocCardDoc => {
+      // L'href della category punta al suo index.md (se esiste). Da lì
+      // ricaviamo anche il docId per il lookup dell'immagine.
+      const indexLink = sub.items?.find(
+        (it): it is PropSidebarItemLink => it.type === 'link' && it.href === sub.href,
+      );
+      const fallbackId = sub.href ? `${sub.href.replace(/^\//, '').replace(/\/$/, '')}/index` : '';
+      return {
+        id: indexLink?.docId ?? fallbackId,
+        title: sub.label ?? '',
+        description: (sub.customProps?.subtitle as string | undefined) ?? indexLink?.customProps?.subtitle as string | undefined,
+        permalink: sub.href ?? '',
+      };
+    };
+    const linkCard = (item: PropSidebarItemLink): DocCardDoc => ({
+      id: item.docId ?? item.href,
+      title: item.label ?? item.docId ?? item.href,
+      description: item.customProps?.subtitle as string | undefined,
+      permalink: item.href,
+    });
 
-    if (subCategories.length > 0) {
-      return subCategories.map((sub) => {
-        // L'href della category punta al suo index.md (se esiste). Da lì
-        // ricaviamo anche il docId per il lookup dell'immagine.
-        const indexLink = sub.items?.find(
-          (it): it is PropSidebarItemLink => it.type === 'link' && it.href === sub.href,
-        );
-        const fallbackId = sub.href ? `${sub.href.replace(/^\//, '').replace(/\/$/, '')}/index` : '';
-        return {
-          id: indexLink?.docId ?? fallbackId,
-          title: sub.label ?? '',
-          description: (sub.customProps?.subtitle as string | undefined) ?? indexLink?.customProps?.subtitle as string | undefined,
-          permalink: sub.href ?? '',
-        };
-      });
+    if (items.some(isCategory)) {
+      // Una sotto-categoria senza index.md (es. "Per ingrediente" vista da
+      // /ricette/) non ha una pagina a cui puntare: al suo posto mostriamo
+      // le raccolte che contiene (Carne, Pesce…), che nel menu possono
+      // essere sotto-categorie o semplici link al loro index.md.
+      return items.filter(isCategory).flatMap((sub) =>
+        sub.href
+          ? [categoryCard(sub)]
+          : (sub.items ?? []).flatMap((child) => {
+              if (isCategory(child)) return child.href ? [categoryCard(child)] : [];
+              return child.type === 'link' && !child.unlisted ? [linkCard(child as PropSidebarItemLink)] : [];
+            }),
+      );
     }
 
     // Caso base: la categoria contiene solo doc → flat-list di link.
@@ -45,12 +61,7 @@ export default function CategoryIndexPage(): React.ReactElement {
 
     return flatten(items)
       .filter((item) => !item.unlisted)
-      .map((item) => ({
-        id: item.docId ?? item.href,
-        title: item.label ?? item.docId ?? item.href,
-        description: item.customProps?.subtitle as string | undefined,
-        permalink: item.href,
-      }));
+      .map(linkCard);
   }, [category]);
 
   return (

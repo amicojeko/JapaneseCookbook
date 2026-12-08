@@ -1,8 +1,10 @@
 ---
 title: Osuimono Vegano
+seo_title: "Osuimono: ricetta della zuppa chiara giapponese vegana"
+nome_giapponese: "お吸い物"
 sidebar_custom_props:
   subtitle: Zuppa trasparente delicata
-description: Zuppa trasparente e delicatissima, una versione vegana facile facile.
+description: "Ricetta dell'osuimono vegano, la zuppa giapponese trasparente e delicatissima a base di dashi con daikon, carota e cipolline: leggera e facile."
 slug: /ricette/osuimono
 ingredients:
 - Daikon

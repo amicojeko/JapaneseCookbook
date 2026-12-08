@@ -1,8 +1,10 @@
 ---
 title: Kinpira Gobo
+seo_title: "Kinpira gobo: ricetta della bardana e carote saltate"
+nome_giapponese: "きんぴらごぼう"
 sidebar_custom_props:
   subtitle: Radici e carote croccanti saltate in padella
-description: Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.
+description: "Ricetta della kinpira gobo, bardana e carote saltate in padella con salsa di soia, mirin e sesamo: un contorno giapponese vegano, croccante e agrodolce."
 slug: /ricette/kinpira_gobo
 image: /img/ricette/kinpira_gobo.jpg
 ingredients:

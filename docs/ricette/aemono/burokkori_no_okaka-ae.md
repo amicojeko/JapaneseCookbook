@@ -1,8 +1,10 @@
 ---
 title: Burokkori no okaka-ae
+seo_title: "Broccoli al katsuobushi (okaka-ae): ricetta giapponese"
+nome_giapponese: "ブロッコリーのおかか和え"
 sidebar_custom_props:
   subtitle: Insalata di broccoli croccanti al katsuobushi
-description: Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.
+description: "Ricetta dei broccoli okaka-ae, conditi con katsuobushi, salsa di soia e sesamo: un contorno giapponese velocissimo, dal colore brillante e ricco di umami."
 slug: /ricette/burokkori-no-okaka-ae
 image: /img/ricette/burokkori_no_okaka-ae.png
 ingredients:

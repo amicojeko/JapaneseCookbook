@@ -1,5 +1,6 @@
 ---
 title: "🍣 Sushi e sashimi"
+seo_title: "Sushi e sashimi in casa: riso, condimento e pesce"
 description: "Preparazioni base per sushi e sashimi"
 slug: "/ricette/preparazioni_di_base/sushi_and_sashimi"
 sidebar_custom_props:

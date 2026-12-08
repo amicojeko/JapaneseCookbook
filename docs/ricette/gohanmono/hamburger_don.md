@@ -1,8 +1,9 @@
 ---
 title: Hamburger Don
+seo_title: "Hamburger don: ricetta del donburi con carne e uova"
 sidebar_custom_props:
   subtitle: Riso con carne e uova
-description: Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.
+description: "Ricetta dell'hamburger don, una ciotola di riso con carne macinata, uova e salsa al ketchup e Worcestershire: un donburi yoshoku facile e veloce."
 slug: /ricette/hamburger-donburi
 image: /img/ricette/hamburger_don.jpg
 ingredients:

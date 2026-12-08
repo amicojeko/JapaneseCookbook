@@ -1,8 +1,10 @@
 ---
 title: Takikomi Gohan
+seo_title: "Takikomi gohan: ricetta del riso misto giapponese"
+nome_giapponese: "炊き込みご飯"
 sidebar_custom_props:
   subtitle: Riso misto svuotafrigo
-description: "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera"
+description: "Ricetta del takikomi gohan, il riso giapponese cotto nel cuociriso insieme a pollo, shiitake, carote e dashi: un piatto svuotafrigo facile e saporito."
 slug: /ricette/takikomi_gohan
 ingredients:
   - carota

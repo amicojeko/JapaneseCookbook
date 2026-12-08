@@ -1,5 +1,6 @@
 ---
 title: "Ricette giapponesi vegane e vegetariane"
+seo_title: "Ricette giapponesi vegane e vegetariane"
 sidebar_label: "🌱 Vegane e vegetariane"
 description: "Ricette giapponesi vegane e vegetariane: dashi vegano, zuppe di miso, verdure, tsukemono e dolci, raggruppati per tecnica di cottura."
 slug: "/ricette/vegane"

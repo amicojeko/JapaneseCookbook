@@ -1,8 +1,10 @@
 ---
 title: Daikon-dzuke (大根の漬物)
+seo_title: "Daikon sottaceto piccante: ricetta giapponese"
+nome_giapponese: "大根の漬物"
 sidebar_custom_props:
   subtitle: Daikon marinato piccante
-description: Daikon piccante sott'aceto
+description: "Ricetta del daikon sottaceto piccante giapponese con aceto di riso, sake, sale e peperoncino: uno tsukemono vegano e croccante da preparare in casa."
 slug: /ricette/daikon_dzuke
 ingredients:
 - aceto di riso
