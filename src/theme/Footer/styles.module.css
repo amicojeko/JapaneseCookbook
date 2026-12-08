@@ -163,3 +163,13 @@
   flex-wrap: wrap;
   gap: 10px;
 }
+
+.copy a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.copy a:hover {
+  color: var(--pg-yellow);
+}

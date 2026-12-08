@@ -29,3 +29,11 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # TDM Reservation Protocol (W3C TDMRep): text and data mining riservato
+    # (art. 70-quater L. 633/1941). Vedi LICENSE e /.well-known/tdmrep.json.
+    tdm-reservation = "1"
+
+[[headers]]
+  for = "/.well-known/tdmrep.json"
+  [headers.values]
+    Content-Type = "application/json"
