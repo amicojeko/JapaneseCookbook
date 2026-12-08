@@ -102,12 +102,24 @@ Regole sul frontmatter:
 
 1. **Paragrafo introduttivo** — 2-5 frasi che raccontano cos'è il piatto, da dove viene, perché farlo. Come nel dashi. Niente heading prima di questo.
 2. **`<ImageComponent />`** — subito dopo l'intro, senza props (legge `image` dal frontmatter e renderizza l'hero). Registrato globalmente, nessun import.
-3. **`## Ingredienti`** — lista con le quantità in **sistema metrico**. Metti i **link interni** sugli ingredienti che hanno una pagina (vedi sotto).
+3. **`## Ingredienti`** (o `## Ingredienti per 2 persone`) — **elenco puntato** con le quantità in **sistema metrico**. Se gli ingredienti sono divisi per parte della ricetta, usa sottotitoli `###` **dentro** la sezione (`### Per il brodo`, `### Per la salsa`), ognuno col suo elenco. Metti i **link interni** sugli ingredienti che hanno una pagina (vedi sotto).
 4. **`## Attrezzature necessarie`** — solo se rilevante (es. padellina monoporzione per l'oyakodon).
-5. **`## Preparazione`** — il procedimento, fedele al testo dell'utente.
-6. **Varianti / sotto-preparazioni** — se la ricetta ne ha (come Ichiban/Niban dashi), usa `##`/`###`. Solo se presenti nel contenuto.
+5. **`## Preparazione`** — il procedimento, fedele al testo dell'utente. Se è diviso in fasi, usa sottotitoli `###` **dentro** la sezione (`### Il brodo`, `### La tare`, `### Servizio`).
+6. **Varianti / sotto-preparazioni** — se la ricetta ne ha: una fase del procedimento va come `###` sotto `## Preparazione`; solo una ricetta davvero alternativa (come Ichiban/Niban dashi) può stare in un `##` a parte, sapendo che resta fuori dallo schema. Solo se presenti nel contenuto.
 7. **`## Video`** — **solo se** l'utente ha fornito almeno un ID. Un `<YouTubeVideo videoId="..." />` per video; se ce ne sono più con ruoli diversi, mettili sotto `###` con etichetta (come nel dashi).
 8. **Firma** — **solo se** l'utente l'ha chiesta. Ultima riga in assoluto: `— [Nome](/blog/authors/<chiave>)` (vedi "Firma dell'autore").
+
+## Struttura e schema Recipe (OBBLIGATORIO)
+
+Lo schema JSON-LD `Recipe` (rich result di Google) viene generato dal prebuild (`scripts/generate-recipe-data.js`) leggendo **i titoli** del corpo. Una ricetta scritta fuori da queste regole viene pubblicata lo stesso, ma senza ingredienti o istruzioni nello schema:
+
+- **Ingredienti**: il titolo `##` deve **iniziare** con «Ingredienti». Le dosi nel titolo vanno bene («Ingredienti per due persone»): se il frontmatter non ha `recipeYield`, diventano il `recipeYield`. Gli ingredienti devono essere **voci di elenco** (`- …`, anche `1. …`), sia nella sezione sia nei suoi `###`. Niente prosa né tabelle: quello che non è in un elenco non entra nello schema. Le note vanno in un'admonition o in un paragrafo, accanto all'elenco.
+- **Preparazione**: il titolo `##` è esattamente «Preparazione». Ogni `###` al suo interno diventa uno step dello schema col titolo come nome: dai alle fasi titoli brevi e chiari («La tare», «Cottura dei noodles»). L'eventuale testo prima del primo `###` è lo step «Preparazione».
+- **Le fasi stanno sotto `## Preparazione`, non accanto.** Un `## Servizio` o `## Assemblaggio` allo stesso livello di `## Preparazione` resta **fuori** dallo schema: scrivilo come `### Servizio` dentro la Preparazione.
+- `## Attrezzature necessarie` e `## Video` restano `##` a sé, fuori da Ingredienti e Preparazione.
+- Una sezione «chiude» quando arriva un titolo dello stesso livello o di livello superiore: non mettere un `##` estraneo in mezzo tra `## Ingredienti` e i suoi `###`.
+
+Se qualcosa resta fuori, `npm run build` stampa un avviso **`⚠️  Schema Recipe incompleto — docs/ricette/…: …`** con il motivo. L'avviso vale per le pagine con `ingredients` nel frontmatter, cioè tutte quelle create con questa skill.
 
 ## Link interni (OBBLIGATORIO, vedi CLAUDE.md)
 
@@ -133,6 +145,7 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 1. **Verifica gli slug dei link** contro `build/sitemap.xml` (o i frontmatter di destinazione).
 2. **`npm run build`** — obbligatorio (via WSL: `wsl.exe -d ubuntu-20.04 -- bash -c "cd … && npm run build"`). Il prebuild rigenera `src/data/recipe-data.ts`, `ingredient-recipes.ts` e `paginegiappe-knowledge.json`, altrimenti la ricetta non compare in home, nelle card ingrediente né nell'export AI. I file `src/data/*.ts` rigenerati vanno **nello stesso commit** della ricetta.
    - Dopo la build controlla in `src/data/recipe-data.ts` che la voce della ricetta in `RECIPE_INDEX` abbia `categoryId` valorizzato (non `null`) e i tag di raccolta che hai scelto.
+   - **Schema Recipe**: nell'output della build non deve esserci nessun `⚠️  Schema Recipe incompleto` per il file nuovo. Se c'è, sistema la struttura (vedi «Struttura e schema Recipe») senza cambiare il testo dell'utente e rilancia la build. Poi controlla la voce della ricetta in `RECIPE_DATA` (stesso file): `recipeIngredient` deve contenere tutti gli ingredienti, compresi quelli dei `###`; `instructionSteps` deve avere uno step per fase; `recipeYield` deve essere valorizzato se le porzioni sono note.
    - Se ottieni `npm: command not found`, node è gestito da nvm e non è sul PATH della shell non interattiva. Anteponi il bin di node 20: `bash -c 'export PATH="/home/jeko/.nvm/versions/node/v20.19.5/bin:$PATH"; cd /home/jeko/Workspace/JapaneseCookbook && npm run build'`.
 3. **Avvia sempre il dev server per l'anteprima.** Dopo la build, avvia il server con `preview_start` usando la configurazione `docusaurus` di `.claude/launch.json` (porta 3000; non lanciare `npm start` da Bash). Apri la pagina della ricetta e dai all'utente il link cliccabile, ad esempio `http://localhost:3000/ricette/<slug>/`.
 4. **Spegni il server quando l'utente ha finito.** Lascialo acceso mentre l'utente rivede la pagina e chiede correzioni (l'hot-reload le mostra subito). Quando ti dice che ha finito ("ho fatto", "ok, va bene", "committa"…), fermalo con `preview_stop`.
@@ -152,6 +165,8 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 - [ ] Cartella = categoria per tecnica presente in `src/data/recipe-categories.json`; `also_in` se sta bene anche in un'altra
 - [ ] Tag di raccolta valutati: ingrediente principale, portata (o volutamente nessuna), stile; raccolte elencate all'utente
 - [ ] Intro → `<ImageComponent />` → Ingredienti → Preparazione → (Varianti) → (Video)
+- [ ] Ingredienti in elenchi (anche nei `###`), fasi della preparazione come `###` **dentro** `## Preparazione`
+- [ ] Build senza `⚠️  Schema Recipe incompleto`; in `RECIPE_DATA` ingredienti e step completi
 - [ ] Link interni su ingredienti/ricette citati, slug verificati sul sitemap
 - [ ] `:::note` / `:::tip` / `:::warning` dove servono
 - [ ] Sezione `## Video` **solo** se l'utente ha dato l'ID

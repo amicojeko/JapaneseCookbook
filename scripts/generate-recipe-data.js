@@ -12,12 +12,17 @@
  *   porzioni)"), più le sue sottosezioni ("### Per la tare"…): le liste
  *   vengono unite. Se il titolo contiene le dosi e il frontmatter non ha
  *   `recipeYield`, le dosi diventano il recipeYield ("2 persone").
- * - Preparazione: prima sezione intitolata "Preparazione" (tollerato il
- *   refuso "Preprarazione"), più le sue sottosezioni. Ogni sottosezione
- *   diventa un HowToStep con `name` = titolo della sottosezione; l'eventuale
- *   testo prima della prima sottosezione è uno step "Preparazione".
+ * - Preparazione: prima sezione intitolata "Preparazione" (tollerati il
+ *   refuso "Preprarazione" e "Procedimento"), più le sue sottosezioni. Ogni
+ *   sottosezione diventa un HowToStep con `name` = titolo della sottosezione;
+ *   l'eventuale testo prima della prima sottosezione è uno step "Preparazione".
  * - Una sottosezione è ogni titolo di livello più basso che segue, fino al
- *   titolo successivo dello stesso livello o superiore.
+ *   titolo successivo dello stesso livello o superiore. Una sezione "##"
+ *   dopo la Preparazione (es. "## Servizio") NON fa parte dello schema.
+ * - Gli ingredienti sono le voci di elenco (puntato o numerato): la prosa e
+ *   le tabelle non vengono lette.
+ * Per le pagine con `ingredients` nel frontmatter (le ricette) il prebuild
+ * stampa un avviso "⚠️  Schema Recipe incompleto" se qualcosa resta fuori.
  */
 
 const fs = require('fs');
@@ -81,7 +86,9 @@ function stripInlineMarkdown(s) {
  * -1, -2… per i titoli ripetuti nella pagina).
  */
 function parseSections(body) {
-  const lines = body.split('\n');
+  // I commenti (<!-- … --> e {/* … */}) non sono contenuto: un "### …" al loro
+  // interno (come negli esempi del template ricetta) non è un titolo.
+  const lines = body.replace(/<!--[\s\S]*?-->|\{\/\*[\s\S]*?\*\/\}/g, '').split('\n');
   const slugger = createSlugger();
   const sections = [];
   let current = null;
@@ -132,14 +139,29 @@ function yieldFromTitle(title) {
   return [m[1] && 'circa', n, m[3]].filter(Boolean).join(' ');
 }
 
+/** Voci di elenco puntato (- * +) o numerato (1. 1)). */
 function parseList(content) {
   const items = [];
   for (const line of content.split('\n')) {
-    const m = line.match(/^\s*[-*+]\s+(.+?)\s*$/);
+    const m = line.match(/^\s*(?:[-*+]|\d+[.)])\s+(.+?)\s*$/);
     if (m) items.push(stripInlineMarkdown(m[1]));
   }
   return items;
 }
+
+/** Testo di una sezione senza admonition, commenti e componenti: ciò che il lettore legge. */
+function readableText(content) {
+  return content
+    .replace(/:::[^\n]*\n[\s\S]*?:::/g, '')
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/\{\/\*[\s\S]*?\*\/\}/g, '')
+    .replace(/<[A-Za-z][^>]*\/>/g, '')
+    .trim();
+}
+
+// Avvisi stampati a fine generazione: ricette (pagine con `ingredients` nel
+// frontmatter) il cui corpo non produce uno schema Recipe completo.
+const WARNINGS = [];
 
 /**
  * Pulisce il testo di una sezione di preparazione: rimuove admonitions,
@@ -248,10 +270,10 @@ function extractRecipe(filePath) {
       ? String(frontMatter.recipeYield).trim() || null
       : null;
 
-  // Preparazione: prima sezione "Preparazione" (o refuso "Preprarazione").
-  // Il testo prima delle sottosezioni è uno step "Preparazione"; ogni
-  // sottosezione è uno step a sé, col suo titolo come nome.
-  const prepIdx = sections.findIndex((s) => /^prepr?arazione$/i.test(s.title));
+  // Preparazione: prima sezione "Preparazione" (o refuso "Preprarazione",
+  // o "Procedimento"). Il testo prima delle sottosezioni è uno step
+  // "Preparazione"; ogni sottosezione è uno step a sé, col suo titolo come nome.
+  const prepIdx = sections.findIndex((s) => /^(prepr?arazione|procedimento)$/i.test(s.title));
   const instructionSteps =
     prepIdx === -1
       ? []
@@ -262,6 +284,23 @@ function extractRecipe(filePath) {
             anchor: s.id,
           }))
           .filter((step) => step.text.length > 0);
+
+  // Controlli sulle ricette vere (quelle con `ingredients` nel frontmatter,
+  // come chiede la skill aggiungi-ricetta): segnala ciò che resterebbe fuori
+  // dallo schema Recipe, così una ricetta nuova non lo perde in silenzio.
+  if (Array.isArray(frontMatter.ingredients)) {
+    const file = path.relative(ROOT, filePath);
+    const warn = (msg) => WARNINGS.push(`${file}: ${msg}`);
+    if (ingrIdx === -1) warn('manca un titolo che inizi con "Ingredienti" (es. "## Ingredienti per 2 persone")');
+    else if (recipeIngredient.length === 0) warn('la sezione Ingredienti non contiene elenchi (- …): recipeIngredient vuoto');
+    for (const s of ingrSections) {
+      if (parseList(s.content).length === 0 && readableText(s.content)) {
+        warn(`"${s.title}" ha testo ma nessun elenco: i suoi ingredienti restano fuori dallo schema`);
+      }
+    }
+    if (prepIdx === -1) warn('manca il titolo "## Preparazione"');
+    else if (instructionSteps.length === 0) warn('la sezione Preparazione (e le sue sottosezioni) è vuota');
+  }
 
   return {
     docId: docIdFromPath(filePath),
@@ -377,6 +416,7 @@ function main() {
   fs.writeFileSync(OUTPUT_FILE, header + body + ';' + indexBody, 'utf-8');
 
   console.log(`✅ Generated ${path.relative(ROOT, OUTPUT_FILE)} with ${Object.keys(byId).length} recipes (${index.length} in index).`);
+  for (const w of WARNINGS) console.warn(`⚠️  Schema Recipe incompleto — ${w}`);
 
   writeRecipeGroups(index);
 }

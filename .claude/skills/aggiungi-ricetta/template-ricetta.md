@@ -30,13 +30,22 @@ semplice, come si conserva. 2-5 frasi. Cita qui, con link interni, le ricette co
 
 <ImageComponent />
 
-## Ingredienti
+## Ingredienti per 2 persone
 
 - quantita' metrica di [ingrediente uno](/ingredienti/ingrediente-uno)
 - quantita' metrica di [ingrediente due](/ingredienti/ingrediente-due)
 - quantita' metrica di ingrediente senza pagina (lascia testo semplice, niente link morto)
 
-<!-- Verifica ogni slug su build/sitemap.xml: gli slug NON coincidono col path cartelle. -->
+<!-- Verifica ogni slug su build/sitemap.xml: gli slug NON coincidono col path cartelle.
+     Il titolo deve INIZIARE con "Ingredienti"; le dosi nel titolo vanno bene.
+     Ingredienti divisi per parte della ricetta: sottotitoli ### DENTRO questa sezione,
+     ognuno con il suo ELENCO (niente prosa né tabelle, o restano fuori dallo schema Recipe):
+### Per il brodo
+- 600 ml di [dashi](/ricette/dashi)
+### Per la salsa
+- 2 cucchiai di [salsa di soia](/ingredienti/shoyu)
+-->
+
 
 ## Attrezzature necessarie
 
@@ -65,8 +74,15 @@ Trucco, riutilizzo o alternativa (es. seconda preparazione, come riciclare gli s
 con [link interno](/ricette/...)).
 :::
 
-<!-- Varianti / sotto-preparazioni: aggiungi sezioni ## / ### solo se presenti nel contenuto,
-     come Ichiban / Niban dashi. Altrimenti rimuovi questo blocco. -->
+<!-- Procedimento diviso in fasi: sottotitoli ### DENTRO "## Preparazione" (ognuno diventa
+     uno step dello schema Recipe con il titolo come nome):
+### Il brodo
+...
+### Servizio
+...
+     NON usare "## Servizio" / "## Assemblaggio" accanto a "## Preparazione": restano fuori
+     dallo schema. Un ## a parte solo per una ricetta davvero alternativa (Ichiban / Niban
+     dashi), e solo se presente nel contenuto. Altrimenti rimuovi questo blocco. -->
 
 ## Video
 
