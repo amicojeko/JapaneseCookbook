@@ -13,6 +13,21 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
+// Regole di lettura delle ricette condivise con generate-recipe-data.js
+// (schema Recipe): titoli "Ingredienti…" con le loro sottosezioni,
+// "Preparazione", elenchi, JSX inline, commenti.
+const {
+  INGREDIENTS_TITLE_RE,
+  PREPARATION_TITLE_RE,
+  COMMENTS_RE,
+  unwrapInlineTags,
+  stripInlineMarkdown,
+  headingText,
+  parseSections,
+  ingredientGroups,
+  recipeYieldOf,
+  parseList,
+} = require('./lib/recipe-markdown');
 
 const ROOT = process.cwd();
 const SITE_URL = 'https://paginegiappe.it';
@@ -34,7 +49,8 @@ function absImg(img) {
 
 /** Pulisce il body markdown rimuovendo componenti MDX/JSX, import, link e formattazione. */
 function stripMdx(content) {
-  return content
+  // Il testo dei tag inline (<Link to="…">sake</Link>) resta: si toglie solo il tag.
+  return unwrapInlineTags(content)
     .replace(/^import\s+.+$/gm, '')
     .replace(/:::[^\n]*\n[\s\S]*?:::/g, '')
     .replace(/<[A-Za-z][A-Za-z0-9]*[^>]*\/>/g, '')
@@ -94,73 +110,60 @@ function docUrl(filePath, fm) {
 const {categories: CATEGORIES} = require('../src/data/recipe-categories.json');
 const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 
-function parseSections(body) {
-  const lines = body.split('\n');
-  const sections = [];
-  let current = null;
-  for (const line of lines) {
-    const m = line.match(/^(#{1,6})\s+(.+?)\s*$/);
-    if (m) {
-      if (current) sections.push(current);
-      current = { level: m[1].length, title: m[2].trim(), lines: [] };
-    } else if (current) {
-      current.lines.push(line);
-    }
-  }
-  if (current) sections.push(current);
-  return sections.map((s) => ({ ...s, content: s.lines.join('\n').trim() }));
-}
-
-function stripInline(s) {
-  return s
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/\*\*?([^*]+)\*\*?/g, '$1')
-    .replace(/`([^`]+)`/g, '$1')
-    .trim();
-}
-
-function parseList(content) {
-  return content
-    .split('\n')
-    .map((l) => l.match(/^\s*[-*+]\s+(.+?)\s*$/)?.[1])
-    .filter(Boolean)
-    .map(stripInline);
-}
-
 /**
  * Costruisce il corpo completo della ricetta per il consumo AI: include intro,
  * sotto-ricette con le loro intestazioni (es. "Niban Dashi") e tutte le sezioni
- * di preparazione. Esclude le sezioni "Ingredienti" (esposte a parte come array),
- * la sezione "Video" in poi, gli import/componenti MDX. Le admonition (:::note…)
- * vengono appiattite mantenendone il testo (contiene consigli utili).
+ * di preparazione. Esclude le sezioni "Ingredienti…" con le loro sottosezioni
+ * (esposte a parte come array), la sezione "Video" in poi, i commenti, gli
+ * import/componenti MDX (il testo dei tag inline come <Link> resta). Le
+ * admonition (:::note…) vengono appiattite mantenendone il testo (contiene
+ * consigli utili).
  */
 function buildRecipeBody(rawBody) {
   // Taglia da "## Video" (o "# Video") in poi.
-  const noVideo = rawBody.split(/^#{1,6}\s+Video\s*$/im)[0];
+  const noVideo = rawBody.replace(COMMENTS_RE, '').split(/^#{1,6}\s+Video\s*$/im)[0];
   // Rimuove import e componenti JSX/MDX.
-  const noJsx = noVideo
+  const noJsx = unwrapInlineTags(noVideo)
     .replace(/^import\s+.+$/gm, '')
     .replace(/<[A-Za-z][^>]*\/>/g, '')
     .replace(/<[A-Za-z][^>]*>[\s\S]*?<\/[A-Za-z][^>]*>/g, '')
     .replace(/^:::.*$/gm, ''); // marker admonition (apertura/chiusura), il testo interno resta
 
   const out = [];
-  let skipSection = false; // dentro una sezione "Ingredienti": salta heading + contenuto
+  // Dentro una sezione "Ingredienti…" (e nelle sue sottosezioni) le voci di
+  // elenco sono già nell'array `ingredients`: si saltano. Il resto (note,
+  // ingredienti scritti in prosa) resta, preceduto dal suo titolo.
+  let ingrLevel = null; // livello del titolo "Ingredienti…" in cui siamo
+  let pendingTitle = null; // titolo da scrivere solo se segue del testo
   for (const rawLine of noJsx.split('\n')) {
     const h = rawLine.match(/^(#{1,6})\s+(.+?)\s*$/);
     if (h) {
-      const title = h[2].trim();
-      // Sezione "Ingredienti": esposta a parte come array → salta tutta la sezione.
-      if (/^ingredienti$/i.test(title)) {
-        skipSection = true;
+      const level = h[1].length;
+      const {title} = headingText(h[2]);
+      if (ingrLevel !== null && level > ingrLevel) {
+        pendingTitle = title;
         continue;
       }
-      skipSection = false;
+      ingrLevel = null;
+      pendingTitle = null;
+      if (INGREDIENTS_TITLE_RE.test(title)) {
+        ingrLevel = level;
+        pendingTitle = title;
+        continue;
+      }
       // "Preparazione" è ovvio dal contesto della scheda: tieni il contenuto, non il label.
-      if (/^preparazione$/i.test(title)) continue;
-      out.push(stripInline(title)); // intestazione sotto-ricetta (es. "Niban Dashi")
-    } else if (!skipSection) {
-      out.push(stripInline(rawLine));
+      if (PREPARATION_TITLE_RE.test(title)) continue;
+      out.push(title); // intestazione sotto-ricetta o fase (es. "Niban Dashi", "La tare")
+    } else if (ingrLevel === null) {
+      out.push(stripInlineMarkdown(rawLine));
+    } else if (
+      rawLine.trim() &&
+      !/^\s*(?:[-*+]|\d+[.)])\s+/.test(rawLine) && // voce di elenco: è già in `ingredients`
+      !/^\s*\*\*[^*]+\*\*:?\s*$/.test(rawLine) // etichetta di gruppo in grassetto ("**Per la salsa**")
+    ) {
+      if (pendingTitle) out.push('', pendingTitle);
+      pendingTitle = null;
+      out.push(stripInlineMarkdown(rawLine));
     }
   }
   return out
@@ -187,13 +190,11 @@ function processRicette() {
     if (fm.draft === true) continue;
     if (!fm.title) continue;
     const sections = parseSections(content);
-    // Unione degli ingredienti da tutte le sezioni "Ingredienti" (ricette multi-parte).
-    const ingrSections = sections.filter((s) => /^ingredienti$/i.test(s.title));
-    const ingredients = ingrSections.length
-      ? [...new Set(ingrSections.flatMap((s) => parseList(s.content)))]
-      : Array.isArray(fm.ingredients)
-        ? fm.ingredients
-        : [];
+    // Unione degli ingredienti da tutte le sezioni "Ingredienti…" e dalle loro
+    // sottosezioni (ricette multi-parte e gruppi "### Per la tare").
+    const groups = ingredientGroups(sections);
+    const parsed = [...new Set(groups.flat().flatMap((s) => parseList(s.content)))];
+    const ingredients = parsed.length ? parsed : Array.isArray(fm.ingredients) ? fm.ingredients : [];
     const cat = categoryFromPath(f);
     result.push({
       title: fm.title,
@@ -205,7 +206,8 @@ function processRicette() {
       category: cat?.label ?? null,
       category_jp: cat ? `${cat.name} ${cat.kanji}` : null,
       tags: Array.isArray(fm.tags) ? fm.tags : [],
-      recipeYield: typeof fm.recipeYield === 'string' ? fm.recipeYield : null,
+      // Come nello schema Recipe: frontmatter, altrimenti dosi nel titolo Ingredienti.
+      recipeYield: recipeYieldOf(fm, groups[0]),
       ingredients,
       instructions: buildRecipeBody(content),
     });
