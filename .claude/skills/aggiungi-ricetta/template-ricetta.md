@@ -1,8 +1,10 @@
 ---
-title: NomeRomanji                        # es. Dashi, Oyakodon — romanji del nome giapponese
+title: NomeRomanji                        # es. Dashi, Oyakodon — romanji del nome giapponese (H1, menu, card)
+seo_title: "Nome: ricetta di cosa è in italiano"   # OBBLIGATORIO — solo <title>/og:title, max 55 caratteri
+nome_giapponese: 漢字                       # OPZIONALE — kanji/kana confermati dall'utente, sotto l'H1
 sidebar_custom_props:
   subtitle: Sottotitolo breve in italiano  # OBBLIGATORIO — es. "Il brodo base giapponese"
-description: Descrizione SEO in una frase   # compare come snippet e OG description
+description: "Ricetta di …"                 # 120-155 caratteri, con «ricetta»: snippet e OG description
 slug: /ricette/nome-ricetta                 # OBBLIGATORIO — assoluto, derivato dal titolo
 image: /img/ricette/nome-ricetta.jpg        # OBBLIGATORIO — master; il resto lo genera husky
 ingredients:                                # OBBLIGATORIO — collega alle pagine ingrediente

@@ -1,7 +1,7 @@
 # Revisione titoli SEO delle ricette
 
 Proposte per la Fase 2 e 3 del piano «titoli SEO senza snaturare il sito» (branch `seo-titles`).
-Niente di questo file è applicato ai front matter, tranne quanto segnato con ✅.
+**Stato:** le proposte per ricette e categorie sono state approvate e applicate ai front matter. Restano da approvare solo i titoli delle regioni dei negozi (in fondo).
 
 ## Come rivedere
 
@@ -1241,8 +1241,36 @@ Il title in pagina resta com'è. Il meccanismo `seo_title` funziona già anche q
 | [/ricette/vegane/](https://paginegiappe.it/ricette/vegane/) | Ricette giapponesi vegane e vegetariane | Ricette giapponesi vegane e vegetariane | 39 |
 | [/ricette/chuka/](https://paginegiappe.it/ricette/chuka/) | Chūka ryōri 中華料理 – la cucina cinese alla giapponese | Cucina cinese alla giapponese (chuka): ricette | 46 |
 | [/ricette/yoshoku/](https://paginegiappe.it/ricette/yoshoku/) | Yōshoku 洋食 – la cucina occidentale alla giapponese | Cucina occidentale alla giapponese (yoshoku): ricette | 53 |
-## Altre note emerse durante la Fase 1
+## Da approvare: titoli delle regioni dei negozi (Fase 5)
+
+Il title in pagina (H1) resta com'è; il seo_title va solo in `<title>` e `og:title`. Formato del piano: città principali + «cinesi», perché circa metà delle impressioni contiene «cinese/cinesi» e si cerca per città, non per regione. Nulla di questa tabella è applicato.
+
+| Pagina | title attuale (resta) | seo_title proposto | car. | note |
+|---|---|---|---|---|
+| [/negozi_orientali/abruzzo/](https://paginegiappe.it/negozi_orientali/abruzzo/) | Negozi asiatici e giapponesi in Abruzzo | Supermercati asiatici e cinesi a Pescara e in Abruzzo | 53 |  |
+| [/negozi_orientali/calabria/](https://paginegiappe.it/negozi_orientali/calabria/) | Negozi asiatici e giapponesi in Calabria | Supermercati asiatici e cinesi a Cosenza e in Calabria | 54 |  |
+| [/negozi_orientali/campania/](https://paginegiappe.it/negozi_orientali/campania/) | Negozi asiatici e giapponesi in Campania | Supermercati asiatici e cinesi a Napoli e in Campania | 53 |  |
+| [/negozi_orientali/emilia_romagna/](https://paginegiappe.it/negozi_orientali/emilia_romagna/) | Negozi asiatici a Bologna, Modena e in Emilia-Romagna | Supermercati asiatici e cinesi a Bologna e in Emilia-Romagna | 60 | La versione del piano con anche Modena fa 68 caratteri e Google la taglierebbe. |
+| [/negozi_orientali/friuli-venezia_giulia/](https://paginegiappe.it/negozi_orientali/friuli-venezia_giulia/) | Negozi asiatici in Friuli-Venezia Giulia: Udine, Trieste | Supermercati asiatici e cinesi a Udine, Trieste e in Friuli | 59 |  |
+| [/negozi_orientali/lazio/](https://paginegiappe.it/negozi_orientali/lazio/) | Negozi asiatici e giapponesi a Roma e nel Lazio | Supermercati asiatici e cinesi a Roma e nel Lazio | 49 |  |
+| [/negozi_orientali/liguria/](https://paginegiappe.it/negozi_orientali/liguria/) | Negozi asiatici e giapponesi in Liguria | Supermercati asiatici e cinesi a Genova e in Liguria | 52 |  |
+| [/negozi_orientali/lombardia/](https://paginegiappe.it/negozi_orientali/lombardia/) | Negozi asiatici a Milano, Pavia, Brescia e in Lombardia | Supermercati asiatici e cinesi a Milano, Pavia e in Lombardia | 61 |  |
+| [/negozi_orientali/marche/](https://paginegiappe.it/negozi_orientali/marche/) | Negozi asiatici e giapponesi in Marche | Supermercati asiatici e cinesi ad Ancona e nelle Marche | 55 | Corregge anche «in Marche» del title attuale. |
+| [/negozi_orientali/piemonte/](https://paginegiappe.it/negozi_orientali/piemonte/) | Negozi asiatici a Torino, Alessandria e in Piemonte | Supermercati asiatici e cinesi a Torino e in Piemonte | 53 |  |
+| [/negozi_orientali/puglia/](https://paginegiappe.it/negozi_orientali/puglia/) | Negozi asiatici e giapponesi in Puglia | Supermercati asiatici e cinesi a Bari e in Puglia | 49 |  |
+| [/negozi_orientali/sardegna/](https://paginegiappe.it/negozi_orientali/sardegna/) | Negozi asiatici e giapponesi in Sardegna | Supermercati asiatici e cinesi a Cagliari e in Sardegna | 55 |  |
+| [/negozi_orientali/sicilia/](https://paginegiappe.it/negozi_orientali/sicilia/) | Negozi asiatici a Palermo, Catania, Messina e in Sicilia | Supermercati asiatici e cinesi a Palermo, Catania e in Sicilia | 62 |  |
+| [/negozi_orientali/toscana/](https://paginegiappe.it/negozi_orientali/toscana/) | Negozi asiatici a Firenze, Pisa e in Toscana | Supermercati asiatici e cinesi a Firenze, Prato e in Toscana | 60 | Prato al posto di Pisa: stesso numero di negozi (2) e la comunità cinese più grande d'Italia. |
+| [/negozi_orientali/trentino-alto_adige/](https://paginegiappe.it/negozi_orientali/trentino-alto_adige/) | Negozi asiatici e giapponesi in Trentino-Alto Adige | Supermercati asiatici e cinesi a Trento, Bolzano e in Trentino | 62 |  |
+| [/negozi_orientali/umbria/](https://paginegiappe.it/negozi_orientali/umbria/) | Negozi asiatici e giapponesi in Umbria | Supermercati asiatici e cinesi a Perugia e in Umbria | 52 |  |
+| [/negozi_orientali/valle_d_aosta/](https://paginegiappe.it/negozi_orientali/valle_d_aosta/) | Negozi asiatici e giapponesi in Valle d'Aosta | Supermercati asiatici e cinesi ad Aosta e in Valle d'Aosta | 58 | L'unico negozio è a Saint-Christophe, appena fuori Aosta. |
+| [/negozi_orientali/veneto/](https://paginegiappe.it/negozi_orientali/veneto/) | Negozi asiatici a Padova, Verona, Vicenza e in Veneto | Supermercati asiatici e cinesi a Padova, Verona e in Veneto | 59 | Il title attuale cita Verona: tenuta. Per numero di negozi verrebbero prima Vicenza e Treviso. |
+
+## Altre note
 
 - **Schema Recipe mancante su alcune ricette (problema già esistente).** Il prebuild crea lo schema Recipe solo se trova un titolo esattamente «Ingredienti» o una sezione «Preparazione» con testo diretto. Tantanmen, per esempio, ha «Ingredienti per due persone» e la preparazione divisa in sottosezioni, quindi oggi non ha JSON-LD Recipe. Va sistemato a parte.
 - **Doppio H1.** Molte ricette hanno `# Video` nel corpo: è un secondo H1 nella pagina. Meglio `## Video`. Non l'ho toccato.
-- **Fasi ancora da fare dopo l'ok:** applicare questo file ai front matter, link reciproci furikake ricetta ↔ ingrediente (2.6), pagina `/ricette/` (Fase 4), correzioni opzionali (Fase 5), aggiornamento di `CLAUDE.md`.
+- **Title con proposte solo nelle note, non applicate:** «Nikiri Sauce» → «Salsa Nikiri»?, «Daikon-dzuke (大根の漬物)» → «Daikon-dzuke», «Ninniku Shoyuzuke (ニンニク醤油漬け)» → «Ninniku Shoyuzuke», refuso «Prepare il pesce…» → «Preparare il pesce…».
+- **Zaru:** `/strumenti/zaru` risponde già 301 verso `/strumenti/zaru/`. Niente da fare.
+- **lastmod della sitemap:** viene dalla storia git ed è stabile tra le build. Le 114 pagine «modificate» il 7-8 dicembre corrispondono ai commit reali della nuova tassonomia (PR #62). Anche questa PR aggiornerà il lastmod delle ~130 pagine che tocca, perché le modifica davvero.
+- **Ricette facili e veloci:** non esiste un tag per questa raccolta, quindi la pagina /ricette/ non ha quella sezione. Servirebbe un tag `facile`/`veloce` assegnato ricetta per ricetta.

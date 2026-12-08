@@ -55,7 +55,8 @@ This repository contains a Docusaurus site, in Italian, dedicated to Japanese co
 
 ## Recipe frontmatter
 Recipes use frontmatter with at minimum:
-- `title`, `description`, `slug`
+- `title` (the dish's original name: H1, sidebar, cards, breadcrumbs), `seo_title` (only `<title>` / `og:title`, max 55 chars, see CLAUDE.md), `description`, `slug`
+- `sidebar_custom_props.subtitle` and, when the spelling is certain, `nome_giapponese`: shown together under the H1
 - `image` for the main image
 - `ingredients` as the base list used by the site
 - `tags` to categorise the recipe
