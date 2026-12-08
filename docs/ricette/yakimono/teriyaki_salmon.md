@@ -1,6 +1,6 @@
 ---
-title: "Salmone teriyaki: ricetta in padella"
-sidebar_label: "Salmone Teriyaki"
+title: "Salmone Teriyaki"
+seo_title: "Salmone teriyaki: ricetta in padella"
 sidebar_custom_props:
   subtitle: Salmone glassato al teriyaki
 description: "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione."

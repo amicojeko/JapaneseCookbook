@@ -1,5 +1,6 @@
 ---
-title: "Salsa Tentsuyu: ricetta per tempura"
+title: "Salsa Tentsuyu"
+seo_title: "Salsa Tentsuyu: ricetta per tempura"
 sidebar_custom_props:
   subtitle: Salsa per tempura
 description: "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione."

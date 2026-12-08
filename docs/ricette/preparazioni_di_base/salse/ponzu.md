@@ -1,6 +1,6 @@
 ---
-title: "Salsa ponzu: ricetta fatta in casa"
-sidebar_label: "Salsa Ponzu"
+title: "Salsa Ponzu"
+seo_title: "Salsa ponzu: ricetta fatta in casa"
 sidebar_custom_props:
   subtitle: Salsa agrumata fresca
 description: "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese."

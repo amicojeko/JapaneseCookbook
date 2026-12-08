@@ -1,6 +1,6 @@
 ---
-title: "Salsa tare per yakitori: ricetta fatta in casa"
-sidebar_label: "Yakitori Tare"
+title: "Yakitori Tare"
+seo_title: "Salsa tare per yakitori: ricetta fatta in casa"
 sidebar_custom_props:
   subtitle: Salsa glassante per yakitori
 description: "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa."

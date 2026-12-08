@@ -1,6 +1,6 @@
 ---
-title: "Onigiri: ricetta con tonno e maionese"
-sidebar_label: "Onigiri al Tonno e Maionese"
+title: "Onigiri al Tonno e Maionese"
+seo_title: "Onigiri: ricetta con tonno e maionese"
 sidebar_custom_props:
   subtitle: Polpette di riso ripiene
 description: "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo)."

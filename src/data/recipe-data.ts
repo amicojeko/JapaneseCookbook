@@ -4,6 +4,9 @@
 export interface RecipeData {
   docId: string;
   title: string;
+  seoTitle: string | null;
+  nomeGiapponese: string | null;
+  subtitle: string | null;
   description: string;
   image: string | null;
   categoryId: string | null;
@@ -37,6 +40,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/bieta_gialla_ohitashi": {
     "docId": "ricette/aemono/bieta_gialla_ohitashi",
     "title": "Bieta gialla ohitashi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": null,
     "description": "Un contorno di verdure vegano, senza grassi e ricco di storia",
     "image": "/img/ricette/bieta-ohitashi.jpg",
     "categoryId": "aemono",
@@ -63,6 +69,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/burokkori_no_okaka-ae": {
     "docId": "ricette/aemono/burokkori_no_okaka-ae",
     "title": "Burokkori no okaka-ae",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Insalata di broccoli croccanti al katsuobushi",
     "description": "Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.",
     "image": "/img/ricette/burokkori_no_okaka-ae.png",
     "categoryId": "aemono",
@@ -92,6 +101,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/chuka_tataki_kyuri": {
     "docId": "ricette/aemono/chuka_tataki_kyuri",
     "title": "Chūka-fū tataki kyūri",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Cetriolo schiacciato alla cinese",
     "description": "Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.",
     "image": "/img/ricette/chuka_tataki_kyuri.jpg",
     "categoryId": "aemono",
@@ -122,6 +134,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/hiyayakko": {
     "docId": "ricette/aemono/hiyayakko",
     "title": "Hiyayakko",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Tofu freddo con condimento",
     "description": "Tofu freddo con condimento",
     "image": "/img/ricette/hiyayakko.jpg",
     "categoryId": "aemono",
@@ -151,6 +166,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/horenso_no_ohitashi": {
     "docId": "ricette/aemono/horenso_no_ohitashi",
     "title": "Hōrensō no ohitashi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Spinaci sbollentati e marinati",
     "description": "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato.",
     "image": "/img/ricette/horenso_no_ohitashi.jpg",
     "categoryId": "aemono",
@@ -175,6 +193,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/mugen_piiman": {
     "docId": "ricette/aemono/mugen_piiman",
     "title": "Mugen Pīman",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Peperoncini verdi veloci al microonde",
     "description": "Una ricetta estiva veloce e senza fornelli per preparare i peperoncini verdi in stile giapponese, perfetti da gustare sul riso.",
     "image": "/img/ricette/mugen_piiman.jpg",
     "categoryId": "aemono",
@@ -210,6 +231,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/nama_harumaki": {
     "docId": "ricette/aemono/nama_harumaki",
     "title": "Nama Harumaki",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Involtini primavera giapponesi in carta di riso",
     "description": "Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki",
     "image": "/img/ricette/nama_harumaki.jpg",
     "categoryId": "aemono",
@@ -240,6 +264,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/okura_no_shoga-joyu_ae": {
     "docId": "ricette/aemono/okura_no_shoga-joyu_ae",
     "title": "Okura no shōga-jōyu ae",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "L'okra sbollentata con zenzero e soia",
     "description": "Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.",
     "image": "/img/ricette/okura-no-shoga-joyu-ae.jpg",
     "categoryId": "aemono",
@@ -269,6 +296,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/potetosarada": {
     "docId": "ricette/aemono/potetosarada",
     "title": "Potetosarada",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Insalata di patate giapponese",
     "description": "Insalata di patate",
     "image": "/img/ricette/potetosarada.jpg",
     "categoryId": "aemono",
@@ -303,6 +333,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/sunomono": {
     "docId": "ricette/aemono/sunomono",
     "title": "Sunomono di Cetrioli e Wakame (con variante al Polpo)",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Insalatine giapponesi rinfrescanti",
     "description": "Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.",
     "image": "/img/ricette/sunomono.jpg",
     "categoryId": "aemono",
@@ -335,6 +368,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/tofu_natto_kimchi_ponzu": {
     "docId": "ricette/aemono/tofu_natto_kimchi_ponzu",
     "title": "Hiyayakko con Natto e Kimchi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Tofu freddo con natto, kimchi e ponzu",
     "description": "Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.",
     "image": "/img/ricette/tofu_natto_kimchi_ponzu.jpg",
     "categoryId": "aemono",
@@ -363,6 +399,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/aemono/yamitsuki_kyabesu": {
     "docId": "ricette/aemono/yamitsuki_kyabesu",
     "title": "Yamitsuki Kyabesu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Il cavolo che ti crea dipendenza",
     "description": "Il cavolo che te da la rota!",
     "image": "/img/ricette/yamitsuki_kyabesu.jpg",
     "categoryId": "aemono",
@@ -390,6 +429,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/agemono/chicken_nanban": {
     "docId": "ricette/agemono/chicken_nanban",
     "title": "Chicken Nanban",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Pollo fritto di Miyazaki con salsa agrodolce e tartara",
     "description": "Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara",
     "image": "/img/ricette/chicken_nanban.jpg",
     "categoryId": "agemono",
@@ -418,6 +460,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/agemono/enoki_tatsuta-age": {
     "docId": "ricette/agemono/enoki_tatsuta-age",
     "title": "Enoki Tatsuta-age",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Funghi enoki fritti croccanti",
     "description": "Funghi enoki croccanti e saporiti, il contorno perfetto \"ladro di riso\"",
     "image": "/img/ricette/enoki-tatsuta-age.jpg",
     "categoryId": "agemono",
@@ -450,7 +495,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/agemono/kara-age": {
     "docId": "ricette/agemono/kara-age",
-    "title": "Kara-age: ricetta del pollo fritto giapponese",
+    "title": "Kara-Age",
+    "seoTitle": "Kara-age: ricetta del pollo fritto giapponese",
+    "nomeGiapponese": null,
+    "subtitle": "Il pollo fritto giapponese",
     "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
     "image": "/img/ricette/karaage.jpg",
     "categoryId": "agemono",
@@ -485,6 +533,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/gohan": {
     "docId": "ricette/gohanmono/gohan",
     "title": "Riso giapponese in pentola",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "La cottura del riso sul fornello",
     "description": "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto.",
     "image": "/img/ricette/ciotola-di-riso.jpg",
     "categoryId": "gohanmono",
@@ -508,6 +559,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/gyudon": {
     "docId": "ricette/gohanmono/gyudon",
     "title": "Gyudon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso con manzo e cipolla",
     "description": "La ciotola di riso con carne di manzo e cipolla",
     "image": "/img/ricette/gyudon.jpg",
     "categoryId": "gohanmono",
@@ -542,6 +596,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/hamburger_don": {
     "docId": "ricette/gohanmono/hamburger_don",
     "title": "Hamburger Don",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso con carne e uova",
     "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
     "image": "/img/ricette/hamburger_don.jpg",
     "categoryId": "gohanmono",
@@ -572,6 +629,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/nira_shio_kombu_onigiri": {
     "docId": "ricette/gohanmono/nira_shio_kombu_onigiri",
     "title": "Nira shio kombu no maze onigiri",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Onigiri misti con erba aglina e alga kombu",
     "description": "Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.",
     "image": "/img/ricette/nira_shio_kombu_onigiri.jpg",
     "categoryId": "gohanmono",
@@ -605,7 +665,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/gohanmono/onigiri": {
     "docId": "ricette/gohanmono/onigiri",
-    "title": "Onigiri: ricetta con tonno e maionese",
+    "title": "Onigiri al Tonno e Maionese",
+    "seoTitle": "Onigiri: ricetta con tonno e maionese",
+    "nomeGiapponese": null,
+    "subtitle": "Polpette di riso ripiene",
     "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
     "image": null,
     "categoryId": "gohanmono",
@@ -633,6 +696,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/onigiri_kimchi_asiago": {
     "docId": "ricette/gohanmono/onigiri_kimchi_asiago",
     "title": "Onigiri Kimchi e Asiago",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Onigiri fusion croccanti in padella",
     "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
     "image": "/img/ricette/onigiri_kimchi_asiago.jpg",
     "categoryId": "gohanmono",
@@ -659,6 +725,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/onigiri_sakura_ebi": {
     "docId": "ricette/gohanmono/onigiri_sakura_ebi",
     "title": "Onigiri ai Sakura Ebi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Onigiri con microgamberetti rosa e shiso",
     "description": "Una ricetta deliziosa per preparare i \"maze onigiri\" con Sakura Ebi (microgamberetti rosa), erba cipollina, sesamo e alga shio kombu.",
     "image": "/img/ricette/onigiri_sakura_ebi.jpg",
     "categoryId": "gohanmono",
@@ -690,6 +759,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/oyakodon": {
     "docId": "ricette/gohanmono/oyakodon",
     "title": "Oyakodon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso con pollo e uova",
     "description": "L'Oyakodon e' la carbonara giapponese",
     "image": "/img/ricette/oyakodon.jpg",
     "categoryId": "gohanmono",
@@ -724,6 +796,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/soborodon": {
     "docId": "ricette/gohanmono/soborodon",
     "title": "Soboro Don",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Uova e pollo macinato su una ciotola di riso",
     "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
     "image": "/img/ricette/soboro_don.jpg",
     "categoryId": "gohanmono",
@@ -761,6 +836,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/takenoko_gohan": {
     "docId": "ricette/gohanmono/takenoko_gohan",
     "title": "Takenoko Gohan",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso con germogli di bambù",
     "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
     "image": "/img/ricette/takenoko_gohan.jpg",
     "categoryId": "gohanmono",
@@ -789,6 +867,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan": {
     "docId": "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan",
     "title": "Takenoko to Aburaage no Takikomi Gohan",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso magico in cuociriso con bambù e tofu fritto",
     "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
     "image": "/img/ricette/takenoko_to_aburaage_no_takikomi_gohan.jpg",
     "categoryId": "gohanmono",
@@ -826,6 +907,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/gohanmono/takikomi_gohan": {
     "docId": "ricette/gohanmono/takikomi_gohan",
     "title": "Takikomi Gohan",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Riso misto svuotafrigo",
     "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
     "image": null,
     "categoryId": "gohanmono",
@@ -855,6 +939,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/kinpira_di_daikon_e_carote": {
     "docId": "ricette/itamemono/kinpira_di_daikon_e_carote",
     "title": "Kinpira di Daikon e Carote",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Recupero di bucce di verdure",
     "description": "Il Kinpira è una ricetta tradizionale giapponese velocissima e vegana, perfetta per recuperare le bucce di daikon e carote saltandole in padella.",
     "image": "/img/ricette/daikon_kinpira.jpg",
     "categoryId": "itamemono",
@@ -891,6 +978,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/kinpira_gobo": {
     "docId": "ricette/itamemono/kinpira_gobo",
     "title": "Kinpira Gobo",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Radici e carote croccanti saltate in padella",
     "description": "Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.",
     "image": "/img/ricette/kinpira_gobo.jpg",
     "categoryId": "itamemono",
@@ -926,6 +1016,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/mugen_oba_nasu": {
     "docId": "ricette/itamemono/mugen_oba_nasu",
     "title": "Mugen Oba Nasu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Melanzane infinite con shiso",
     "description": "Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.",
     "image": null,
     "categoryId": "itamemono",
@@ -950,6 +1043,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/nasu_niku_miso": {
     "docId": "ricette/itamemono/nasu_niku_miso",
     "title": "Nasu no Niku Miso",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Il ragù giapponese di melanzane e carne",
     "description": "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco.",
     "image": "/img/ricette/nasu_niku_miso.jpg",
     "categoryId": "itamemono",
@@ -989,6 +1085,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/shiitake_no_miso_itame": {
     "docId": "ricette/itamemono/shiitake_no_miso_itame",
     "title": "Shiitake no Miso Itame",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Funghi shiitake saltati con salsa al miso bianco",
     "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
     "image": "/img/ricette/shiitake_no_miso_itame.jpg",
     "categoryId": "itamemono",
@@ -1023,6 +1122,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/itamemono/takenoko_niku_miso": {
     "docId": "ricette/itamemono/takenoko_niku_miso",
     "title": "Takenoko e Niku Miso",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Bambù spadellato con carne e miso",
     "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
     "image": "/img/ricette/takenoko_niku_miso.jpg",
     "categoryId": "itamemono",
@@ -1059,6 +1161,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/bukkake_udon": {
     "docId": "ricette/menrui/bukkake_udon",
     "title": "Bukkake Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Udon freddi con condimento versato sopra",
     "description": "Udon freddi con condimento versato sopra.",
     "image": "/img/ricette/bukkake_udon.jpg",
     "categoryId": "menrui",
@@ -1088,6 +1193,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/hiyashi_tori_dashi_somen": {
     "docId": "ricette/menrui/hiyashi_tori_dashi_somen",
     "title": "Hiyashi Tori Dashi Somen",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Somen freddi con brodo di pollo e aceto",
     "description": "Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.",
     "image": null,
     "categoryId": "menrui",
@@ -1111,6 +1219,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/natto_soba": {
     "docId": "ricette/menrui/natto_soba",
     "title": "Natto Soba",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Soba freddi con natto",
     "description": "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie",
     "image": "/img/ricette/natto_soba.jpg",
     "categoryId": "menrui",
@@ -1142,6 +1253,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/niku_udon": {
     "docId": "ricette/menrui/niku_udon",
     "title": "Niku Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Udon con straccetti di carne",
     "description": "Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.",
     "image": "/img/ricette/niku_udon.jpg",
     "categoryId": "menrui",
@@ -1177,6 +1291,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/somen_tororo_lime": {
     "docId": "ricette/menrui/somen_tororo_lime",
     "title": "Somen Freddi con Tororo e Lime",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Noodles freddi effetto carbocrema",
     "description": "Una ricetta estiva freschissima e \"neba neba\", a base di somen ghiacciati, nagaimo grattugiato, tuorlo crudo e lime.",
     "image": "/img/ricette/somen_tororo_lime.jpg",
     "categoryId": "menrui",
@@ -1208,6 +1325,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/tamago_ankake_udon": {
     "docId": "ricette/menrui/tamago_ankake_udon",
     "title": "Tamago Ankake Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Udon con brodo denso e uovo",
     "description": "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso.",
     "image": "/img/ricette/tamago_ankake_udon.jpg",
     "categoryId": "menrui",
@@ -1234,6 +1354,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/tofu_remon_kurimu_somen": {
     "docId": "ricette/menrui/tofu_remon_kurimu_somen",
     "title": "Tōfu remon kurīmu sōmen",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Somen estivi con crema fredda di tofu e limone",
     "description": "Una ricetta vegana fresca e avvolgente, dove i classici somen giapponesi vengono serviti con una ricca crema fredda a base di tofu e limone.",
     "image": "/img/ricette/tofu_remon_kurimu_somen.jpg",
     "categoryId": "menrui",
@@ -1268,6 +1391,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/tomato_to_tsuna_no_hiyashi_somen": {
     "docId": "ricette/menrui/tomato_to_tsuna_no_hiyashi_somen",
     "title": "Tomato to Tsuna no Hiyashi Somen",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Somen freddi con tonno e pomodoro",
     "description": "Una ricetta estiva semplicissima e velocissima, un mix perfetto tra i sapori mediterranei e la dispensa giapponese.",
     "image": "/img/ricette/somen_freddi_tonno_pomodoro.jpg",
     "categoryId": "menrui",
@@ -1300,6 +1426,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/tori_dashi_no_nyumen": {
     "docId": "ricette/menrui/tori_dashi_no_nyumen",
     "title": "Tori dashi no nyūmen",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Somen in brodo di pollo caldo",
     "description": "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese",
     "image": "/img/ricette/tori-dashi-nyumen.jpg",
     "categoryId": "menrui",
@@ -1330,6 +1459,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/tororo_natto_shiso_udon": {
     "docId": "ricette/menrui/tororo_natto_shiso_udon",
     "title": "Tororo Natto Shiso Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Udon freddi con igname, natto e shiso",
     "description": "Una ricetta estiva veloce, nutriente e ricca di consistenze uniche grazie al contrasto tra il cremoso tororo e il natto.",
     "image": "/img/ricette/tororo-natto-shiso-udon.jpg",
     "categoryId": "menrui",
@@ -1363,6 +1495,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/udon_burro_e_shoyu": {
     "docId": "ricette/menrui/udon_burro_e_shoyu",
     "title": "Udon con Burro e Salsa di Soia",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Comfort food semplice giapponese",
     "description": "Il comfort food perfetto, l'equivalente giapponese del nostro \"burro e parmigiano\".",
     "image": "/img/ricette/udon_burro_e_shoyu.jpg",
     "categoryId": "menrui",
@@ -1390,6 +1525,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/udon_fatti_in_casa": {
     "docId": "ricette/menrui/udon_fatti_in_casa",
     "title": "Udon fatti in casa",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Noodle di frumento a mano, l'impasto base",
     "description": "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa.",
     "image": "/img/ricette/udon_fatti_in_casa.jpg",
     "categoryId": "menrui",
@@ -1409,6 +1547,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/yaki_udon": {
     "docId": "ricette/menrui/yaki_udon",
     "title": "Yaki Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Udon saltati in padella",
     "description": "Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.",
     "image": "/img/ricette/yaki_udon.jpg",
     "categoryId": "menrui",
@@ -1444,7 +1585,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/menrui/yakisoba": {
     "docId": "ricette/menrui/yakisoba",
-    "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+    "title": "Yakisoba",
+    "seoTitle": "Yakisoba: ricetta dei noodles saltati giapponesi",
+    "nomeGiapponese": null,
+    "subtitle": "Noodles saltati in padella",
     "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
     "image": "/img/ricette/yakisoba.jpg",
     "categoryId": "menrui",
@@ -1476,6 +1620,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/zaru_soba": {
     "docId": "ricette/menrui/zaru_soba",
     "title": "Zaru Soba",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Soba freddi da intingere nel mentsuyu",
     "description": "Spaghetti di grano saraceno freddi",
     "image": "/img/ricette/zaru_soba.jpg",
     "categoryId": "menrui",
@@ -1501,6 +1648,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/menrui/zaru_udon": {
     "docId": "ricette/menrui/zaru_udon",
     "title": "Zaru Udon",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "La ricetta giapponese più veloce con udon freddi",
     "description": "Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.",
     "image": "/img/ricette/zaru_udon.jpg",
     "categoryId": "menrui",
@@ -1529,6 +1679,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/mushimono/chawanmushi": {
     "docId": "ricette/mushimono/chawanmushi",
     "title": "Chawanmushi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Budino di uova cotto al vapore",
     "description": "Budino di uova cotto al vapore",
     "image": "/img/ricette/chawanmushi.jpg",
     "categoryId": "mushimono",
@@ -1560,6 +1713,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/mushimono/hiyashi_nasu": {
     "docId": "ricette/mushimono/hiyashi_nasu",
     "title": "Hiyashi Nasu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Melanzane fredde con salsa di soia",
     "description": "Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.",
     "image": "/img/ricette/hiyashi_nasu.jpg",
     "categoryId": "mushimono",
@@ -1585,6 +1741,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/mushimono/sudako_negi_vapore": {
     "docId": "ricette/mushimono/sudako_negi_vapore",
     "title": "Sudako con Negi al Vapore",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Moscardini e cipollotti al vapore",
     "description": "Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero",
     "image": null,
     "categoryId": "mushimono",
@@ -1610,6 +1769,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nimono/chikuzenni": {
     "docId": "ricette/nimono/chikuzenni",
     "title": "Chikuzenni",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Il tradizionale stufato di pollo, radici e verdure",
     "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
     "image": "/img/ricette/chikuzenni.jpg",
     "categoryId": "nimono",
@@ -1650,6 +1812,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nimono/daikon_no_nimono": {
     "docId": "ricette/nimono/daikon_no_nimono",
     "title": "Daikon no Nimono",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Daikon stufato alla maniera di Yoshihiro Murata",
     "description": "Una ricetta gourmet per preparare il daikon stufato, rendendolo tenero, dolce e ricco di umami.",
     "image": "/img/ricette/daikon_no_nimono.jpg",
     "categoryId": "nimono",
@@ -1682,6 +1847,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nimono/kabocha_no_nimono": {
     "docId": "ricette/nimono/kabocha_no_nimono",
     "title": "Kabocha no Nimono",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zucca giapponese stufata",
     "description": "La zucca giapponese stufata, un classico contorno autunnale vegano",
     "image": "/img/ricette/kabocha_no_nimono.jpg",
     "categoryId": "nimono",
@@ -1713,6 +1881,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nimono/kakuni": {
     "docId": "ricette/nimono/kakuni",
     "title": "Buta Kaku-ni",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Pancia di maiale stufata",
     "description": "Pancia di maiale cotta lentamente in salsa di soia",
     "image": "/img/ricette/kakuni.jpg",
     "categoryId": "nimono",
@@ -1747,6 +1918,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nimono/nikujaga": {
     "docId": "ricette/nimono/nikujaga",
     "title": "Nikujaga",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Stufato di carne e patate",
     "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
     "image": "/img/ricette/nikujaga.jpg",
     "categoryId": "nimono",
@@ -1779,6 +1953,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/nomimono/shogayu": {
     "docId": "ricette/nomimono/shogayu",
     "title": "Shogayu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Acqua calda allo zenzero con miele e limone",
     "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
     "image": "/img/ricette/shogayu.jpg",
     "categoryId": "nomimono",
@@ -1800,6 +1977,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/okashi/oshiruko": {
     "docId": "ricette/okashi/oshiruko",
     "title": "Oshiruko",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zuppa dolce di fagioli azuki e mochi",
     "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
     "image": "/img/ricette/oshiruko.jpg",
     "categoryId": "okashi",
@@ -1822,6 +2002,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/okashi/warabi_mochi": {
     "docId": "ricette/okashi/warabi_mochi",
     "title": "Warabi Mochi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Mochi gelatinosi estivi con kinako e sciroppo",
     "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
     "image": "/img/ricette/warabi_mochi.jpg",
     "categoryId": "okashi",
@@ -1841,7 +2024,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/brodi/dashi": {
     "docId": "ricette/preparazioni_di_base/brodi/dashi",
-    "title": "Dashi: ricetta del brodo base giapponese",
+    "title": "Dashi",
+    "seoTitle": "Dashi: ricetta del brodo base giapponese",
+    "nomeGiapponese": "出汁",
+    "subtitle": "Il brodo base giapponese",
     "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
     "image": "/img/ricette/dashi.jpg",
     "categoryId": "brodi",
@@ -1867,6 +2053,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/brodi/mentsuyu": {
     "docId": "ricette/preparazioni_di_base/brodi/mentsuyu",
     "title": "Mentsuyu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Il brodo per immergere soba e udon",
     "description": "Il brodo per immergere soba e udon",
     "image": "/img/ricette/mentsuyu.jpg",
     "categoryId": "brodi",
@@ -1897,6 +2086,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/brodi/vegan_dashi": {
     "docId": "ricette/preparazioni_di_base/brodi/vegan_dashi",
     "title": "Dashi Vegano",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Brodo vegetale giapponese",
     "description": "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake.",
     "image": null,
     "categoryId": "brodi",
@@ -1921,6 +2113,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/condimenti/furikake": {
     "docId": "ricette/preparazioni_di_base/condimenti/furikake",
     "title": "Furikake",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Granella magica per riso",
     "description": "Condimento secco per riso",
     "image": "/img/ricette/furikake.jpg",
     "categoryId": "condimenti",
@@ -1946,6 +2141,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/condimenti/kinako": {
     "docId": "ricette/preparazioni_di_base/condimenti/kinako",
     "title": "Kinako",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Farina di soia tostata, per dolci",
     "description": "Il kinako è la farina di soia tostata giallo dorata dei dolci giapponesi: come prepararla in casa con soia secca, una padella e un tritatutto.",
     "image": "/img/ricette/kinako.jpg",
     "categoryId": "condimenti",
@@ -1965,7 +2163,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/nikiri": {
     "docId": "ricette/preparazioni_di_base/salse/nikiri",
-    "title": "Salsa nikiri: ricetta per sushi e nigiri",
+    "title": "Nikiri Sauce",
+    "seoTitle": "Salsa nikiri: ricetta per sushi e nigiri",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa glassante per sushi",
     "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
     "image": null,
     "categoryId": "salse",
@@ -1988,7 +2189,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/okonomiyaki": {
     "docId": "ricette/preparazioni_di_base/salse/okonomiyaki",
-    "title": "Salsa okonomiyaki: ricetta fatta in casa",
+    "title": "Salsa Okonomiyaki",
+    "seoTitle": "Salsa okonomiyaki: ricetta fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa densa e agrodolce",
     "description": "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise.",
     "image": null,
     "categoryId": "salse",
@@ -2012,7 +2216,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/ponzu": {
     "docId": "ricette/preparazioni_di_base/salse/ponzu",
-    "title": "Salsa ponzu: ricetta fatta in casa",
+    "title": "Salsa Ponzu",
+    "seoTitle": "Salsa ponzu: ricetta fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa agrumata fresca",
     "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
     "image": "/img/ricette/ponzu.jpg",
     "categoryId": "salse",
@@ -2041,6 +2248,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/salse/takoyaki": {
     "docId": "ricette/preparazioni_di_base/salse/takoyaki",
     "title": "Salsa Takoyaki",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Salsa densa per takoyaki",
     "description": "Salsa per i takoyaki",
     "image": null,
     "categoryId": "salse",
@@ -2060,7 +2270,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/tentsuyu": {
     "docId": "ricette/preparazioni_di_base/salse/tentsuyu",
-    "title": "Salsa Tentsuyu: ricetta per tempura",
+    "title": "Salsa Tentsuyu",
+    "seoTitle": "Salsa Tentsuyu: ricetta per tempura",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa per tempura",
     "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
     "image": null,
     "categoryId": "salse",
@@ -2083,7 +2296,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/teriyaki": {
     "docId": "ricette/preparazioni_di_base/salse/teriyaki",
-    "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+    "title": "Salsa Teriyaki",
+    "seoTitle": "Salsa teriyaki: ricetta giapponese fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa dolce e glassante",
     "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
     "image": null,
     "categoryId": "salse",
@@ -2110,7 +2326,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/tonkatsu": {
     "docId": "ricette/preparazioni_di_base/salse/tonkatsu",
-    "title": "Salsa tonkatsu: ricetta fatta in casa",
+    "title": "Salsa Tonkatsu",
+    "seoTitle": "Salsa tonkatsu: ricetta fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa per il tonkatsu",
     "description": "Ricetta della salsa tonkatsu fatta in casa con ketchup e salsa Worcestershire: la salsa agrodolce giapponese per accompagnare la cotoletta. Dosi e consigli.",
     "image": null,
     "categoryId": "salse",
@@ -2132,7 +2351,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/yakisoba_sauce": {
     "docId": "ricette/preparazioni_di_base/salse/yakisoba_sauce",
-    "title": "Salsa yakisoba: ricetta fatta in casa",
+    "title": "Salsa Yakisoba",
+    "seoTitle": "Salsa yakisoba: ricetta fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa per yakisoba fatta in casa",
     "description": "Ricetta della salsa yakisoba fatta in casa: agrodolce e umami, si prepara a freddo in pochi minuti. Ingredienti, dosi e consigli per i noodles saltati.",
     "image": null,
     "categoryId": "salse",
@@ -2153,7 +2375,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/preparazioni_di_base/salse/yakitori": {
     "docId": "ricette/preparazioni_di_base/salse/yakitori",
-    "title": "Salsa tare per yakitori: ricetta fatta in casa",
+    "title": "Yakitori Tare",
+    "seoTitle": "Salsa tare per yakitori: ricetta fatta in casa",
+    "nomeGiapponese": null,
+    "subtitle": "Salsa glassante per yakitori",
     "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
     "image": null,
     "categoryId": "salse",
@@ -2180,6 +2405,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/preparazioni_di_base/sushi_and_sashimi/sushi_vinegar": {
     "docId": "ricette/preparazioni_di_base/sushi_and_sashimi/sushi_vinegar",
     "title": "Sushisu",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Il condimento per il riso per il sushi",
     "description": "Il condimento per il riso per il sushi",
     "image": null,
     "categoryId": "sushi_and_sashimi",
@@ -2194,7 +2422,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/shirumono/misoshiru": {
     "docId": "ricette/shirumono/misoshiru",
-    "title": "Zuppa di miso (misoshiru): ricetta classica",
+    "title": "Misoshiru",
+    "seoTitle": "Zuppa di miso (misoshiru): ricetta classica",
+    "nomeGiapponese": "味噌汁",
+    "subtitle": "La zuppa di miso",
     "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
     "image": "/img/ricette/misoshiru.jpg",
     "categoryId": "shirumono",
@@ -2223,6 +2454,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/osuimono": {
     "docId": "ricette/shirumono/osuimono",
     "title": "Osuimono Vegano",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zuppa trasparente delicata",
     "description": "Zuppa trasparente e delicatissima, una versione vegana facile facile.",
     "image": null,
     "categoryId": "shirumono",
@@ -2249,6 +2483,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/renkon_no_misoshiru": {
     "docId": "ricette/shirumono/renkon_no_misoshiru",
     "title": "Renkon no Misoshiru",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "La zuppa di teschi di Halloween",
     "description": "Zuppa di miso vegana con fette di radice di loto intagliate a teschio: la ricetta di Halloween spaventosamente facile, bella e buona.",
     "image": "/img/ricette/renkon_no_misoshiru.jpg",
     "categoryId": "shirumono",
@@ -2271,6 +2508,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/supu_gyoza": {
     "docId": "ricette/shirumono/supu_gyoza",
     "title": "Sūpu Gyōza",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Gyoza in brodo con cavolo cinese",
     "description": "Sūpu Gyōza: una variante calda e confortante dei classici gyoza, cotti direttamente in un saporito brodo di dashi, soia e mirin con cavolo cinese e carote.",
     "image": "/img/ricette/supu_gyoza.jpg",
     "categoryId": "shirumono",
@@ -2295,6 +2535,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/tofu_and_eggs": {
     "docId": "ricette/shirumono/tofu_and_eggs",
     "title": "Tofu in \"stracciatella\" con verdure",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zuppa con tofu e uova",
     "description": "Una ricetta buona, economica, sana, proteica e facile da fare.",
     "image": "/img/ricette/tofu_and_eggs.jpg",
     "categoryId": "shirumono",
@@ -2327,6 +2570,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/tonjiru": {
     "docId": "ricette/shirumono/tonjiru",
     "title": "Tonjiru",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zuppa di maiale e verdure di radice",
     "description": "La zuppa giapponese più confortante, un \"reset dell'anima\" ricco di maiale e verdure di radice.",
     "image": "/img/ricette/tonjiru.jpg",
     "categoryId": "shirumono",
@@ -2368,6 +2614,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/vegan-misoshiru": {
     "docId": "ricette/shirumono/vegan-misoshiru",
     "title": "Zuppa di Miso Vegana",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Miso vegano con wakame",
     "description": "La versione vegana della zuppa di miso.",
     "image": "/img/ricette/vegan_misoshiru.jpg",
     "categoryId": "shirumono",
@@ -2393,6 +2642,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/wakatake": {
     "docId": "ricette/shirumono/wakatake",
     "title": "Wakatake",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zuppa di bambù e alga wakame",
     "description": "Una zuppa giapponese facilissima, velocissima e buonissima a base di germogli di bambù e alga wakame.",
     "image": "/img/ricette/wakatake.jpg",
     "categoryId": "shirumono",
@@ -2423,6 +2675,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/shirumono/zuppa_di_miso_e_funghi": {
     "docId": "ricette/shirumono/zuppa_di_miso_e_funghi",
     "title": "Zuppa di Miso e Funghi Vegana",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "con shiitake, enoki e miso rosso",
     "description": "Una zuppa di miso vegana, perfetta per l'autunno, con shiitake, enoki e miso rosso.",
     "image": "/img/ricette/zuppa-miso-funghi.jpg",
     "categoryId": "shirumono",
@@ -2451,6 +2706,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/daikon": {
     "docId": "ricette/tsukemono/daikon",
     "title": "Daikon-dzuke (大根の漬物)",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Daikon marinato piccante",
     "description": "Daikon piccante sott'aceto",
     "image": null,
     "categoryId": "tsukemono",
@@ -2478,6 +2736,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/daikon_shiokombuzuke": {
     "docId": "ricette/tsukemono/daikon_shiokombuzuke",
     "title": "Daikon Shiokombuzuke",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Daikon marinato con kombu",
     "description": "Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!",
     "image": "/img/ricette/daikon_shiokombuzuke.jpg",
     "categoryId": "tsukemono",
@@ -2510,6 +2771,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/gari": {
     "docId": "ricette/tsukemono/gari",
     "title": "Gari",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Zenzero sottaceto per sushi",
     "description": "Zenzero marinato",
     "image": null,
     "categoryId": "tsukemono",
@@ -2532,6 +2796,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/kyuri-no-tsukemono": {
     "docId": "ricette/tsukemono/kyuri-no-tsukemono",
     "title": "Kyuri no Tsukemono",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Cetrioli sottaceto veloci",
     "description": "Cetrioli sottaceto veloci",
     "image": "/img/ricette/kyuri_no_tsukemono.jpg",
     "categoryId": "tsukemono",
@@ -2557,6 +2824,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/nametake": {
     "docId": "ricette/tsukemono/nametake",
     "title": "Nametake",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Funghi Enoki glassati in salsa di soia",
     "description": "Una ricetta giapponese \"casalinga\" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.",
     "image": "/img/ricette/nametake.jpg",
     "categoryId": "tsukemono",
@@ -2586,6 +2856,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/ninniku-no-misozuke": {
     "docId": "ricette/tsukemono/ninniku-no-misozuke",
     "title": "Ninniku no Misozuke",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Aglio fermentato nel miso",
     "description": "Aglio conservato sotto miso",
     "image": null,
     "categoryId": "tsukemono",
@@ -2611,6 +2884,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/tsukemono/ninniku-shoyuzuke": {
     "docId": "ricette/tsukemono/ninniku-shoyuzuke",
     "title": "Ninniku Shoyuzuke (ニンニク醤油漬け)",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Aglio marinato in shoyu",
     "description": "Aglio conservato in salsa di soia",
     "image": null,
     "categoryId": "tsukemono",
@@ -2633,7 +2909,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/yakimono/gyoza": {
     "docId": "ricette/yakimono/gyoza",
-    "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+    "title": "Gyoza",
+    "seoTitle": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+    "nomeGiapponese": "餃子",
+    "subtitle": "Ravioli giapponesi croccanti",
     "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
     "image": "/img/ricette/gyoza1.jpg",
     "categoryId": "yakimono",
@@ -2670,6 +2949,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/harami_kushi": {
     "docId": "ricette/yakimono/harami_kushi",
     "title": "Harami Kushi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Spiedini di diaframma in tre varianti",
     "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
     "image": "/img/ricette/harami_kushi.jpg",
     "categoryId": "yakimono",
@@ -2703,6 +2985,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/isobeyaki": {
     "docId": "ricette/yakimono/isobeyaki",
     "title": "Isobeyaki",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Mochi grigliato con nori",
     "description": "Mochi grigliato avvolto nell'alga nori, uno snack semplice e \"pericolosamente\" buono",
     "image": "/img/ricette/isobeyaki.jpg",
     "categoryId": "yakimono",
@@ -2730,6 +3015,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/nasu_dengaku": {
     "docId": "ricette/yakimono/nasu_dengaku",
     "title": "Nasu Dengaku",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Melanzane glassate al miso",
     "description": "Melanzane al miso",
     "image": "/img/ricette/nasudengaku.jpg",
     "categoryId": "yakimono",
@@ -2750,6 +3038,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/nasu_no_yaki-bitashi": {
     "docId": "ricette/yakimono/nasu_no_yaki-bitashi",
     "title": "Nasu no Yaki-bitashi",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Melanzane grigliate in brodo",
     "description": "Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.",
     "image": null,
     "categoryId": "yakimono",
@@ -2772,6 +3063,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/negi_shio_remon_chikin": {
     "docId": "ricette/yakimono/negi_shio_remon_chikin",
     "title": "Negi Shio Remon Chikin",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Pollo croccante con salsa al cipollotto e limone",
     "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
     "image": "/img/ricette/negi_shio_remon_chikin.jpg",
     "categoryId": "yakimono",
@@ -2805,7 +3099,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/yakimono/shogayaki": {
     "docId": "ricette/yakimono/shogayaki",
-    "title": "Shogayaki: ricetta del maiale allo zenzero",
+    "title": "Shogayaki",
+    "seoTitle": "Shogayaki: ricetta del maiale allo zenzero",
+    "nomeGiapponese": null,
+    "subtitle": "Scaloppine di maiale allo zenzero",
     "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
     "image": "/img/ricette/shogayaki.jpg",
     "categoryId": "yakimono",
@@ -2831,7 +3128,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/yakimono/teriyaki_chicken": {
     "docId": "ricette/yakimono/teriyaki_chicken",
-    "title": "Pollo teriyaki: ricetta giapponese originale",
+    "title": "Pollo Teriyaki",
+    "seoTitle": "Pollo teriyaki: ricetta giapponese originale",
+    "nomeGiapponese": null,
+    "subtitle": null,
     "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
     "image": null,
     "categoryId": "yakimono",
@@ -2857,7 +3157,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   },
   "ricette/yakimono/teriyaki_salmon": {
     "docId": "ricette/yakimono/teriyaki_salmon",
-    "title": "Salmone teriyaki: ricetta in padella",
+    "title": "Salmone Teriyaki",
+    "seoTitle": "Salmone teriyaki: ricetta in padella",
+    "nomeGiapponese": null,
+    "subtitle": "Salmone glassato al teriyaki",
     "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
     "image": "/img/ricette/teriyaki_salmon.webp",
     "categoryId": "yakimono",
@@ -2885,6 +3188,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/unagi-di-melanzane": {
     "docId": "ricette/yakimono/unagi-di-melanzane",
     "title": "Unagi di melanzane",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "La melanzana che voleva essere un'anguilla",
     "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
     "image": "/img/ricette/unagi_di_melanzane.jpg",
     "categoryId": "yakimono",
@@ -2922,6 +3228,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
   "ricette/yakimono/yurin_butakoma": {
     "docId": "ricette/yakimono/yurin_butakoma",
     "title": "Yurin Butakoma",
+    "seoTitle": null,
+    "nomeGiapponese": null,
+    "subtitle": "Maiale croccante e caramellato in padella",
     "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
     "image": "/img/ricette/yurin_butakoma.jpg",
     "categoryId": "yakimono",
@@ -3108,6 +3417,17 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     ]
   },
   {
+    "docId": "ricette/preparazioni_di_base/brodi/dashi",
+    "title": "Dashi",
+    "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
+    "permalink": "/ricette/dashi/",
+    "categoryId": "brodi",
+    "tags": [
+      "katsuobushi",
+      "kombu"
+    ]
+  },
+  {
     "docId": "ricette/preparazioni_di_base/brodi/vegan_dashi",
     "title": "Dashi Vegano",
     "description": "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake.",
@@ -3118,17 +3438,6 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "vegan",
       "kombu",
       "shiitake"
-    ]
-  },
-  {
-    "docId": "ricette/preparazioni_di_base/brodi/dashi",
-    "title": "Dashi: ricetta del brodo base giapponese",
-    "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
-    "permalink": "/ricette/dashi/",
-    "categoryId": "brodi",
-    "tags": [
-      "katsuobushi",
-      "kombu"
     ]
   },
   {
@@ -3171,7 +3480,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/yakimono/gyoza",
-    "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+    "title": "Gyoza",
     "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
     "permalink": "/ricette/gyoza/",
     "categoryId": "yakimono",
@@ -3332,7 +3641,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/agemono/kara-age",
-    "title": "Kara-age: ricetta del pollo fritto giapponese",
+    "title": "Kara-Age",
     "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
     "permalink": "/ricette/kara-age/",
     "categoryId": "agemono",
@@ -3415,6 +3724,18 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "mirin",
       "sake",
       "shiitake"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/misoshiru",
+    "title": "Misoshiru",
+    "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
+    "permalink": "/ricette/zuppa_di_miso/",
+    "categoryId": "shirumono",
+    "tags": [
+      "miso",
+      "negi",
+      "wakame"
     ]
   },
   {
@@ -3554,6 +3875,17 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     ]
   },
   {
+    "docId": "ricette/preparazioni_di_base/salse/nikiri",
+    "title": "Nikiri Sauce",
+    "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
+    "permalink": "/ricette/salsa_nikiri/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "sake"
+    ]
+  },
+  {
     "docId": "ricette/menrui/niku_udon",
     "title": "Niku Udon",
     "description": "Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.",
@@ -3651,6 +3983,17 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     ]
   },
   {
+    "docId": "ricette/gohanmono/onigiri",
+    "title": "Onigiri al Tonno e Maionese",
+    "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
+    "permalink": "/ricette/onigiri/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "nori",
+      "rice"
+    ]
+  },
+  {
     "docId": "ricette/gohanmono/onigiri_kimchi_asiago",
     "title": "Onigiri Kimchi e Asiago",
     "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
@@ -3659,17 +4002,6 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "rice",
       "nori"
-    ]
-  },
-  {
-    "docId": "ricette/gohanmono/onigiri",
-    "title": "Onigiri: ricetta con tonno e maionese",
-    "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
-    "permalink": "/ricette/onigiri/",
-    "categoryId": "gohanmono",
-    "tags": [
-      "nori",
-      "rice"
     ]
   },
   {
@@ -3716,7 +4048,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/yakimono/teriyaki_chicken",
-    "title": "Pollo teriyaki: ricetta giapponese originale",
+    "title": "Pollo Teriyaki",
     "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
     "permalink": "/ricette/pollo_teriyaki/",
     "categoryId": "yakimono",
@@ -3775,7 +4107,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/yakimono/teriyaki_salmon",
-    "title": "Salmone teriyaki: ricetta in padella",
+    "title": "Salmone Teriyaki",
     "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
     "permalink": "/ricette/salmone_teriyaki/",
     "categoryId": "yakimono",
@@ -3786,19 +4118,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     ]
   },
   {
-    "docId": "ricette/preparazioni_di_base/salse/nikiri",
-    "title": "Salsa nikiri: ricetta per sushi e nigiri",
-    "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
-    "permalink": "/ricette/salsa_nikiri/",
-    "categoryId": "salse",
-    "tags": [
-      "mirin",
-      "sake"
-    ]
-  },
-  {
     "docId": "ricette/preparazioni_di_base/salse/okonomiyaki",
-    "title": "Salsa okonomiyaki: ricetta fatta in casa",
+    "title": "Salsa Okonomiyaki",
     "description": "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise.",
     "permalink": "/ricette/salsa_okonomiyaki/",
     "categoryId": "salse",
@@ -3808,7 +4129,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/preparazioni_di_base/salse/ponzu",
-    "title": "Salsa ponzu: ricetta fatta in casa",
+    "title": "Salsa Ponzu",
     "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
     "permalink": "/ricette/salsa_ponzu/",
     "categoryId": "salse",
@@ -3828,19 +4149,8 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": []
   },
   {
-    "docId": "ricette/preparazioni_di_base/salse/yakitori",
-    "title": "Salsa tare per yakitori: ricetta fatta in casa",
-    "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
-    "permalink": "/ricette/salsa_yakitori/",
-    "categoryId": "salse",
-    "tags": [
-      "mirin",
-      "sake"
-    ]
-  },
-  {
     "docId": "ricette/preparazioni_di_base/salse/tentsuyu",
-    "title": "Salsa Tentsuyu: ricetta per tempura",
+    "title": "Salsa Tentsuyu",
     "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
     "permalink": "/ricette/tentsuyu/",
     "categoryId": "salse",
@@ -3851,7 +4161,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/preparazioni_di_base/salse/teriyaki",
-    "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+    "title": "Salsa Teriyaki",
     "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
     "permalink": "/ricette/salsa_teriyaki/",
     "categoryId": "salse",
@@ -3863,7 +4173,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/preparazioni_di_base/salse/tonkatsu",
-    "title": "Salsa tonkatsu: ricetta fatta in casa",
+    "title": "Salsa Tonkatsu",
     "description": "Ricetta della salsa tonkatsu fatta in casa con ketchup e salsa Worcestershire: la salsa agrodolce giapponese per accompagnare la cotoletta. Dosi e consigli.",
     "permalink": "/ricette/salsa_tonkatsu/",
     "categoryId": "salse",
@@ -3871,7 +4181,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/preparazioni_di_base/salse/yakisoba_sauce",
-    "title": "Salsa yakisoba: ricetta fatta in casa",
+    "title": "Salsa Yakisoba",
     "description": "Ricetta della salsa yakisoba fatta in casa: agrodolce e umami, si prepara a freddo in pochi minuti. Ingredienti, dosi e consigli per i noodles saltati.",
     "permalink": "/ricette/salsa_yakisoba/",
     "categoryId": "salse",
@@ -3895,7 +4205,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/yakimono/shogayaki",
-    "title": "Shogayaki: ricetta del maiale allo zenzero",
+    "title": "Shogayaki",
     "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
     "permalink": "/ricette/shogayaki/",
     "categoryId": "yakimono",
@@ -4280,7 +4590,7 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
   },
   {
     "docId": "ricette/menrui/yakisoba",
-    "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+    "title": "Yakisoba",
     "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
     "permalink": "/ricette/yakisoba/",
     "categoryId": "menrui",
@@ -4301,6 +4611,17 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "pollo",
       "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/yakitori",
+    "title": "Yakitori Tare",
+    "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
+    "permalink": "/ricette/salsa_yakitori/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "sake"
     ]
   },
   {
@@ -4359,18 +4680,6 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
       "kizami_nori",
       "nori",
       "primi"
-    ]
-  },
-  {
-    "docId": "ricette/shirumono/misoshiru",
-    "title": "Zuppa di miso (misoshiru): ricetta classica",
-    "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
-    "permalink": "/ricette/zuppa_di_miso/",
-    "categoryId": "shirumono",
-    "tags": [
-      "miso",
-      "negi",
-      "wakame"
     ]
   },
   {

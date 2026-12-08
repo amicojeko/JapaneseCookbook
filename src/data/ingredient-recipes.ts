@@ -300,7 +300,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/menrui/yakisoba",
-      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "title": "Yakisoba",
       "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
       "permalink": "/ricette/yakisoba"
     },
@@ -312,7 +312,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/brodi/dashi",
-      "title": "Dashi: ricetta del brodo base giapponese",
+      "title": "Dashi",
       "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
       "permalink": "/ricette/dashi"
     },
@@ -434,7 +434,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     },
@@ -556,7 +556,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/ponzu",
-      "title": "Salsa ponzu: ricetta fatta in casa",
+      "title": "Salsa Ponzu",
       "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
       "permalink": "/ricette/salsa_ponzu"
     },
@@ -642,7 +642,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -704,7 +704,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     },
@@ -784,7 +784,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/shirumono/misoshiru",
-      "title": "Zuppa di miso (misoshiru): ricetta classica",
+      "title": "Misoshiru",
       "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
       "permalink": "/ricette/zuppa_di_miso"
     },
@@ -1104,7 +1104,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -1218,31 +1218,31 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/nikiri",
-      "title": "Salsa nikiri: ricetta per sushi e nigiri",
+      "title": "Nikiri Sauce",
       "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/salsa_nikiri"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/ponzu",
-      "title": "Salsa ponzu: ricetta fatta in casa",
+      "title": "Salsa Ponzu",
       "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
       "permalink": "/ricette/salsa_ponzu"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/tentsuyu",
-      "title": "Salsa Tentsuyu: ricetta per tempura",
+      "title": "Salsa Tentsuyu",
       "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/tentsuyu"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/teriyaki",
-      "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+      "title": "Salsa Teriyaki",
       "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
       "permalink": "/ricette/salsa_teriyaki"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/yakitori",
-      "title": "Salsa tare per yakitori: ricetta fatta in casa",
+      "title": "Yakitori Tare",
       "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
       "permalink": "/ricette/salsa_yakitori"
     },
@@ -1284,7 +1284,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/shogayaki",
-      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "title": "Shogayaki",
       "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
       "permalink": "/ricette/shogayaki"
     },
@@ -1372,7 +1372,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     }
@@ -1398,7 +1398,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     }
@@ -1432,7 +1432,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -1474,7 +1474,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/teriyaki_chicken",
-      "title": "Pollo teriyaki: ricetta giapponese originale",
+      "title": "Pollo Teriyaki",
       "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/pollo_teriyaki"
     },
@@ -1544,7 +1544,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/gohanmono/onigiri",
-      "title": "Onigiri: ricetta con tonno e maionese",
+      "title": "Onigiri al Tonno e Maionese",
       "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
       "permalink": "/ricette/onigiri"
     },
@@ -1592,7 +1592,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/okonomiyaki",
-      "title": "Salsa okonomiyaki: ricetta fatta in casa",
+      "title": "Salsa Okonomiyaki",
       "description": "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise.",
       "permalink": "/ricette/salsa_okonomiyaki"
     },
@@ -1650,7 +1650,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/shirumono/misoshiru",
-      "title": "Zuppa di miso (misoshiru): ricetta classica",
+      "title": "Misoshiru",
       "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
       "permalink": "/ricette/zuppa_di_miso"
     },
@@ -1718,7 +1718,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -1754,7 +1754,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     },
@@ -1772,19 +1772,19 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/shogayaki",
-      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "title": "Shogayaki",
       "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
       "permalink": "/ricette/shogayaki"
     },
     {
       "id": "ricette/yakimono/teriyaki_chicken",
-      "title": "Pollo teriyaki: ricetta giapponese originale",
+      "title": "Pollo Teriyaki",
       "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/pollo_teriyaki"
     },
     {
       "id": "ricette/yakimono/teriyaki_salmon",
-      "title": "Salmone teriyaki: ricetta in padella",
+      "title": "Salmone Teriyaki",
       "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/salmone_teriyaki"
     },
@@ -1830,7 +1830,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -1848,7 +1848,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/teriyaki",
-      "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+      "title": "Salsa Teriyaki",
       "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
       "permalink": "/ricette/salsa_teriyaki"
     },
@@ -1860,7 +1860,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/shogayaki",
-      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "title": "Shogayaki",
       "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
       "permalink": "/ricette/shogayaki"
     },
@@ -1880,7 +1880,7 @@ export const INGREDIENT_RECIPE_INDEX = {
   "sake": [
     {
       "id": "ricette/agemono/kara-age",
-      "title": "Kara-age: ricetta del pollo fritto giapponese",
+      "title": "Kara-Age",
       "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
       "permalink": "/ricette/kara-age"
     },
@@ -1970,19 +1970,19 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/nikiri",
-      "title": "Salsa nikiri: ricetta per sushi e nigiri",
+      "title": "Nikiri Sauce",
       "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/salsa_nikiri"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/teriyaki",
-      "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+      "title": "Salsa Teriyaki",
       "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
       "permalink": "/ricette/salsa_teriyaki"
     },
     {
       "id": "ricette/preparazioni_di_base/salse/yakitori",
-      "title": "Salsa tare per yakitori: ricetta fatta in casa",
+      "title": "Yakitori Tare",
       "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
       "permalink": "/ricette/salsa_yakitori"
     },
@@ -2006,7 +2006,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     },
@@ -2018,13 +2018,13 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/shogayaki",
-      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "title": "Shogayaki",
       "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
       "permalink": "/ricette/shogayaki"
     },
     {
       "id": "ricette/yakimono/teriyaki_salmon",
-      "title": "Salmone teriyaki: ricetta in padella",
+      "title": "Salmone Teriyaki",
       "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/salmone_teriyaki"
     },
@@ -2216,7 +2216,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/menrui/yakisoba",
-      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "title": "Yakisoba",
       "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
       "permalink": "/ricette/yakisoba"
     },
@@ -2324,7 +2324,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/brodi/dashi",
-      "title": "Dashi: ricetta del brodo base giapponese",
+      "title": "Dashi",
       "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
       "permalink": "/ricette/dashi"
     },
@@ -2368,7 +2368,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/gohanmono/onigiri",
-      "title": "Onigiri: ricetta con tonno e maionese",
+      "title": "Onigiri al Tonno e Maionese",
       "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
       "permalink": "/ricette/onigiri"
     },
@@ -2424,7 +2424,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     }
@@ -2504,7 +2504,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/menrui/yakisoba",
-      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "title": "Yakisoba",
       "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
       "permalink": "/ricette/yakisoba"
     },
@@ -2546,7 +2546,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     }
@@ -2584,7 +2584,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/tentsuyu",
-      "title": "Salsa Tentsuyu: ricetta per tempura",
+      "title": "Salsa Tentsuyu",
       "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/tentsuyu"
     },
@@ -2706,7 +2706,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/shirumono/misoshiru",
-      "title": "Zuppa di miso (misoshiru): ricetta classica",
+      "title": "Misoshiru",
       "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
       "permalink": "/ricette/zuppa_di_miso"
     },
@@ -2892,7 +2892,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/preparazioni_di_base/salse/ponzu",
-      "title": "Salsa ponzu: ricetta fatta in casa",
+      "title": "Salsa Ponzu",
       "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
       "permalink": "/ricette/salsa_ponzu"
     },
@@ -2940,7 +2940,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/menrui/yakisoba",
-      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "title": "Yakisoba",
       "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
       "permalink": "/ricette/yakisoba"
     },
@@ -2964,13 +2964,13 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/gyoza",
-      "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+      "title": "Gyoza",
       "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
       "permalink": "/ricette/gyoza"
     },
     {
       "id": "ricette/yakimono/shogayaki",
-      "title": "Shogayaki: ricetta del maiale allo zenzero",
+      "title": "Shogayaki",
       "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
       "permalink": "/ricette/shogayaki"
     },
@@ -3006,7 +3006,7 @@ export const INGREDIENT_RECIPE_INDEX = {
   "aonori": [
     {
       "id": "ricette/menrui/yakisoba",
-      "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+      "title": "Yakisoba",
       "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
       "permalink": "/ricette/yakisoba"
     }
@@ -3028,7 +3028,7 @@ export const INGREDIENT_RECIPE_INDEX = {
     },
     {
       "id": "ricette/yakimono/teriyaki_salmon",
-      "title": "Salmone teriyaki: ricetta in padella",
+      "title": "Salmone Teriyaki",
       "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
       "permalink": "/ricette/salmone_teriyaki"
     }
@@ -3180,7 +3180,7 @@ export const INGREDIENT_RECIPE_INDEX = {
   "yuzu": [
     {
       "id": "ricette/preparazioni_di_base/salse/ponzu",
-      "title": "Salsa ponzu: ricetta fatta in casa",
+      "title": "Salsa Ponzu",
       "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
       "permalink": "/ricette/salsa_ponzu"
     }

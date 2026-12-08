@@ -1,6 +1,6 @@
 ---
-title: "Salsa teriyaki: ricetta giapponese fatta in casa"
-sidebar_label: "Salsa Teriyaki"
+title: "Salsa Teriyaki"
+seo_title: "Salsa teriyaki: ricetta giapponese fatta in casa"
 sidebar_custom_props:
   subtitle: Salsa dolce e glassante
 description: "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione."

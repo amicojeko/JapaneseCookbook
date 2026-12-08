@@ -1,6 +1,6 @@
 ---
-title: "Pollo teriyaki: ricetta giapponese originale"
-sidebar_label: "Pollo Teriyaki"
+title: "Pollo Teriyaki"
+seo_title: "Pollo teriyaki: ricetta giapponese originale"
 description: "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione."
 slug: /ricette/pollo_teriyaki
 ingredients:

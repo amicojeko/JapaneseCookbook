@@ -1,6 +1,6 @@
 ---
-title: "Salsa okonomiyaki: ricetta fatta in casa"
-sidebar_label: "Salsa Okonomiyaki"
+title: "Salsa Okonomiyaki"
+seo_title: "Salsa okonomiyaki: ricetta fatta in casa"
 sidebar_custom_props:
   subtitle: Salsa densa e agrodolce
 description: "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise."
