@@ -19,6 +19,7 @@ tags:
 - sesame_oil
 - sesamo
 - shoyu
+- vegan
 ---
 <ImageComponent />
 

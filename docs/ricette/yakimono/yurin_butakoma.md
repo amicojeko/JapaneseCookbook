@@ -19,6 +19,9 @@ tags:
   - sake
   - potato_starch
   - negi
+  - maiale
+  - chuka
+  - secondi
 recipeYield: 1 persona
 ---
 

@@ -6,7 +6,8 @@
  * Parametri (tutti opzionali — senza parametri ritorna tutte le ricette):
  *   q          — ricerca testuale (titolo, descrizione, tags)
  *   ingredient — filtra ricette che contengono questo ingrediente
- *   category   — filtra per categoria (Fritti, Zuppe, Riso, Noodles…)
+ *   category   — filtra per categoria: nome italiano (Fritti, Zuppe, Riso,
+ *                Noodles…) o giapponese (Agemono, Shirumono, Gohanmono…)
  *   servings   — numero di persone; aggiunge servings_note con moltiplicatore
  *   limit      — max risultati (default 10, max 30)
  */
@@ -87,8 +88,18 @@ function matchesIngredient(recipe, ingredient) {
 
 /** Ogni token deve comparire nel titolo/descrizione/categoria o combaciare con un tag. */
 function matchesQuery(recipe, tokens) {
-  const text = norm([recipe.title, recipe.description, recipe.category].filter(Boolean).join(' '));
+  const text = norm([recipe.title, recipe.description, recipe.category, recipe.category_jp].filter(Boolean).join(' '));
   return tokens.every((t) => text.includes(norm(t)) || matchesTag(recipe, t));
+}
+
+/**
+ * La categoria combacia col nome italiano ("Fritti") o con la classe
+ * giapponese ("Agemono", "揚げ物"), in qualunque maiuscolo.
+ */
+function matchesCategory(recipe, category) {
+  const c = category.toLowerCase();
+  if (recipe.category?.toLowerCase() === c) return true;
+  return (recipe.category_jp ?? '').toLowerCase().split(' ').includes(c);
 }
 
 exports.handler = async (event) => {
@@ -110,7 +121,7 @@ exports.handler = async (event) => {
     if (tokens.length && !matchesQuery(r, tokens)) return false;
     if (ingredient && !matchesIngredient(r, ingredient)) return false;
     if (tag && !matchesTag(r, tag)) return false;
-    if (category && r.category?.toLowerCase() !== category) return false;
+    if (category && !matchesCategory(r, category)) return false;
     return true;
   });
 
@@ -135,6 +146,7 @@ exports.handler = async (event) => {
     url: r.url,
     image: r.image,
     category: r.category,
+    category_jp: r.category_jp ?? null,
     tags: r.tags,
     recipeYield: r.recipeYield ?? null,
     ingredients: r.ingredients,

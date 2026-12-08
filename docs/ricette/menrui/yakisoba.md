@@ -21,6 +21,8 @@ tags:
 - aonori
 - katsuobushi
 - shiitake
+- maiale
+- primi
 ---
 ## Ingredienti
 

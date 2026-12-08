@@ -33,7 +33,7 @@ The `prebuild` step runs automatically before `build` and generates:
 This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Custom React components in `src/components/` extend Docusaurus with recipe-specific functionality.
 
 **Content directories:**
-- `docs/ricette/` — Recipes, organized by cooking method (e.g., `agemono/`, `contorni/`)
+- `docs/ricette/` — Recipes, organized by **cooking method** following the classic Japanese taxonomy (see **Recipe taxonomy** below)
 - `docs/ingredienti/` — Ingredient guides
 - `docs/strumenti/` — Kitchen tools
 - `docs/negozi/` — Store guides (region pages + map + online list); structured shop data lives in `src/data/negozi.ts` and `src/data/negozi-online.ts`
@@ -69,6 +69,20 @@ This is a Docusaurus static site. Content lives in `docs/` as Markdown/MDX. Cust
 - `src/theme/Root.tsx` — Adds runtime DNS prefetch/preconnect for GTM/GA. Google Fonts hints are SSR'd via `headTags` instead.
 - `src/theme/MDXComponents.tsx` — Custom MDX component mappings.
 
+## Recipe taxonomy
+
+The recipe folders are the classes of Japanese cooking (same taxonomy as the `ig-video-recipes` project, plus `itamemono` and `nomimono`). Menu order = meal order, driven by `sidebar_position` in each category `index.md`:
+
+`gohanmono` (riso) · `shirumono` (zuppe) · `yakimono` (griglia/piastra) · `itamemono` (saltati in padella) · `nimono` (stufati) · `mushimono` (vapore) · `agemono` (fritti) · `aemono` (piatti conditi a freddo, sunomono, insalate) · `nabemono` (hot pot) · `menrui` (noodles) · `tsukemono` (sottaceti/conserve) · `okashi` (dolci) · `nomimono` (bevande) — plus `preparazioni_di_base/` (brodi, salse, condimenti, sushi).
+
+- **Single source of truth** for folder → Japanese name/kanji → Italian `recipeCategory`: `src/data/recipe-categories.json`. Read by `generate-recipe-data.js` (also re-exported as `RECIPE_CATEGORIES` in `recipe-data.ts`) and `generate-llm-export.js` (`category` + `category_jp` in the knowledge JSON; the MCP/API `category` filter accepts both). **Adding a category folder = add it to that JSON too.**
+- **Empty categories are not created.** `namamono` (sashimi/tataki), `sushimono`, `osake` get a folder + `index.md` only with their first recipe. `nabemono/index.md` is `draft: true` because its only recipe (chanko nabe) is a draft — remove the flag when publishing it.
+- **Double category — `also_in`.** A recipe lives in one folder (primary category: breadcrumbs, prev/next, `recipeCategory`). Frontmatter `also_in: [aemono]` makes it appear *also* in that category's menu and card grid, as a sidebar `ref` (same URL). Value = category folder name (`condimenti` works for `preparazioni_di_base/condimenti`). Implemented by the `sidebarItemsGenerator` in `docusaurus.config.ts` → `src/sidebar/alsoIn.ts`; an unknown folder fails the build.
+- **Collections (ingredient / course / style) are tags, not folders.** Pages under `docs/ricette/per_ingrediente/`, `per_portata/`, `per_stile/` (each `<name>/index.md`, so prebuild scripts skip them) render `<RecipeCollection tags={[…]} />`, which filters `RECIPE_INDEX` by tag. Tags that feed them: `pesce` · `carne`/`pollo`/`maiale`/`manzo` · `verdure` · `tofu`/`uova` · `antipasti` · `primi` · `secondi` · `contorni` · `dolci` · `vegan`/`vegetarian` · `yoshoku` · `chuka`. **When adding a recipe, also add the matching ingredient/course/style tags** so it shows up in the collections. Collection URLs `/ricette/fish/`, `/ricette/antipasti/`, `/ricette/sides/` are the old category URLs, kept for SEO.
+- **Collections split by category** (Carne, Verdure, Primi, Secondi, Vegane) don't render the groups from a component: their `index.md` frontmatter has `recipe_groups: {tags, exclude?, heading?}` and `generate-recipe-data.js` writes a sibling `_gruppi.mdx` partial (one real Markdown heading per category with recipes, then `<RecipeCollection category=… />`), which the page imports as `<Gruppi />`. Real headings are what put the groups in the right-hand TOC (headings rendered by a React component never reach it). `heading: 3` nests them under a hand-written `##` (see `per_stile/vegane`). Files starting with `_` are skipped by Docusaurus and by every prebuild walker.
+- **Per portata is an Italian adaptation** — Japanese meals have no courses (ichijū sansai: rice, soup and okazu served together). `per_portata/index.md` says so prominently, and each course page links to it. Keep that framing when editing those pages.
+- **Category page titles** are `Name 漢字 – italian keyword` (SEO), with a shorter `sidebar_label` (`🍲 Shirumono – zuppe`).
+
 ## Content conventions
 
 **Recipe frontmatter minimum required fields:**
@@ -89,9 +103,13 @@ tags:
 **CategoryIndexPage usage** (in `docs/ricette/<category>/index.md`):
 ```markdown
 ---
-title: "Category Title"
+title: "Shirumono 汁物 – zuppe giapponesi"
+sidebar_label: "🍲 Shirumono – zuppe"
 description: "Category description"
-slug: "/ricette/category"
+slug: "/ricette/shirumono"
+sidebar_position: 11
+sidebar_custom_props:
+  subtitle: "Misoshiru, suimono e zuppe di stagione"
 ---
 
 import CategoryIndexPage from '@site/src/components/CategoryIndexPage';
@@ -213,6 +231,7 @@ Regenerated by `scripts/generate-llm-export.js` (last in the `prebuild` chain).
 - `static/image-srcset.json` — regenerated incrementally by `scripts/optimize-images.js` via the husky pre-commit hook; tracks per-master MD5 hashes so unchanged images are skipped
 - `src/data/ingredient-recipes.ts` (and `recipe-data.ts`, `faq-data.ts`, `blog-index.ts`) — regenerated by prebuild scripts
 - `static/paginegiappe-knowledge.json` — regenerated by `scripts/generate-llm-export.js` (prebuild)
+- `docs/ricette/**/_gruppi.mdx` — collection-page partials, regenerated by `scripts/generate-recipe-data.js` from the `recipe_groups` frontmatter
 
 If you add images to a recipe, ensure the frontmatter `image` field is set correctly so the build pipeline picks it up.
 

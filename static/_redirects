@@ -106,6 +106,12 @@ https://ricette.jeko.net/* https://paginegiappe.it/:splat 301!
 /recipes/yakimono/yakitori/ /ricette/yakitori 301!
 /tags/alga-seaweed/ /tags/alga 301!
 
+# Ricette riorganizzate per tecnica di cottura (tassonomia washoku).
+# antipasti, sides e fish restano: sono diventate pagine raccolta.
+/ricette/riso/ /ricette/gohanmono/ 301!
+/ricette/zuppe/ /ricette/shirumono/ 301!
+/ricette/wagashi/ /ricette/okashi/ 301!
+
 # Vecchi slug che ricevono ancora impressioni (seo B6)
 /blog/le-scimmie-di-nikko/ /blog/le-tre-scimmie-di-nikko/ 301!
 /negozi_orientali/emilia-romagna/ /negozi_orientali/emilia_romagna/ 301!

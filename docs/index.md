@@ -13,16 +13,17 @@ import LatestBlogPosts from '@site/src/components/LatestBlogPosts';
 
 export const CATEGORIES = [
   'ricette/preparazioni_di_base/index',
-  'ricette/agemono/index',
-  'ricette/antipasti/index',
-  'ricette/fish/index',
-  'ricette/menrui/index',
-  'ricette/nimono/index',
-  'ricette/riso/index',
-  'ricette/sides/index',
-  'ricette/tsukemono/index',
+  'ricette/gohanmono/index',
+  'ricette/shirumono/index',
   'ricette/yakimono/index',
-  'ricette/zuppe/index',
+  'ricette/itamemono/index',
+  'ricette/nimono/index',
+  'ricette/mushimono/index',
+  'ricette/agemono/index',
+  'ricette/aemono/index',
+  'ricette/menrui/index',
+  'ricette/tsukemono/index',
+  'ricette/okashi/index',
 ];
 
 export const FEATURED_RECIPES = [
@@ -30,9 +31,9 @@ export const FEATURED_RECIPES = [
   'ricette/yakimono/gyoza',
   'ricette/preparazioni_di_base/brodi/dashi',
   'ricette/preparazioni_di_base/brodi/mentsuyu',
-  'ricette/fish/teriyaki_salmon',
-  'ricette/zuppe/misoshiru',
-  'ricette/riso/gyudon',
+  'ricette/yakimono/teriyaki_salmon',
+  'ricette/shirumono/misoshiru',
+  'ricette/gohanmono/gyudon',
   'ricette/menrui/yakisoba',
 ];
 

@@ -21,6 +21,8 @@ tags:
   - mirin
   - kewpie
   - pollo
+  - yoshoku
+  - secondi
 recipeYield: 2 persone
 ---
 Il Chicken Nanban (チキン南蛮) è uno dei piatti simbolo della prefettura di Miyazaki, nel Kyushu.

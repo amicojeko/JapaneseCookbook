@@ -3,6 +3,7 @@ import * as path from 'path';
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {addAlsoInRefs} from './src/sidebar/alsoIn';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -99,6 +100,12 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
+          // Ricette con `also_in` nel frontmatter: compaiono anche in altre
+          // categorie del menu (vedi src/sidebar/alsoIn.ts).
+          async sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
+            const items = await defaultSidebarItemsGenerator(args);
+            return addAlsoInRefs(items, args.docs);
+          },
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
         },

@@ -29,7 +29,7 @@ function recipeCard(r) {
   const out = [`## ${r.title}`];
   if (r.image) out.push(`\n${img(r.image, r.title)}`);
   const meta = [];
-  if (r.category) meta.push(`**Categoria:** ${r.category}`);
+  if (r.category) meta.push(`**Categoria:** ${r.category}${r.category_jp ? ` (${r.category_jp})` : ''}`);
   if (r.recipeYield) meta.push(`**Resa:** ${r.recipeYield}`);
   if (meta.length) out.push(`\n${meta.join(' · ')}`);
   if (r.description) out.push(`\n${r.description}`);
@@ -134,7 +134,7 @@ export function createServer() {
       query: z.string().optional().describe('Nome o parola chiave della ricetta (es. "karaage", "pollo fritto")'),
       ingredient: z.string().optional().describe('Filtra per ingrediente, anche via tag (es. "miso", "tofu", "shoyu", "daikon")'),
       tag: z.string().optional().describe('Filtra per tag/caratteristica: "vegan", "vegetarian", stagione ("estate"/"inverno"/"primavera"/"autunno"), "rice", "udon", "soba", "snack", ecc.'),
-      category: z.string().optional().describe('Categoria: Fritti, Zuppe, Riso, Noodles, Griglia, Antipasti, Pesce, Stufati, Contorni, Sushi, Marinati, Brodi, Salse, Condimenti'),
+      category: z.string().optional().describe('Categoria per tecnica, in italiano o giapponese: Riso/Gohanmono, Zuppe/Shirumono, Griglia/Yakimono, Saltati in padella/Itamemono, Stufati/Nimono, Al vapore/Mushimono, Fritti/Agemono, Piatti conditi/Aemono, Nabe/Nabemono, Noodles/Menrui, Marinati/Tsukemono, Dolci/Okashi, Bevande/Nomimono, Brodi, Salse, Condimenti, Sushi. Per ingrediente o portata usa tag: pesce, carne, pollo, maiale, manzo, verdure, tofu, uova, antipasti, primi, secondi, contorni, dolci, yoshoku, chuka.'),
       servings: z.number().int().min(1).max(20).optional().describe('Numero di persone — aggiunge note di conversione dosi'),
       limit: z.number().int().min(1).max(30).optional().default(8),
     },

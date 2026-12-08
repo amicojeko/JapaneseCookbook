@@ -40,9 +40,15 @@ Prima di generare il file, assicurati di avere queste cose. Se manca qualcosa di
 
 4. **Titolo (romanji) e sottotitolo.** Il `title:` deve **richiamare una ricetta giapponese nota**: usa la versione **romanji** del nome del piatto (es. `Oyakodon`, `Tonjiru`, `Dashi`), non la traduzione italiana. Per un piatto-fusione o una variante, aggancialo alla ricetta canonica più vicina invece di inventare un nome descrittivo (es. un tofu freddo caricato con natto e kimchi → `Hiyayakko con Natto e Kimchi`, non `Tofu, natto, kimchi e ponzu`). Il `sidebar_custom_props.subtitle` **spiega in poche parole di che si tratta** in italiano (es. `Tofu freddo con natto, kimchi e ponzu`); la traduzione/descrizione più estesa va nel `description:`.
 
-5. **Categoria.** Scegli la sottocartella giusta sotto `docs/ricette/` in base al metodo/tipo di piatto. Cartelle esistenti: `agemono`, `antipasti`, `fish`, `menrui`, `nimono`, `preparazioni_di_base`, `riso`, `sides`, `tsukemono`, `wagashi`, `yakimono`, `zuppe`. In dubbio, chiedi all'utente in quale categoria metterla.
+5. **Categoria.** Scegli la sottocartella sotto `docs/ricette/` in base alla **tecnica di cottura** (tassonomia giapponese): `gohanmono` (riso: donburi, onigiri, takikomi gohan), `shirumono` (zuppe), `yakimono` (griglia, piastra, padella con glassa), `itamemono` (saltati in padella), `nimono` (stufati nel dashi), `mushimono` (vapore), `agemono` (fritti), `aemono` (conditi a freddo: ohitashi, sunomono, insalate), `nabemono` (hot pot), `menrui` (noodles), `tsukemono` (sottaceti e conserve), `okashi` (dolci), `nomimono` (bevande), `preparazioni_di_base/{brodi,salse,condimenti,sushi_and_sashimi}`. Se la ricetta sta bene in due categorie, mettila nella principale e aggiungi `also_in: [<altra cartella>]` nel frontmatter. Se serve una categoria che non ha ancora una cartella (`namamono` per sashimi/tataki, `sushimono`, `osake`), creala con il suo `index.md` sul modello delle altre e aggiungila a `src/data/recipe-categories.json`: una cartella che non è lì lascia la ricetta senza categoria, e la build non se ne accorge. Se la cartella ha `draft: true` nel suo `index.md` (oggi `nabemono`) e la ricetta che pubblichi è la prima non in bozza, togli il flag. In dubbio, chiedi all'utente.
+6. **Tag di raccolta (OBBLIGATORIO valutarli).** Le pagine raccolta si riempiono **solo** dai tag: una ricetta senza il tag giusto non compare in Pesce, Primi, Vegane… e nessun controllo lo segnala. Per ogni ricetta decidi esplicitamente queste tre famiglie:
+   - **Ingrediente principale** (pagine Per ingrediente): `pesce` (anche molluschi e frutti di mare), `pollo`, `maiale`, `manzo`, `carne` (carne trita o mista; con pollo/maiale/manzo non serve), `verdure` (quando le verdure sono protagoniste), `tofu`, `uova`. Solo se è davvero il protagonista: il tonno in scatola in un onigiri non fa di una ricetta un piatto di pesce.
+   - **Portata** (pagine Per portata, un adattamento all'italiana): `antipasti` (stuzzichini da izakaya, piatti freddi da aprire il pasto), `primi` (donburi, riso cotto coi condimenti come il takikomi gohan, noodles), `secondi` (piatto principale di pesce, carne, uova o tofu: lo shusai), `contorni` (piccoli piatti di verdure: i fukusai), `dolci` (okashi e wagashi). Più di una se serve (il kara-age è `antipasti` e `secondi`). **Restano senza portata**, per coerenza con quelle già pubblicate: riso bianco, onigiri, zuppe (shirumono), tsukemono, bevande e preparazioni di base.
+   - **Stile** (pagine Per stile): `vegan` (niente prodotti animali, dashi compreso: se usa katsuobushi non è vegana), `vegetarian` (senza carne né pesce ma con uova, latticini o miele; una ricetta vegana può non averlo), `yoshoku` (cucina occidentale alla giapponese: cotolette, hamburg, curry, potetosarada), `chuka` (cucina cinese alla giapponese: gyoza, tantanmen, mabo).
 
-6. **Firma (opzionale).** Se l'utente ti chiede di **firmare** la ricetta (es. "firmala Aki", "mettici la firma di Aki come sugli udon"), aggiungi la firma dell'autore come **ultima riga** del corpo (vedi sotto). Se non te lo chiede, non firmare.
+   Quando presenti la ricetta all'utente, **elenca le raccolte in cui comparirà** (es. "Pesce, Secondi") e quelle in cui volutamente no, così può correggere prima del commit.
+
+7. **Firma (opzionale).** Se l'utente ti chiede di **firmare** la ricetta (es. "firmala Aki", "mettici la firma di Aki come sugli udon"), aggiungi la firma dell'autore come **ultima riga** del corpo (vedi sotto). Se non te lo chiede, non firmare.
 
 ## Firma dell'autore
 
@@ -117,6 +123,7 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 
 1. **Verifica gli slug dei link** contro `build/sitemap.xml` (o i frontmatter di destinazione).
 2. **`npm run build`** — obbligatorio (via WSL: `wsl.exe -d ubuntu-20.04 -- bash -c "cd … && npm run build"`). Il prebuild rigenera `src/data/recipe-data.ts`, `ingredient-recipes.ts` e `paginegiappe-knowledge.json`, altrimenti la ricetta non compare in home, nelle card ingrediente né nell'export AI. I file `src/data/*.ts` rigenerati vanno **nello stesso commit** della ricetta.
+   - Dopo la build controlla in `src/data/recipe-data.ts` che la voce della ricetta in `RECIPE_INDEX` abbia `categoryId` valorizzato (non `null`) e i tag di raccolta che hai scelto.
    - Se ottieni `npm: command not found`, node è gestito da nvm e non è sul PATH della shell non interattiva. Anteponi il bin di node 20: `bash -c 'export PATH="/home/jeko/.nvm/versions/node/v20.19.5/bin:$PATH"; cd /home/jeko/Workspace/JapaneseCookbook && npm run build'`.
 3. **Avvia sempre il dev server per l'anteprima.** Dopo la build, avvia il server con `preview_start` usando la configurazione `docusaurus` di `.claude/launch.json` (porta 3000; non lanciare `npm start` da Bash). Apri la pagina della ricetta e dai all'utente il link cliccabile, ad esempio `http://localhost:3000/ricette/<slug>/`.
 4. **Spegni il server quando l'utente ha finito.** Lascialo acceso mentre l'utente rivede la pagina e chiede correzioni (l'hot-reload le mostra subito). Quando ti dice che ha finito ("ho fatto", "ok, va bene", "committa"…), fermalo con `preview_stop`.
@@ -130,6 +137,8 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 - [ ] `slug` significativo, assoluto, derivato dal titolo
 - [ ] `image` presente e il master esiste in `static/img/ricette/`
 - [ ] `ingredients` e `tags` popolati
+- [ ] Cartella = categoria per tecnica presente in `src/data/recipe-categories.json`; `also_in` se sta bene anche in un'altra
+- [ ] Tag di raccolta valutati: ingrediente principale, portata (o volutamente nessuna), stile; raccolte elencate all'utente
 - [ ] Intro → `<ImageComponent />` → Ingredienti → Preparazione → (Varianti) → (Video)
 - [ ] Link interni su ingredienti/ricette citati, slug verificati sul sitemap
 - [ ] `:::note` / `:::tip` / `:::warning` dove servono

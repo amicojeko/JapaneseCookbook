@@ -9,6 +9,7 @@ const OUTPUT_FILE = path.join(process.cwd(), 'src', 'data', 'ingredient-recipes.
 function readFiles(dir) {
   const entries = fs.readdirSync(dir, {withFileTypes: true});
   return entries.flatMap((entry) => {
+    if (entry.name.startsWith('_')) return []; // partial MDX (es. _gruppi.mdx), come fa Docusaurus
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) return readFiles(fullPath);
     if (!entry.name.endsWith('.md') && !entry.name.endsWith('.mdx')) return [];

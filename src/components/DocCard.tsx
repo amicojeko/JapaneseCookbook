@@ -14,9 +14,11 @@ export interface DocCardDoc {
 
 interface DocCardProps {
   doc: DocCardDoc;
+  /** Livello del titolo: h4 quando la griglia sta sotto un h3. */
+  headingAs?: 'h3' | 'h4';
 }
 
-export default function DocCard({doc}: DocCardProps): React.ReactElement {
+export default function DocCard({doc, headingAs = 'h3'}: DocCardProps): React.ReactElement {
   const displayImage = (imageMetadata as Record<string, string>)[doc.id] || '/img/placeholder.jpg';
 
   return (
@@ -36,7 +38,7 @@ export default function DocCard({doc}: DocCardProps): React.ReactElement {
           />
         </div>
         <div className={styles.content}>
-          <Heading as="h3" className={styles.title}>
+          <Heading as={headingAs} className={styles.title}>
             {doc.title}
           </Heading>
           {doc.description && (

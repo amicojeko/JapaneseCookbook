@@ -6,17 +6,26 @@
 
 ## Ricette
 - [Tutte le ricette](/ricette/) — organizzate per tecnica di cottura
-- [Agemono — fritti](/ricette/agemono/) — karaage, tempura, tonkatsu, tatsuta-age
-- [Antipasti](/ricette/antipasti/) — edamame, gyoza, hiyayakko
-- [Pesce](/ricette/fish/) — sashimi, teriyaki di pesce
-- [Noodles e menrui](/ricette/menrui/) — ramen, udon, soba, sōmen
-- [Nimono — stufati](/ricette/nimono/) — oden, nikujaga
-- [Riso](/ricette/riso/) — onigiri, takikomi gohan, kayu
-- [Contorni](/ricette/sides/) — sunomono, kinpira
-- [Tsukemono — marinati e sottaceti](/ricette/tsukemono/) — tsukemono vari
-- [Yakimono — alla griglia](/ricette/yakimono/) — teriyaki, okonomiyaki, takoyaki
-- [Zuppe](/ricette/zuppe/) — miso shiru, tonjiru
 - [Preparazioni di base](/ricette/preparazioni_di_base/) — dashi, brodi, salse, condimenti, sushi e sashimi
+
+Per tecnica di cottura (classificazione della cucina giapponese):
+- [Gohanmono ご飯物 — riso](/ricette/gohanmono/) — onigiri, donburi, takikomi gohan
+- [Shirumono 汁物 — zuppe](/ricette/shirumono/) — miso shiru, tonjiru, osuimono
+- [Yakimono 焼き物 — griglia e piastra](/ricette/yakimono/) — yakitori, gyoza, teriyaki, takoyaki
+- [Itamemono 炒め物 — saltati in padella](/ricette/itamemono/) — kinpira, miso itame
+- [Nimono 煮物 — stufati](/ricette/nimono/) — nikujaga, kakuni, chikuzenni
+- [Mushimono 蒸し物 — al vapore](/ricette/mushimono/) — chawanmushi
+- [Agemono 揚げ物 — fritti](/ricette/agemono/) — karaage, tonkatsu, tatsuta-age
+- [Aemono 和え物 — piatti conditi](/ricette/aemono/) — ohitashi, sunomono, goma-ae, insalate
+- [Menrui 麺類 — noodles](/ricette/menrui/) — ramen, udon, soba, sōmen
+- [Tsukemono 漬物 — sottaceti](/ricette/tsukemono/) — gari, shibazuke, conserve
+- [Okashi お菓子 — dolci](/ricette/okashi/) — wagashi, mochi, anko
+- [Nomimono 飲み物 — bevande](/ricette/nomimono/) — shogayu, tè
+
+Raccolte per ingrediente, portata e stile:
+- [Pesce](/ricette/fish/), [Carne](/ricette/carne/), [Verdure](/ricette/verdure/), [Tofu e uova](/ricette/tofu-e-uova/)
+- [Per portata](/ricette/per-portata/) (adattamento all'italiana: in Giappone non esistono le portate): [Antipasti](/ricette/antipasti/), [Primi](/ricette/primi/), [Secondi](/ricette/secondi/), [Contorni](/ricette/sides/), [Dolci](/ricette/dolci/)
+- [Vegane e vegetariane](/ricette/vegane/), [Yōshoku — cucina occidentale alla giapponese](/ricette/yoshoku/), [Chūka — cucina cinese alla giapponese](/ricette/chuka/)
 
 ## Ingredienti
 - [Guida agli ingredienti giapponesi](/ingredienti/) — shoyu, mirin, sake, dashi, tofu, miso, nori, katsuobushi, wasabi, yuzu e molto altro

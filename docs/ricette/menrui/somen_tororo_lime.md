@@ -17,6 +17,7 @@ tags:
 - tororo
 - nagaimo
 - ponzu
+- primi
 ---
 
 import ImageComponent from '@site/src/components/ImageComponent';

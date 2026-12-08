@@ -19,6 +19,7 @@ function walkDir(dir, prefix = '') {
   const files = fs.readdirSync(dir);
 
   for (const file of files) {
+    if (file.startsWith('_')) continue; // partial MDX (es. _gruppi.mdx), come fa Docusaurus
     const filePath = path.join(dir, file);
     const stat = fs.statSync(filePath);
 

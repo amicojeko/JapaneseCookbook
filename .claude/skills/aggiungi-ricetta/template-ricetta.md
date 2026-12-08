@@ -10,10 +10,18 @@ ingredients:                                # OBBLIGATORIO — collega alle pagi
   - ingrediente due
   - ingrediente tre
 tags:                                       # OBBLIGATORIO — riusa i tag esistenti quando puoi
-  - tag1
+  - tag1                                    # tag degli ingredienti (mirin, shoyu, miso…)
   - tag2
+  - pollo                                   # RACCOLTA ingrediente principale: pesce, pollo, maiale, manzo, carne, verdure, tofu, uova (solo se protagonista)
+  - secondi                                 # RACCOLTA portata: antipasti, primi, secondi, contorni, dolci (nessuna per riso bianco, onigiri, zuppe, tsukemono, bevande, preparazioni di base)
+  - yoshoku                                 # RACCOLTA stile: vegan, vegetarian, yoshoku, chuka (solo se pertinente)
+also_in: [aemono]                           # OPZIONALE — cartella di una seconda categoria per tecnica; altrimenti cancella la riga
 recipeYield: 2 persone                      # opzionale ma consigliato (scaling dosi MCP)
 ---
+<!-- Il file va nella cartella della categoria per tecnica (gohanmono, yakimono, agemono…),
+     che deve esistere in src/data/recipe-categories.json. Le pagine raccolta si riempiono SOLO
+     dai tag RACCOLTA qui sopra: vedi il punto 6 di SKILL.md. -->
+
 Paragrafo introduttivo: cos'e' il piatto, da dove viene, perche' vale la pena farlo, quanto e'
 semplice, come si conserva. 2-5 frasi. Cita qui, con link interni, le ricette collegate (es. la
 [zuppa di miso](/ricette/...)) se ha senso. Nessun heading prima di questo paragrafo.

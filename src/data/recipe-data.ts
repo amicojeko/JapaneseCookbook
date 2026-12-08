@@ -6,6 +6,8 @@ export interface RecipeData {
   title: string;
   description: string;
   image: string | null;
+  categoryId: string | null;
+  permalink: string | null;
   recipeCategory: string | null;
   recipeKeywords: string[];
   recipeYield: string | null;
@@ -15,17 +17,390 @@ export interface RecipeData {
   datePublished: string | null;
 }
 
+export interface RecipeIndexEntry {
+  docId: string;
+  title: string;
+  description: string;
+  permalink: string | null;
+  categoryId: string | null;
+  tags: string[];
+}
+
+export interface RecipeCategory {
+  id: string;
+  name: string;
+  kanji: string;
+  label: string;
+}
+
 export const RECIPE_DATA: Record<string, RecipeData> = {
+  "ricette/aemono/bieta_gialla_ohitashi": {
+    "docId": "ricette/aemono/bieta_gialla_ohitashi",
+    "title": "Bieta gialla ohitashi",
+    "description": "Un contorno di verdure vegano, senza grassi e ricco di storia",
+    "image": "/img/ricette/bieta-ohitashi.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/bieta-gialla-ohitashi/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "verdure",
+      "contorni"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 mazzo di bieta gialla (facilmente reperibile anche in Italia)",
+      "120 ml di Dashi (anche in versione vegana)",
+      "1 cucchiaio di Mirin",
+      "1 cucchiaio di Salsa di soia (Shoyu)",
+      "Sale q.b."
+    ],
+    "instructionsText": "Per prima cosa, portiamo a bollore abbondante acqua e la saliamo generosamente. La bieta ha consistenze diverse tra gambo e foglia, quindi richiede una cottura scaglionata. Immergiamo prima i gambi nell'acqua bollente tenendo le foglie fuori, calcolando circa 30-40 secondi. Trascorso questo tempo, spingiamo sotto anche tutta la parte fogliare e proseguiamo la cottura per altri 30 secondi. La verdura deve rimanere croccante e \"al dente\". Scoliamo la bieta e la tuffiamo immediatamente in una ciotola piena di acqua e ghiaccio. Questo passaggio fondamentale serve a fermare la cottura e a far raffreddare benissimo le foglie, fissando un colore verde brillante (e un giallo acceso per i gambi). Una volta fredda, allineiamo le foglie in modo ordinato e procediamo a strizzarle con molta cura. Partendo dai gambi e scendendo verso le punte, applichiamo un movimento \"strizzatorio\" deciso per eliminare tutta l'acqua in eccesso, che altrimenti annacquerebbe il condimento. Disponiamo la bieta compatta su un tagliere e la tagliamo in porzioni uguali, calcolando la misura in base al contenitore di vetro in cui la faremo riposare. Adagiamo i mazzetti tagliati nel contenitore con delicatezza e ordine. A parte, prepariamo la marinatura unendo il dashi, il mirin e la salsa di soia, assaggiando e correggendo le dosi a seconda del proprio gusto. Versiamo questo liquido sulle verdure in modo da coprirle. Per assicurarci che tutta la bieta resti uniformemente a contatto con il liquido, copriamo la superficie con un panno di carta da cucina, che si inzupperà fungendo da coperchio a contatto. Chiudiamo il contenitore e lasciamo riposare in frigorifero per qualche ora. Al momento di servire, con la pazienza di un giocatore di shangai, preleviamo i mazzetti e li disponiamo in maniera fotogenica in una ciotolina, ricordandoci di versare sopra qualche cucchiaio del loro squisito brodino freddo.",
+    "videoIds": [
+      "GSGDzrBpbUQ"
+    ],
+    "datePublished": "2026-03-15T20:04:18+01:00"
+  },
+  "ricette/aemono/burokkori_no_okaka-ae": {
+    "docId": "ricette/aemono/burokkori_no_okaka-ae",
+    "title": "Burokkori no okaka-ae",
+    "description": "Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.",
+    "image": "/img/ricette/burokkori_no_okaka-ae.png",
+    "categoryId": "aemono",
+    "permalink": "/ricette/burokkori-no-okaka-ae/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "verdure",
+      "contorni",
+      "katsuobushi",
+      "sesamo",
+      "shoyu"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 testa di broccoli",
+      "1 cucchiaio di olio di sesamo (facoltativo ma consigliato)",
+      "1 cucchiaio di salsa di soia (shoyu)",
+      "Sesamo tostato q.b.",
+      "Katsuobushi (fiocchi di tonnetto essiccato) in abbondanza"
+    ],
+    "instructionsText": "Iniziamo dividendo i broccoli in cimette di dimensioni omogenee. Per la cottura tradizionale, sbollentiamo i broccoli in acqua per un paio di minuti: l'obiettivo è ammorbidirli leggermente mantenendoli però ben croccanti e tenaci al morso. Il passaggio fondamentale arriva subito dopo la scolatura: i broccoli caldi vanno letteralmente fiondati in una ciotola con acqua e ghiaccio. Questo shock termico serve a fermare immediatamente la cottura, fissare la loro naturale croccantezza e, soprattutto, a preservare quella meravigliosa \"verdosità\" e brillantezza che rende il piatto appagante anche alla vista. Una volta ben freddi, scoliamoli accuratamente e trasferiamoli in una ciotola capiente. Passiamo al condimento: aggiungiamo un cucchiaio di salsa di soia e un cucchiaio di olio di sesamo. Quest'ultimo non fa parte della ricetta canonica e tradizionale, ma regala una spinta aromatica che si sposa divinamente con gli altri sapori. Sgrattugiamo abbondante sesamo tostato direttamente sui broccoli e, infine, aggiungiamo il vero protagonista del piatto: una generosa manciata di katsuobushi. Diamo una bella mescolata per distribuire uniformemente i sapori e serviamo su un bel piatto di portata.",
+    "videoIds": [
+      "gCil7EuAVMU"
+    ],
+    "datePublished": "2026-03-03T08:21:17+01:00"
+  },
+  "ricette/aemono/chuka_tataki_kyuri": {
+    "docId": "ricette/aemono/chuka_tataki_kyuri",
+    "title": "Chūka-fū tataki kyūri",
+    "description": "Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.",
+    "image": "/img/ricette/chuka_tataki_kyuri.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/chuka_tataki_kyuri/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "antipasti",
+      "sesamo",
+      "verdure",
+      "chuka"
+    ],
+    "recipeYield": "1 persona",
+    "recipeIngredient": [
+      "1 Cetriolo (meglio di varieta' persiana o giapponese, lunga e sottile)",
+      "1 cucchiaio di Salsa di soia (Shoyu)",
+      "1 cucchiaio di Aceto di riso",
+      "1 cucchiaio di Olio di sesamo",
+      "1 cucchiaio di Zucchero",
+      "1 cucchiaino di Brodo di pollo in polvere",
+      "Sesamo tostato abbondante"
+    ],
+    "instructionsText": "Per prima cosa, prendete il vostro cetriolo giapponese (quello lungo, fino e \"sbruzzoloso\") e inseritelo all'interno di un sacchetto di plastica resistente (come quelli per il congelatore). Questo eviterà di \"trovare cetriolini per tutta casa\". Ora, armatevi di matterello e andate a colpire il cetriolo a mazzaroccate fino a quando non si sarà rotto in tanti pezzi irregolari. È proprio questa la tecnica del tataki kyūri: la rottura irregolare permette alla marinatura di entrare bene in profondità all'interno della polpa. A questo punto, con i pezzi di cetriolo ancora all'interno della busta, aggiungiamo tutti i condimenti in egual misura: un cucchiaio di salsa di soia, uno di aceto di riso, uno di olio di sesamo e uno di zucchero. Aggiungete poi un cucchiaino di brodo di pollo in polvere e un'abbondante pioggia di sesamo tostato. Sigillate il sacchetto e dategli \"una bella shakerata\": in questo, la busta aiuta tantissimo a far amalgamare tutti i sapori in modo omogeneo. Non vi resta che versare il contenuto in una ciotolina e servire. Avrete ottenuto un'insalata freschissima e saporita che sarà una grande compagna per la vostra estate!",
+    "videoIds": [
+      "R5SFTwKcVTU"
+    ],
+    "datePublished": "2026-07-10T15:49:56+02:00"
+  },
+  "ricette/aemono/hiyayakko": {
+    "docId": "ricette/aemono/hiyayakko",
+    "title": "Hiyayakko",
+    "description": "Tofu freddo con condimento",
+    "image": "/img/ricette/hiyayakko.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/hiyayakko/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "katsuobushi",
+      "negi",
+      "estivo",
+      "tofu",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 panetto di tofu morbido (meglio se silken tofu)",
+      "2-3 cucchiai di salsa ponzu",
+      "Katsuobushi, una manciatina",
+      "Zenzero, grattugiato fresco",
+      "Cipollina verde o negi affettata sottilmente"
+    ],
+    "instructionsText": "Togli il tofu dalla confezione e scolalo delicatamente. Se ha molta acqua, lascialo riposare qualche minuto su carta da cucina per farlo asciugare leggermente, senza romperlo. Taglialo in 2 o 4 pezzi, oppure lascialo intero se lo servi in una sola porzione, e mettilo in una ciotolina o piattino fondo. Versa sopra la salsa ponzu, quanto basta per condirlo ma senza affogarlo. Guarnisci con una grattugiata di zenzero fresco, katsuobushi a piacere, e cipollina verde affettata.",
+    "videoIds": [
+      "LkaGIe4oocQ"
+    ],
+    "datePublished": "2025-02-15T15:15:08+01:00"
+  },
+  "ricette/aemono/horenso_no_ohitashi": {
+    "docId": "ricette/aemono/horenso_no_ohitashi",
+    "title": "Hōrensō no ohitashi",
+    "description": "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato.",
+    "image": "/img/ricette/horenso_no_ohitashi.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/horenso_no_ohitashi/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "vegan",
+      "mirin",
+      "shoyu",
+      "verdure",
+      "contorni"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "2 mazzi di Spinaci",
+      "1 cucchiaino colmo di Sale (per la bollitura)"
+    ],
+    "instructionsText": "",
+    "videoIds": [],
+    "datePublished": "2026-01-01T20:10:53+01:00"
+  },
+  "ricette/aemono/mugen_piiman": {
+    "docId": "ricette/aemono/mugen_piiman",
+    "title": "Mugen Pīman",
+    "description": "Una ricetta estiva veloce e senza fornelli per preparare i peperoncini verdi in stile giapponese, perfetti da gustare sul riso.",
+    "image": "/img/ricette/mugen_piiman.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/mugen-piiman/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "contorni",
+      "estivo",
+      "microonde",
+      "katsuobushi",
+      "sesame_oil",
+      "verdure"
+    ],
+    "recipeYield": "1-2 persone",
+    "recipeIngredient": [
+      "250 g di friggitelli",
+      "1 cucchiaio di salsa di soia",
+      "1 cucchiaio di mirin",
+      "1 cucchiaio di sake",
+      "1 cucchiaio di olio di sesamo tostato",
+      "1 cucchiaino di dashi in polvere",
+      "1 pizzico di peperoncino secco tritato",
+      "q.b. di sakura ebi (gamberetti essiccati)",
+      "q.b. di katsuobushi",
+      "q.b. di semi di sesamo"
+    ],
+    "instructionsText": "Iniziate lavando accuratamente i friggitelli. Rimuovete il picciolo, aprite il peperoncino per estrarre i semi interni e tagliate il tutto a rondelle piuttosto sottili. Trasferite i peperoncini appena tagliati all'interno di una ciotola di vetro. Aggiungete la salsa di soia, il mirin, il sake, l'olio di sesamo tostato, il dashi in polvere e il pizzico di peperoncino secco, mescolando bene per distribuire uniformemente i sapori. Infornate la ciotola nel forno a microonde e cuocete per 4 minuti a 600 watt. Una volta terminata la cottura, rimuovete il coperchio facendo attenzione al vapore caldo. Mescolate bene i friggitelli nel loro condimento e trasferiteli su un piatto da portata, magari adagiandoli su una foglia fresca di shiso per guarnizione. Completate il piatto condendo la superficie con i sakura ebi, una spolverata di semi di sesamo e una manciata generosa di katsuobushi.",
+    "videoIds": [
+      "ulksO-vcJdA"
+    ],
+    "datePublished": "2026-08-03T16:57:46+02:00"
+  },
+  "ricette/aemono/nama_harumaki": {
+    "docId": "ricette/aemono/nama_harumaki",
+    "title": "Nama Harumaki",
+    "description": "Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki",
+    "image": "/img/ricette/nama_harumaki.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/nama-harumaki/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "kewpie",
+      "teriyaki",
+      "estivo",
+      "pollo",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Fogli di carta di riso rotondi",
+      "Alette di pollo (o avanzi di pollo arrosto/sfilacciato)",
+      "Salsa Teriyaki (preparata in casa o pronta)",
+      "Mezza carota",
+      "Foglie di senape Mizuna (o in alternativa della comune insalata riccia)",
+      "Maionese Kewpie"
+    ],
+    "instructionsText": "Per il ripieno, iniziamo dalla preparazione del pollo. In questa ricetta utilizziamo delle alette, pre-cuocendole per una decina di minuti in friggitrice ad aria a 160 gradi. Una volta cotte, priviamole delle ossa sfilacciando la carne grossolanamente con le mani. Trasferiamo il pollo sfilacciato in una padella ben calda e versiamo la nostra salsa teriyaki, lasciando sfrigolare e caramellare i pezzetti di carne fino a renderli lucidi, appiccicosi e irresistibili. Passiamo alle verdure. Mondiamo la carota e la tagliamo a bastoncini sottili e regolari (hosogiri). Laviamo accuratamente le foglie di mizuna, una senape giapponese dal sapore leggermente pungente; se non riuscite a trovarla, una normalissima insalata riccia andrà benissimo per replicare la croccantezza necessaria. A questo punto prepariamo la postazione per l'assemblaggio. Prendiamo un foglio di carta di riso e lo inumidiamo delicatamente su ambo i lati con dell'acqua per farlo ammorbidire. Lo stendiamo sul tagliere e iniziamo a comporre il nostro involtino: posizioniamo prima un letto di foglie di mizuna, aggiungiamo una generosa e voluttuosa striscia di maionese Kewpie, adagiamo il pollo teriyaki caramellato e completiamo con i bastoncini di carota. Ora arriva il momento di mettere in pratica la memoria muscolare per chiudere l'involtino. Solleviamo il lembo inferiore della carta di riso coprendo il ripieno e stringendo bene con le dita. Ripieghiamo i bordi laterali verso l'interno per sigillare i lati, dopodiché continuiamo ad arrotolare l'involtino su se stesso esercitando una leggera pressione, fino a chiuderlo completamente in un cilindro compatto. I nostri Nama Harumaki sono pronti da tagliare a metà e gustare, tanto belli da vedere quanto buoni da mangiare.",
+    "videoIds": [
+      "Ls_tcuHzqkQ"
+    ],
+    "datePublished": "2026-03-26T20:17:13+01:00"
+  },
+  "ricette/aemono/okura_no_shoga-joyu_ae": {
+    "docId": "ricette/aemono/okura_no_shoga-joyu_ae",
+    "title": "Okura no shōga-jōyu ae",
+    "description": "Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.",
+    "image": "/img/ricette/okura-no-shoga-joyu-ae.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/okura-no-shoga-joyu-ae/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "shoyu",
+      "verdure",
+      "estivo",
+      "vegan",
+      "contorni"
+    ],
+    "recipeYield": "1-2 persone",
+    "recipeIngredient": [
+      "7-8 baccelli di okra (okura)",
+      "1 cucchiaio di sale fino",
+      "1 pezzetto di zenzero fresco",
+      "1 cucchiaio di salsa di soia",
+      "acqua e ghiaccio (per raffreddare)"
+    ],
+    "instructionsText": "Iniziate la preparazione pulendo l'okra: con un coltellino smussate la parte superiore e rimuovete il picciolo. Cospargete gli ortaggi con il sale e massaggiateli delicatamente con le mani per pulirli e levigarli, prestando molta attenzione a non ammaccarli. Tuffate l'okra in una pentola con acqua bollente e lasciatela cuocere per circa 2-3 minuti. Una volta pronta, scolatela e trasferitela immediatamente in una ciotola ricolma di acqua e ghiaccio per arrestare la cottura e preservarne il colore verde brillante. Nel frattempo, preparate la salsina di condimento grattugiando lo zenzero fresco con una grattugia giapponese e mescolandolo in una ciotolina insieme a un generoso cucchiaio di salsa di soia. Recuperate l'okra ormai fredda e tagliatela applicando il tradizionale taglio obliquo giapponese, chiamato naname-giri. Trasferite i pezzetti di okra nella ciotola con la salsa di zenzero e soia, mescolate bene per ricoprire ogni fetta e servite questo delizioso e velocissimo contorno in tavola.",
+    "videoIds": [
+      "7STd-nEVRLg"
+    ],
+    "datePublished": "2026-09-26T18:54:25+02:00"
+  },
+  "ricette/aemono/potetosarada": {
+    "docId": "ricette/aemono/potetosarada",
+    "title": "Potetosarada",
+    "description": "Insalata di patate",
+    "image": "/img/ricette/potetosarada.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/potetosarada/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "contorni",
+      "vegetarian",
+      "kewpie",
+      "mirin",
+      "rice",
+      "verdure",
+      "yoshoku"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Patate a pasta gialla 1 kg",
+      "Maionese Kewpie 250 ml circa (regolabili a piacere)",
+      "Cetriolo 1 grande",
+      "1 Cipolla media",
+      "2 Carote medie",
+      "1 cucchiaio di mirin",
+      "Aceto di riso 1 cucchiaio",
+      "Zucchero 2 cucchiaini circa",
+      "Sale qb",
+      "Pepe qb"
+    ],
+    "instructionsText": "Mettere a bollire le patate. Tagliare il cetriolo e la cipolla sottilissimi, metterli in uno scolapasta con un po' di sale e metterci sopra un canovaccio con un peso. Far drenare per 15-20 minuti. Dopo, eliminare il sale in eccesso (anche con una sciaquata veloce) e strizzare bene con un canovaccio (mi raccomando bene) Sbollentare le carota sbucciate per qualche minuto, poi tagliarle a fettine o cubetti (come prederite) Una volta che le patate sono pronte, sbucciarle senza scottarsi, metterle in una terrina e schiacciarle con una forchetta come per fare il pure', lasciando dei pezzetti per avere una consistenza piu' varia (aho poi a me piacciono cosi poi voi fate come vi pare) Aggiungere cetriolo, cipolla, carota, la maionese, il mirin e l'aceto di riso, lo zucchero, il sale e il pepe e mescolare. I condimenti finali vanno un po' a piacere, soprattutto per quanto riguarda lo zucchero.",
+    "videoIds": [],
+    "datePublished": "2021-08-04T12:25:47+02:00"
+  },
+  "ricette/aemono/sunomono": {
+    "docId": "ricette/aemono/sunomono",
+    "title": "Sunomono di Cetrioli e Wakame (con variante al Polpo)",
+    "description": "Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.",
+    "image": "/img/ricette/sunomono.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/sunomono/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "sesame_oil",
+      "sesamo",
+      "wakame",
+      "estivo",
+      "verdure",
+      "antipasti",
+      "contorni"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 Cetriolo (se lo trovate, è molto meglio quello giapponese: stretto, lungo e sbruzzoloso)",
+      "Alghe Wakame essiccate",
+      "Polpo già lessato (per la versione \"super lusso\")",
+      "Sushisu (l'aceto per sushi)",
+      "Salsa di soia (Shoyu)",
+      "Olio di sesamo (qualche goccia, volendo)",
+      "Semi di sesamo tostati",
+      "Sale fino"
+    ],
+    "instructionsText": "",
+    "videoIds": [],
+    "datePublished": "2025-09-03T20:09:44+02:00"
+  },
+  "ricette/aemono/tofu_natto_kimchi_ponzu": {
+    "docId": "ricette/aemono/tofu_natto_kimchi_ponzu",
+    "title": "Hiyayakko con Natto e Kimchi",
+    "description": "Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.",
+    "image": "/img/ricette/tofu_natto_kimchi_ponzu.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/tofu-natto-kimchi-ponzu/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "antipasti",
+      "natto",
+      "tofu",
+      "kimchi",
+      "salsa ponzu"
+    ],
+    "recipeYield": "1 persona",
+    "recipeIngredient": [
+      "1 panetto di Tofu",
+      "1 confezione di Natto (con le sue bustine di senape e salsa incluse)",
+      "Kimchi",
+      "Salsa Ponzu"
+    ],
+    "instructionsText": "1. Posizionate il panetto di tofu in un piattino fondo e praticate una leggera incisione sulla superficie con un coltello. 2. Aprite la confezione di natto, aggiungete la senape e la salsina contenute all'interno, e mescolate vigorosamente con le bacchette finché i fagioli non diventano belli filanti e collosi. 3. Versate il natto appena mescolato direttamente sopra il panetto di tofu. 4. Aggiungete una bella porzione di kimchi sopra il natto. 5. Irrorate il tutto con abbondante salsa ponzu. 6. Il vostro piatto è pronto. Se \"v'aregge\", rifatela e assaggiatela, altrimenti mangiatevi \"una rosetta cor salame\"!",
+    "videoIds": [
+      "Z123fdzaRXU"
+    ],
+    "datePublished": "2026-07-13T12:48:06+02:00"
+  },
+  "ricette/aemono/yamitsuki_kyabesu": {
+    "docId": "ricette/aemono/yamitsuki_kyabesu",
+    "title": "Yamitsuki Kyabesu",
+    "description": "Il cavolo che te da la rota!",
+    "image": "/img/ricette/yamitsuki_kyabesu.jpg",
+    "categoryId": "aemono",
+    "permalink": "/ricette/yamitsuki_kyabesu/",
+    "recipeCategory": "Piatti conditi",
+    "recipeKeywords": [
+      "vegan",
+      "sesame_oil",
+      "sesamo",
+      "verdure",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Un quarto abbondante di Cavolo cappuccio",
+      "1 cucchiaio di Olio di sesamo",
+      "Una manciata di Semi di sesamo tostati",
+      "1 cucchiaino di Sale",
+      "1 cucchiaino di Brodo vegetale in polvere (in sostituzione del Kombucha in polvere)"
+    ],
+    "instructionsText": "Prendere un contenitore di plastica con coperchio. Tagliare il cavolo cappuccio a quadratoni grossolani, senza essere troppo precisi, e separare le foglie con le mani. Mettere il cavolo tagliato nel contenitore. Aggiungere direttamente sul cavolo un cucchiaio di olio di sesamo, il brodo granulare, il sale e una generosa manciata di semi di sesamo. Chiudere il contenitore con il suo coperchio. Adesso arriva la parte divertente: shakerare fortissimo per qualche secondo, in modo da distribuire uniformemente il condimento e ammorbidire leggermente il cavolo. Aprire, trasferire in una ciotola e servire subito. È già pronta.",
+    "videoIds": [],
+    "datePublished": "2025-10-01T15:36:23+02:00"
+  },
   "ricette/agemono/chicken_nanban": {
     "docId": "ricette/agemono/chicken_nanban",
     "title": "Chicken Nanban",
     "description": "Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara",
     "image": "/img/ricette/chicken_nanban.jpg",
+    "categoryId": "agemono",
+    "permalink": "/ricette/chicken-nanban/",
     "recipeCategory": "Fritti",
     "recipeKeywords": [
       "mirin",
       "kewpie",
-      "pollo"
+      "pollo",
+      "yoshoku",
+      "secondi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -45,12 +420,16 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Enoki Tatsuta-age",
     "description": "Funghi enoki croccanti e saporiti, il contorno perfetto \"ladro di riso\"",
     "image": "/img/ricette/enoki-tatsuta-age.jpg",
+    "categoryId": "agemono",
+    "permalink": "/ricette/enoki-tatsuta-age/",
     "recipeCategory": "Fritti",
     "recipeKeywords": [
       "enoki",
       "shoyu",
       "sesamo",
-      "potato_starch"
+      "potato_starch",
+      "verdure",
+      "antipasti"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -74,12 +453,17 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Kara-age: ricetta del pollo fritto giapponese",
     "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
     "image": "/img/ricette/karaage.jpg",
+    "categoryId": "agemono",
+    "permalink": "/ricette/kara-age/",
     "recipeCategory": "Fritti",
     "recipeKeywords": [
       "mirin",
       "potato_starch",
       "kewpie",
-      "sake"
+      "sake",
+      "pollo",
+      "antipasti",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -98,261 +482,593 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2021-08-12T12:23:31+02:00"
   },
-  "ricette/antipasti/chawanmushi": {
-    "docId": "ricette/antipasti/chawanmushi",
-    "title": "Chawanmushi",
-    "description": "Budino di uova cotto al vapore",
-    "image": "/img/ricette/chawanmushi.jpg",
-    "recipeCategory": "Antipasti",
+  "ricette/gohanmono/gohan": {
+    "docId": "ricette/gohanmono/gohan",
+    "title": "Riso giapponese in pentola",
+    "description": "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto.",
+    "image": "/img/ricette/ciotola-di-riso.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/riso-giapponese-in-pentola/",
+    "recipeCategory": "Riso",
     "recipeKeywords": [
-      "ginnan",
-      "mirin",
-      "sake",
-      "shiitake"
+      "rice",
+      "vegan"
     ],
-    "recipeYield": "4 persone",
+    "recipeYield": null,
     "recipeIngredient": [
-      "120 ml di uovo, io uso 3 rossi e bianchi q.b. per arrivare a 120 ml",
-      "360 ml di dashi (rapporto di 3:1 con le uova)",
-      "30 ml di salsa di soia (meglio se chiara)",
-      "20 ml di mirin",
-      "20 ml di sake (opzionale)",
-      "un pizzico di sale"
+      "1 misurino preciso di Riso giapponese (varietà Japonica o Originario)",
+      "1 misurino (più mezzo centimetro) di acqua fredda"
     ],
-    "instructionsText": "Unire in una ciotola le uova, con il dashi, il mirin, la salsa di soia (se si vuole, il sake) e il sale. Mescolare bene con luna frusta, cercando di non incorporare aria. Setacciare il composto con un colino a maglie strette in un'altra ciotola, e versare il composto nelle ciotoline di ceramica. Mettere nelle ciotoline uno o due gamberi, un paio di ginnan, e un fungo shiitake fatto a fettine. Versare il composto nelle ciotoline, e coprire con un foglio di alluminio. Mettere le ciotoline nella pentola per il vapore, e cuocere a circa 90 gradi per 10 minuti. La cosa piu' semplice per mantenere la temperatura é mettere una bacchetta tra il coperchio e la pentola, per tenere il coperchio socchiuso. Tenere la fiamma appena sufficiente a far sobbollire l'acqua. A questo punto si possono aggiungere altre decorazioni, come l'edamame, o un gambero o delle capesante fatte a fettine, e cuocere per altri 2 minuti. Altrimenti, si puo' cuocere per 12-13 minuti senza aggiungere nulla. Spegnere il fuoco, e lasciare riposare per 7-8 minuti. A questo punto aggiungere un po' di prezzemolo o cipolline, e servire caldo. Alternativamente, si puo' mettere in frigorifero e gustare freddo, con del buon vino bianco o del sake.",
+    "instructionsText": "Il primo passo fondamentale è la scelta del riso. Dimenticate le varietà nostrane come Carnaroli o Arborio, e anche quelle orientali come Basmati o Jasmine (che si cuociono per assorbimento ma non sono adatte alla cucina giapponese). Orientatevi su varietà Japonica o, più semplicemente, sul comunissimo riso Originario, che si trova in ogni supermercato. È essenziale misurare la quantità di riso con estrema precisione: anche pochi millimetri in più o in meno nel misurino possono alterare il risultato finale. Una volta misurato, il riso va lavato accuratamente. Questo passaggio è cruciale e richiede delicatezza: non dovete assolutamente sfregare i chicchi tra loro, altrimenti si romperanno. Utilizzate la mano \"a rastrellino\", muovendola circolarmente nell'acqua, poi scolate e ripetete l'operazione dalle 3 alle 10 volte, finché l'acqua di risciacquo non risulterà quasi trasparente. Dopo l'ultimo risciacquo, scolate il riso senza lasciarlo in ammollo, per limitare di introdurre altre variabili. La scelta della pentola è altrettanto importante. Evitate pentole in alluminio (sia normali che smaltate); l'ideale è una pentola in acciaio con il fondo molto spesso o una cocotte in ghisa. Versate il riso lavato nella pentola e aggiungete un misurino pieno d'acqua, più circa mezzo centimetro aggiuntivo (questa è la quantità ideale, ma dovrete imparare a conoscere il vostro riso per affinare la dose). Mettete il coperchio, che non dovrà mai essere tolto per tutta la durata della cottura. Accendete il fuoco al massimo. Dovrete fare affidamento al vostro udito e alla vista: quando sentirete il rumore dell'acqua in ebollizione e vedrete uscire un po' di vapore dal coperchio, abbassate immediatamente la fiamma al minimo. A partire da questo momento, lasciate cuocere per esattamente 10 minuti. Trascorsi i 10 minuti, spegnete il fuoco e, sempre senza aprire il coperchio, lasciate riposare il riso per altri 15 minuti: questo tempo è necessario per completare la cottura a vapore. Finalmente potete togliere il coperchio. Se avete seguito tutti i passaggi, il riso sarà sgranato, lucido e non si sarà incollato o bruciato sul fondo. Tuttavia, come abbiamo visto, questo metodo richiede attenzione costante; se volete un risultato garantito e meno stress, il consiglio è sempre quello di affidarsi a una cuociriso!",
     "videoIds": [
-      "koIokEwbbMQ"
+      "Dwru1wxbBek"
     ],
-    "datePublished": "2025-10-27T22:43:02+01:00"
+    "datePublished": "2026-05-18T12:11:41+02:00"
   },
-  "ricette/antipasti/chuka_tataki_kyuri": {
-    "docId": "ricette/antipasti/chuka_tataki_kyuri",
-    "title": "Chūka-fū tataki kyūri",
-    "description": "Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.",
-    "image": "/img/ricette/chuka_tataki_kyuri.jpg",
-    "recipeCategory": "Antipasti",
+  "ricette/gohanmono/gyudon": {
+    "docId": "ricette/gohanmono/gyudon",
+    "title": "Gyudon",
+    "description": "La ciotola di riso con carne di manzo e cipolla",
+    "image": "/img/ricette/gyudon.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/gyudon/",
+    "recipeCategory": "Riso",
     "recipeKeywords": [
-      "antipasti",
-      "sesamo"
+      "beni_shoga",
+      "mirin",
+      "rice",
+      "sake",
+      "manzo",
+      "primi"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [
+      "riso bianco",
+      "300 g di manzo, io uso il cappello del prete tagliato a macchina, e' meglio usare un taglio molto grasso",
+      "1/2 cipolla gialla",
+      "1 cipollina verde",
+      "Beni shoga per guarnire",
+      "150 ml di dashi",
+      "3-4 cucchiai di salsa di soia",
+      "2 cucchiai di mirin",
+      "2 cucchiai di sake"
+    ],
+    "instructionsText": "Taglia la cipolla a fettine sottili per il lungo, e la cipollina verde a rondelle sottili. In una padella mmetti il dashi, la salsa di soia, il mirin e il sake e le cipolle, fai cuocere a fuoco medio fino a che le cipolle non si ammorbidiscono. Usa un coperchio per non far evaporare il brodo. Dopo 2-3 minuti aggiungi la carne e fai cuocere finche' la carne non e' piu' rosa. Quando la carne e' cotta, spegni il fuoco e aggiungi la cipollina verde. Versa il tutto sopra il riso caldo e guarnisci con beni shoga.",
+    "videoIds": [
+      "KYZHouOLnr4"
+    ],
+    "datePublished": "2024-05-01T10:21:45+02:00"
+  },
+  "ricette/gohanmono/hamburger_don": {
+    "docId": "ricette/gohanmono/hamburger_don",
+    "title": "Hamburger Don",
+    "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
+    "image": "/img/ricette/hamburger_don.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/hamburger-donburi/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "rice",
+      "carne",
+      "uova",
+      "yoshoku",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
-      "1 Cetriolo (meglio di varieta' persiana o giapponese, lunga e sottile)",
-      "1 cucchiaio di Salsa di soia (Shoyu)",
-      "1 cucchiaio di Aceto di riso",
-      "1 cucchiaio di Olio di sesamo",
-      "1 cucchiaio di Zucchero",
-      "1 cucchiaino di Brodo di pollo in polvere",
-      "Sesamo tostato abbondante"
+      "Una ciotola di Riso caldo",
+      "150g di Carne macinata a piacere (manzo, maiale o mista)",
+      "1 Uovo",
+      "1/2 Cipolla",
+      "Sale e pepe q.b.",
+      "1 cucchiaio di Olio di semi"
     ],
-    "instructionsText": "Per prima cosa, prendete il vostro cetriolo giapponese (quello lungo, fino e \"sbruzzoloso\") e inseritelo all'interno di un sacchetto di plastica resistente (come quelli per il congelatore). Questo eviterà di \"trovare cetriolini per tutta casa\". Ora, armatevi di matterello e andate a colpire il cetriolo a mazzaroccate fino a quando non si sarà rotto in tanti pezzi irregolari. È proprio questa la tecnica del tataki kyūri: la rottura irregolare permette alla marinatura di entrare bene in profondità all'interno della polpa. A questo punto, con i pezzi di cetriolo ancora all'interno della busta, aggiungiamo tutti i condimenti in egual misura: un cucchiaio di salsa di soia, uno di aceto di riso, uno di olio di sesamo e uno di zucchero. Aggiungete poi un cucchiaino di brodo di pollo in polvere e un'abbondante pioggia di sesamo tostato. Sigillate il sacchetto e dategli \"una bella shakerata\": in questo, la busta aiuta tantissimo a far amalgamare tutti i sapori in modo omogeneo. Non vi resta che versare il contenuto in una ciotolina e servire. Avrete ottenuto un'insalata freschissima e saporita che sarà una grande compagna per la vostra estate!",
+    "instructionsText": "Tritare finemente la cipolla. Scaldare l'olio di semi in una padella a fuoco medio. Aggiungere la cipolla e soffriggere finché non appassisce. Aggiungere la carne macinata mista, condire con sale e pepe. Continuare a cuocere, premendo la carne per rosolarla e sgranarla, finché non è ben cotta. Aggiungere il ketchup e la salsa Worcestershire e saltare per 1-2 minuti finché il liquido in eccesso non evapora. Creare tre incavi nel composto di carne. Rompere un uovo in ciascun incavo. Abbassare la fiamma e cuocere per circa 5 minuti, o finché le uova non raggiungono la cottura desiderata. Mettere il riso caldo nelle ciotole individuali e adagiarvi sopra il composto di carne e uova.",
     "videoIds": [
-      "R5SFTwKcVTU"
+      "SJweMEALMks"
     ],
-    "datePublished": "2026-07-10T15:49:56+02:00"
+    "datePublished": "2025-10-30T12:42:13+01:00"
   },
-  "ricette/antipasti/hiyashi_nasu": {
-    "docId": "ricette/antipasti/hiyashi_nasu",
-    "title": "Hiyashi Nasu",
-    "description": "Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.",
-    "image": "/img/ricette/hiyashi_nasu.jpg",
-    "recipeCategory": "Antipasti",
+  "ricette/gohanmono/nira_shio_kombu_onigiri": {
+    "docId": "ricette/gohanmono/nira_shio_kombu_onigiri",
+    "title": "Nira shio kombu no maze onigiri",
+    "description": "Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.",
+    "image": "/img/ricette/nira_shio_kombu_onigiri.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/nira-shio-kombu-maze-onigiri/",
+    "recipeCategory": "Riso",
     "recipeKeywords": [
-      "katsuobushi",
-      "estivo"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 o 2 Melanzane piccole e sode",
-      "Cipolline verdi",
-      "Salsa di soia",
-      "Katsuobushi"
-    ],
-    "instructionsText": "Sbucciare completamente la melanzana con un pelapatate. Avvolgerla poi molto stretta in un foglio di carta da cucina. Passare la melanzana avvolta sotto l'acqua corrente, bagnando uniformemente la carta. Strizzarla bene per eliminare l'acqua in eccesso. Avvolgere nuovamente il tutto, ben stretto, con della pellicola per alimenti adatta al microonde. Cuocere la melanzana nel microonde per 3 minuti alla massima potenza. Questo metodo è una scorciatoia per la classica cottura al vapore. Appena finita la cottura, scartare immediatamente la melanzana dalla pellicola e dalla carta. Lasciarla raffreddare prima a temperatura ambiente, poi metterla in un contenitore e trasferirla in frigorifero finché non sarà completamente fredda. Prendere la melanzana fredda dal frigo e tagliarla a fette o a tocchetti. Disporla su un piattino. Guarnire con le cipolline affettate finemente, condire con un po' di salsa di soia e completare con una generosa manciata di katsuobushi. Provate assolutamente a rifarlo perché è veramente buono, buono, buono. Itadakimasu!",
-    "videoIds": [],
-    "datePublished": "2025-08-04T10:18:26+02:00"
-  },
-  "ricette/antipasti/hiyayakko": {
-    "docId": "ricette/antipasti/hiyayakko",
-    "title": "Hiyayakko",
-    "description": "Tofu freddo con condimento",
-    "image": "/img/ricette/hiyayakko.jpg",
-    "recipeCategory": "Antipasti",
-    "recipeKeywords": [
-      "katsuobushi",
-      "negi",
-      "estivo"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 panetto di tofu morbido (meglio se silken tofu)",
-      "2-3 cucchiai di salsa ponzu",
-      "Katsuobushi, una manciatina",
-      "Zenzero, grattugiato fresco",
-      "Cipollina verde o negi affettata sottilmente"
-    ],
-    "instructionsText": "Togli il tofu dalla confezione e scolalo delicatamente. Se ha molta acqua, lascialo riposare qualche minuto su carta da cucina per farlo asciugare leggermente, senza romperlo. Taglialo in 2 o 4 pezzi, oppure lascialo intero se lo servi in una sola porzione, e mettilo in una ciotolina o piattino fondo. Versa sopra la salsa ponzu, quanto basta per condirlo ma senza affogarlo. Guarnisci con una grattugiata di zenzero fresco, katsuobushi a piacere, e cipollina verde affettata.",
-    "videoIds": [
-      "LkaGIe4oocQ"
-    ],
-    "datePublished": "2025-02-15T15:15:08+01:00"
-  },
-  "ricette/antipasti/nama_harumaki": {
-    "docId": "ricette/antipasti/nama_harumaki",
-    "title": "Nama Harumaki",
-    "description": "Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki",
-    "image": "/img/ricette/nama_harumaki.jpg",
-    "recipeCategory": "Antipasti",
-    "recipeKeywords": [
-      "kewpie",
-      "teriyaki",
-      "estivo"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Fogli di carta di riso rotondi",
-      "Alette di pollo (o avanzi di pollo arrosto/sfilacciato)",
-      "Salsa Teriyaki (preparata in casa o pronta)",
-      "Mezza carota",
-      "Foglie di senape Mizuna (o in alternativa della comune insalata riccia)",
-      "Maionese Kewpie"
-    ],
-    "instructionsText": "Per il ripieno, iniziamo dalla preparazione del pollo. In questa ricetta utilizziamo delle alette, pre-cuocendole per una decina di minuti in friggitrice ad aria a 160 gradi. Una volta cotte, priviamole delle ossa sfilacciando la carne grossolanamente con le mani. Trasferiamo il pollo sfilacciato in una padella ben calda e versiamo la nostra salsa teriyaki, lasciando sfrigolare e caramellare i pezzetti di carne fino a renderli lucidi, appiccicosi e irresistibili. Passiamo alle verdure. Mondiamo la carota e la tagliamo a bastoncini sottili e regolari (hosogiri). Laviamo accuratamente le foglie di mizuna, una senape giapponese dal sapore leggermente pungente; se non riuscite a trovarla, una normalissima insalata riccia andrà benissimo per replicare la croccantezza necessaria. A questo punto prepariamo la postazione per l'assemblaggio. Prendiamo un foglio di carta di riso e lo inumidiamo delicatamente su ambo i lati con dell'acqua per farlo ammorbidire. Lo stendiamo sul tagliere e iniziamo a comporre il nostro involtino: posizioniamo prima un letto di foglie di mizuna, aggiungiamo una generosa e voluttuosa striscia di maionese Kewpie, adagiamo il pollo teriyaki caramellato e completiamo con i bastoncini di carota. Ora arriva il momento di mettere in pratica la memoria muscolare per chiudere l'involtino. Solleviamo il lembo inferiore della carta di riso coprendo il ripieno e stringendo bene con le dita. Ripieghiamo i bordi laterali verso l'interno per sigillare i lati, dopodiché continuiamo ad arrotolare l'involtino su se stesso esercitando una leggera pressione, fino a chiuderlo completamente in un cilindro compatto. I nostri Nama Harumaki sono pronti da tagliare a metà e gustare, tanto belli da vedere quanto buoni da mangiare.",
-    "videoIds": [
-      "Ls_tcuHzqkQ"
-    ],
-    "datePublished": "2026-03-26T20:17:13+01:00"
-  },
-  "ricette/antipasti/sunomono": {
-    "docId": "ricette/antipasti/sunomono",
-    "title": "Sunomono di Cetrioli e Wakame (con variante al Polpo)",
-    "description": "Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.",
-    "image": "/img/ricette/sunomono.jpg",
-    "recipeCategory": "Antipasti",
-    "recipeKeywords": [
-      "sesame_oil",
+      "rice",
       "sesamo",
-      "wakame",
-      "estivo"
+      "sesame_oil",
+      "kombu",
+      "katsuobushi",
+      "nori",
+      "nira"
     ],
     "recipeYield": null,
     "recipeIngredient": [
-      "1 Cetriolo (se lo trovate, è molto meglio quello giapponese: stretto, lungo e sbruzzoloso)",
-      "Alghe Wakame essiccate",
-      "Polpo già lessato (per la versione \"super lusso\")",
-      "Sushisu (l'aceto per sushi)",
+      "Riso bianco (ben caldo)",
+      "Nira (erba aglina)",
+      "Sesamo",
+      "Olio di sesamo",
+      "Shio kombu (striscioline di alga kombu salata)",
+      "Katsuobushi",
+      "Alga Nori",
+      "Sale q.b."
+    ],
+    "instructionsText": "Iniziamo tritando finemente l'erba aglina (nira) al coltello. In una ciotola capiente, disponiamo il riso cotto, che per questa preparazione deve essere rigorosamente ben caldo. Aggiungiamo in grande abbondanza la nira, il sesamo, un bel giro di olio di sesamo, lo shio kombu e il katsuobushi. Con l'aiuto di una spatola, mischiamo bene tutto il composto. Passiamo ora alla formatura delle nostre magiche polpette di riso giapponesi. È fondamentale avere le mani bagnate e ben salate per evitare che il riso si attacchi e per dare sapidità all'esterno. L'arte dell'onigiri sta nell'appallottolare e \"striangolare\" il composto con delicatezza: non dobbiamo fare una palla appiccicosa, ma dobbiamo assicurarci di mantenerlo arioso e \"fluffoso\" all'interno. Per aiutare gli onigiri a mantenere perfettamente la forma, è consentito e suggerito avvilupparli strettamente nella pellicola da cucina. Li lasciamo riposare così finché non si potranno raffreddare e solidificare a dovere. Il tocco finale è l'alga. Prendiamo un foglio di alga nori e, prestando attenzione, lo passiamo direttamente sopra la fiamma viva del fornello per averla bella croccante. Liberiamo gli onigiri dalla pellicola, li avvolgiamo nella nori appena tostata e la magia è servita.",
+    "videoIds": [
+      "wEFtXLWRuTQ"
+    ],
+    "datePublished": "2026-04-27T08:56:46+02:00"
+  },
+  "ricette/gohanmono/onigiri": {
+    "docId": "ricette/gohanmono/onigiri",
+    "title": "Onigiri: ricetta con tonno e maionese",
+    "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
+    "image": null,
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/onigiri/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "nori",
+      "rice"
+    ],
+    "recipeYield": "2 onigiri",
+    "recipeIngredient": [
+      "1 tazza di Riso per sushi",
+      "1 tazza e un cicinino di più di acqua",
+      "120g di Tonno sott'olio (o al naturale)",
+      "3-4 cucchiai di Maionese (meglio la Kewpie)",
+      "Sale fino",
+      "2 Fogli di Alga Nori"
+    ],
+    "instructionsText": "Sciacqua il riso sotto acqua fredda fino a che l'acqua non risulta limpida. Cuoci il riso con la quantità di acqua indicata, utilizzando una pentola con coperchio o una cuociriso. Una volta cotto, lascia riposare coperto per 10 minuti. Mentre il riso cuoce, prepariamo il ripieno. Scola il tonno molto accuratamente. In una ciotola, mescola il tonno con la maionese fino a ottenere un composto omogeneo e cremoso, ma non eccessivamente liquido. Puoi aggiungere un pizzico di pepe nero o meglio ancora di shichimi togarashi). Tieni una piccola ciotola d'acqua con un pizzico di sale. Bagna le mani con l'acqua salata: questo aiuterà a non far attaccare il riso e a condire l'esterno dell'onigiri. Prendi una porzione di riso cotto, grande piu o meno come una palla da tennis, e appiattiscila nel palmo della mano, creando una conca al centro. Metti un cucchiaio abbondante di ripieno di tonno e maionese nella conca. Copri il ripieno con il riso circostante e sigillalo completamente, poi modella il tutto con entrambe le mani nella classica forma triangolare, premendo delicatamente per compattare. Taglia i fogli di alga nori a strisce (circa 3-4 cm di larghezza). Avvolgi una striscia alla base dell'onigiri, lasciando le estremità rivolte verso l'esterno, per creare un pratico punto in cui afferrare lo snack senza toccare il riso.",
+    "videoIds": [
+      "okzY1FVMwDg"
+    ],
+    "datePublished": "2021-05-23T18:10:27+02:00"
+  },
+  "ricette/gohanmono/onigiri_kimchi_asiago": {
+    "docId": "ricette/gohanmono/onigiri_kimchi_asiago",
+    "title": "Onigiri Kimchi e Asiago",
+    "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
+    "image": "/img/ricette/onigiri_kimchi_asiago.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/onigiri-kimchi-asiago/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "rice",
+      "nori"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Riso bianco cotto al vapore (deve essere bello fumante)",
+      "Kimchi",
+      "Formaggio Asiago",
+      "Alga Nori",
+      "Olio di semi q.b."
+    ],
+    "instructionsText": "Iniziamo la preparazione tritando finemente al coltello il kimchi e grattugiando il formaggio Asiago. In una ciotola capiente, uniamo questi due ingredienti al riso. È fondamentale che il riso sia ancora ben caldo, mi raccomando bello fumante, affinché i sapori si amalgamino perfettamente e il formaggio inizi a sciogliersi. Mescoliamo il composto con gran delicatezza: non vogliamo fare un pappone. Passiamo ora alla formatura. Ci bagniamo ben bene le mani con l'acqua per impedire al riso di appiccicarsi e iniziamo a striangolare il composto, compattandolo fino a dargli la classica forma a triangolo. Non preoccupatevi se all'inizio non vengono dei bellissimi onigiri. Un trucco professionale per assicurarci che tengano bene la forma è avvolgere ogni onigiri con della pellicola da cucina e farli riposare per una mezz'oretta, affinché si compattino bene. Trascorso il tempo di riposo, ungiamo una padella con un po' di olio di semi e la scaldiamo a fuoco basso. Adagiamo delicatamente i nostri onigiri e li facciamo croccare a fiamma bassa da tutti i lati, ma proprio tutti. Per completare, come dei veri professionisti, facciamo croccare la nostra alga nori passandola rapidamente a fiamma viva sul fornello. Capirete che è bella secca quando si spezzerà da sola. Aggiungiamo l'alga all'ultimo momento, a mo' di tovagliolino edibile, in maniera che rimanga bella croccante mentre addentiamo il nostro onigiri filante e saporito.",
+    "videoIds": [
+      "KNOLKWzaFMs"
+    ],
+    "datePublished": "2026-04-01T19:49:18+02:00"
+  },
+  "ricette/gohanmono/onigiri_sakura_ebi": {
+    "docId": "ricette/gohanmono/onigiri_sakura_ebi",
+    "title": "Onigiri ai Sakura Ebi",
+    "description": "Una ricetta deliziosa per preparare i \"maze onigiri\" con Sakura Ebi (microgamberetti rosa), erba cipollina, sesamo e alga shio kombu.",
+    "image": "/img/ricette/onigiri_sakura_ebi.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/onigiri-sakura-ebi/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "rice",
+      "sesamo",
+      "shoyu",
+      "kombu",
+      "sakura ebi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Riso bianco caldo per onigiri",
+      "Sakura Ebi (microgamberetti rosa secchi)",
+      "Erba cipollina fresca tritata",
+      "Semi di Sesamo",
       "Salsa di soia (Shoyu)",
-      "Olio di sesamo (qualche goccia, volendo)",
-      "Semi di sesamo tostati",
-      "Sale fino"
+      "Shio Kombu (alga kombu sotto sale)",
+      "Acqua e sale per la formatura"
+    ],
+    "instructionsText": "Per iniziare, versate il riso caldo appena cotto in una ciotola capiente. Aggiungete i delicati Sakura Ebi, l'erba cipollina fresca tritata, una spolverata di semi di sesamo e un filo di salsa di soia. Con l'aiuto di una spatola (shamoji), mescolate il tutto con cura. È fondamentale utilizzare un movimento \"convettivo\", dal basso verso l'alto, per non schiacciare i chicchi di riso. Aggiungete anche lo shio kombu, che agirà da vero e proprio \"turbo\" per il sapore, donando una spinta di umami incredibile. Mescolate nuovamente fino a distribuire tutti gli ingredienti in modo uniforme. Ora è il momento di formare gli onigiri. Bagnatevi le mani con dell'acqua e salatele abbondantemente. Prelevate una porzione di riso condito (se lo desiderate, potete aggiungere un cuore di prugna umeboshi al centro) e chiudetela delicatamente. Iniziate a \"striangolare\" la polpetta tra i palmi delle mani per darle la classica forma. I vostri onigiri ai Sakura Ebi sono pronti per essere gustati o confezionati per un pranzo fuori casa!",
+    "videoIds": [
+      "3kV_q6itqko"
+    ],
+    "datePublished": "2026-07-02T19:26:45+02:00"
+  },
+  "ricette/gohanmono/oyakodon": {
+    "docId": "ricette/gohanmono/oyakodon",
+    "title": "Oyakodon",
+    "description": "L'Oyakodon e' la carbonara giapponese",
+    "image": "/img/ricette/oyakodon.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/oyakodon/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "mirin",
+      "negi",
+      "rice",
+      "sake",
+      "pollo",
+      "uova",
+      "primi"
+    ],
+    "recipeYield": "1 persona",
+    "recipeIngredient": [
+      "riso bianco",
+      "2 uova grandi",
+      "60 ml dashi",
+      "30 ml di salsa di soia",
+      "60 ml di mirin",
+      "mezza cipolla bianca",
+      "2 cosce di pollo o quantita' equivalente del taglio che preferite",
+      "cipolline o negi o prezzemolo (meglio quello giapponese) per decorare",
+      "2 cucchiai di sake",
+      "olio di semi di arachide"
+    ],
+    "instructionsText": "L'Oyakodon va fatto su una padellina monoporzione, perche' poi lo fai scivolare tutto direttamente sulla ciotola di riso (caldo) Taglia la cipolla a fettine secondo la lunghezza della cipolla, il pollo a cubetti, e le cipolline a rondelle o losanghe. Rompi le uova in una ciotolina, e mescolale delicatamente (senza sbatterle) con le bacchette. Marina il pollo nel sake per 20 minuti. Asciuga bene il pollo e fallo rosolare a fuoco basso girandolo una sola volta quando si e' dorato. Quando e' dorato da entrambi i lati, toglierlo dalla padellina e metterlo da parte. Versa il dashi, il mirin e la salsa di soia nel pentolino, accendi il fuoco, aggiungi le cipolle e fai sobollire a fuoco medio-basso per 4 minuti. A questo punto abbassa la fiamma, e aggiungi il pollo. Fai sobollire per altri 2 minuti, fin quando il pollo non e' completamente cotto e il brodo non si e' ristretto un po'. Alza il fuoco a medio, versa delicatamente 2/3 dell'uovo cercando di coprire tutto. Mischia il resto dell'uovo alle cipolline e mettilo da parte. Fai andare 30-40 secondi a fuoco medio, poi abbassa la fiamma e cuoci un altro minuto, il brodo non si deve essere asciugato. Mischia molto delicatamente, e versa il restante uovo con le cipolline. A questo punto, spegni pure la fiamma e fai cuocere con il calore residuo per un altro minuto. La ricetta originale (come piace a me) prevede che l'uovo resti mezzo crudo e bello bavoso. Trasferisci il contenuto del pentolino direttamente sul riso facendocelo scivolare sopra. Servire caldo.",
+    "videoIds": [],
+    "datePublished": "2021-10-12T12:10:43+02:00"
+  },
+  "ricette/gohanmono/soborodon": {
+    "docId": "ricette/gohanmono/soborodon",
+    "title": "Soboro Don",
+    "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
+    "image": "/img/ricette/soboro_don.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/soboro-don/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "beni_shoga",
+      "mirin",
+      "shoyu",
+      "rice",
+      "sake",
+      "pollo",
+      "uova",
+      "primi"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [
+      "Riso bianco cotto al vapore q.b.",
+      "2 uova",
+      "200g di carne macinata di pollo",
+      "1 cucchiaio di Mirin",
+      "1 cucchiaio di Sake",
+      "2 cucchiai di Salsa di soia (Shoyu)",
+      "Zenzero fresco (una piccola noce)",
+      "Piselli sbollentati (per guarnire)",
+      "Beni Shoga (zenzero rosso marinato) q.b.",
+      "Olio di semi q.b."
+    ],
+    "instructionsText": "Iniziamo occupandoci delle uova, che andranno a formare la prima metà del nostro colorato mosaico. Rompiamo le uova in una ciotola, sbattiamole leggermente con le bacchette e versiamole in una padella scaldata con un filo d'olio. Dobbiamo strapazzarle in modo continuo e veloce, cercando di creare dei grumi piccoli e soffici, senza seccarle troppo. Una volta pronte, trasferiamole su un piatto e teniamole da parte. Nella stessa padella (non serve lavarla), inseriamo la carne macinata di pollo cruda. Aggiungiamo subito i condimenti: il mirin, il sake, la salsa di soia e lo zenzero fresco grattugiato. Accendiamo il fuoco e iniziamo a cuocere sgranando la carne in continuazione con una spatola di legno. Questo passaggio è fondamentale: la carne deve cuocersi sminuzzandosi il più possibile, assorbendo tutti i liquidi della marinatura. Continuiamo la cottura fino a quando il sughetto sul fondo non si sarà quasi completamente asciugato, lasciando il macinato saporito e ben sgranato. Ora arriva il momento più divertente: l'assemblaggio. Prepariamo una ciotola capiente creando una base soffice di riso bianco. Disponiamo le uova strapazzate su una metà della ciotola e il macinato di pollo sull'altra metà. Per separare queste due \"tifoserie\", creiamo una coreografica linea di demarcazione centrale utilizzando i piselli sbollentati. Infine, per dare un tocco di acidità che pulisce il palato e un accento di colore rosso vivo, adagiamo al centro un ciuffetto di beni shoga. Il vostro Soboro Don è pronto per essere ammirato e, soprattutto, divorato!",
+    "videoIds": [
+      "K7zTH4QJgds"
+    ],
+    "datePublished": "2026-03-20T08:32:38+01:00"
+  },
+  "ricette/gohanmono/takenoko_gohan": {
+    "docId": "ricette/gohanmono/takenoko_gohan",
+    "title": "Takenoko Gohan",
+    "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
+    "image": "/img/ricette/takenoko_gohan.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/takenoko_gohan/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "takenoko",
+      "mirin",
+      "rice",
+      "shoyu",
+      "primaverile",
+      "verdure",
+      "primi"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [
+      "2 misurini di Riso (circa 300g)",
+      "120-150g di Germogli di bambù già bolliti",
+      "1 foglio piccolo di Aburaage (tofu fritto sottile)",
+      "Qualche foglia di Kinome (germogli di pepe sansho) per guarnire (opzionale)"
     ],
     "instructionsText": "",
     "videoIds": [],
-    "datePublished": "2025-09-03T20:09:44+02:00"
+    "datePublished": "2026-01-01T16:54:52+01:00"
   },
-  "ricette/antipasti/tofu_natto_kimchi_ponzu": {
-    "docId": "ricette/antipasti/tofu_natto_kimchi_ponzu",
-    "title": "Hiyayakko con Natto e Kimchi",
-    "description": "Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.",
-    "image": "/img/ricette/tofu_natto_kimchi_ponzu.jpg",
-    "recipeCategory": "Antipasti",
+  "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan": {
+    "docId": "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan",
+    "title": "Takenoko to Aburaage no Takikomi Gohan",
+    "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
+    "image": "/img/ricette/takenoko_to_aburaage_no_takikomi_gohan.jpg",
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/takenoko_to_aburaage_no_takikomi_gohan/",
+    "recipeCategory": "Riso",
     "recipeKeywords": [
-      "antipasti",
-      "natto",
-      "tofu",
-      "kimchi",
-      "salsa ponzu"
+      "takenoko",
+      "rice",
+      "shoyu",
+      "mirin",
+      "sake",
+      "negi",
+      "primaverile",
+      "verdure",
+      "primi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 misurino di Riso bianco varietà originario",
+      "Tofu fritto (Aburaage)",
+      "Germogli di bambù (Takenoko)",
+      "1 cucchiaio di Salsa di soia (Shoyu)",
+      "1 cucchiaio di Mirin",
+      "1 cucchiaio di Sake",
+      "1 cucchiaino di Dashi in polvere",
+      "Acqua q.b.",
+      "Cipollotto verde (Negi)"
+    ],
+    "instructionsText": "Per prima cosa ci occupiamo del tofu fritto, che necessita di un passaggio specifico: va lavato abbondantemente con acqua bollente, poi va strizzato con le mani e ben asciugato con della carta assorbente per fargli perdere tutto l'olio in eccesso. Una volta sgrassato, lo tagliamo a fettine sottili. Procediamo tagliando a fette anche il germoglio di bambù e immergiamo la parte verde del cipollotto tagliata a rondelle in una ciotola con acqua e ghiaccio. Passiamo alla preparazione del riso: utilizziamo un misurino preciso di varietà originario e lo laviamo più volte, scolandolo e massaggiandolo sotto l'acqua, finché l'acqua di risciacquo non diventerà completamente trasparente. Quando siamo soddisfatti del risultato, scoliamo bene il riso. Nello stesso misurino del riso uniamo la salsa di soia, il mirin, il sake e il dashi in polvere. A questa miscela di sapori aggiungiamo dell'acqua fresca fino a raggiungere lo stesso esatto volume del riso utilizzato in partenza. Se vogliamo fare più porzioni, basta moltiplicare tutto per il numero di misurini di riso che vogliamo cuocere. A questo punto componiamo il piatto direttamente nel cestello del cuociriso: inseriamo sul fondo il riso pulito, versiamo tutto il liquido e disponiamo sulla superficie i pezzetti di bambù e tofu fritto. Avviamo la cottura e lasciamo compiere la magia. Una volta terminata la cottura, apriamo il coperchio e diamo una bella mescolata al riso, portando in superficie la crosticina che si sarà formata sul fondo. Non ci resta che impiattare in una ciotola, guarnire con le magiche cipolline scolate dall'acqua e ghiaccio, e gustare.",
+    "videoIds": [
+      "2_bqX5GQij0"
+    ],
+    "datePublished": "2026-04-14T15:33:39+02:00"
+  },
+  "ricette/gohanmono/takikomi_gohan": {
+    "docId": "ricette/gohanmono/takikomi_gohan",
+    "title": "Takikomi Gohan",
+    "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
+    "image": null,
+    "categoryId": "gohanmono",
+    "permalink": "/ricette/takikomi_gohan/",
+    "recipeCategory": "Riso",
+    "recipeKeywords": [
+      "mirin",
+      "rice",
+      "shiitake",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
-      "1 panetto di Tofu",
-      "1 confezione di Natto (con le sue bustine di senape e salsa incluse)",
-      "Kimchi",
-      "Salsa Ponzu"
+      "1 tazza di riso",
+      "1 cucchiaio di salsa di soia",
+      "1 cucchiaio di mirin",
+      "1 tazza di dashi",
+      "1 pizzico di sale (un cucchiaino piccolo? Da misurare)",
+      "3-4 shiitake",
+      "Mezza carota a julienne",
+      "pollo/tonno in scatola/varie ed eventuali"
     ],
-    "instructionsText": "1. Posizionate il panetto di tofu in un piattino fondo e praticate una leggera incisione sulla superficie con un coltello. 2. Aprite la confezione di natto, aggiungete la senape e la salsina contenute all'interno, e mescolate vigorosamente con le bacchette finché i fagioli non diventano belli filanti e collosi. 3. Versate il natto appena mescolato direttamente sopra il panetto di tofu. 4. Aggiungete una bella porzione di kimchi sopra il natto. 5. Irrorate il tutto con abbondante salsa ponzu. 6. Il vostro piatto è pronto. Se \"v'aregge\", rifatela e assaggiatela, altrimenti mangiatevi \"una rosetta cor salame\"!",
-    "videoIds": [
-      "Z123fdzaRXU"
-    ],
-    "datePublished": "2026-07-13T12:48:06+02:00"
+    "instructionsText": "Quando lavi il riso poi lascialo a bagno una mezz’ora e poi un quarto d’ora ad asciugare: assorbira’ meglio il condimento Metti gli shiitake a mollo nel dashi tiepido, dopo mezz’ora filtra il tutto, otterrai lo shiitake dashi. Nella risiera metti il riso, il sale (non te lo scordare, molto poco ma ci vuole) la soia e il mirin, lo shiitake dashi (deve essere della stessa quantita’ in volume del riso) e mischia bene, fai depositare il riso e poi sopra metti, a strati, gli ingredienti, dal più duro al piu’ morbido. Accendi la risiera e non toccare, gira solo quando ha finito, e vedrai che ti mangi.",
+    "videoIds": [],
+    "datePublished": "2021-12-09T14:08:28+01:00"
   },
-  "ricette/antipasti/yamitsuki_kyabesu": {
-    "docId": "ricette/antipasti/yamitsuki_kyabesu",
-    "title": "Yamitsuki Kyabesu",
-    "description": "Il cavolo che te da la rota!",
-    "image": "/img/ricette/yamitsuki_kyabesu.jpg",
-    "recipeCategory": "Antipasti",
+  "ricette/itamemono/kinpira_di_daikon_e_carote": {
+    "docId": "ricette/itamemono/kinpira_di_daikon_e_carote",
+    "title": "Kinpira di Daikon e Carote",
+    "description": "Il Kinpira è una ricetta tradizionale giapponese velocissima e vegana, perfetta per recuperare le bucce di daikon e carote saltandole in padella.",
+    "image": "/img/ricette/daikon_kinpira.jpg",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/kinpira-di-daikon-e-carote/",
+    "recipeCategory": "Saltati in padella",
     "recipeKeywords": [
-      "vegan",
+      "daikon",
       "sesame_oil",
-      "sesamo"
+      "sake",
+      "mirin",
+      "shoyu",
+      "sesamo",
+      "verdure",
+      "contorni",
+      "vegan"
     ],
     "recipeYield": null,
     "recipeIngredient": [
-      "Un quarto abbondante di Cavolo cappuccio",
-      "1 cucchiaio di Olio di sesamo",
-      "Una manciata di Semi di sesamo tostati",
-      "1 cucchiaino di Sale",
-      "1 cucchiaino di Brodo vegetale in polvere (in sostituzione del Kombucha in polvere)"
+      "Bucce di daikon",
+      "Bucce di carota",
+      "Olio di sesamo",
+      "Un goccio di Sake",
+      "Mirin",
+      "Salsa di soia (Shoyu)",
+      "1 cucchiaio di zucchero (opzionale)",
+      "Sesamo tostato"
     ],
-    "instructionsText": "Prendere un contenitore di plastica con coperchio. Tagliare il cavolo cappuccio a quadratoni grossolani, senza essere troppo precisi, e separare le foglie con le mani. Mettere il cavolo tagliato nel contenitore. Aggiungere direttamente sul cavolo un cucchiaio di olio di sesamo, il brodo granulare, il sale e una generosa manciata di semi di sesamo. Chiudere il contenitore con il suo coperchio. Adesso arriva la parte divertente: shakerare fortissimo per qualche secondo, in modo da distribuire uniformemente il condimento e ammorbidire leggermente il cavolo. Aprire, trasferire in una ciotola e servire subito. È già pronta.",
-    "videoIds": [],
-    "datePublished": "2025-10-01T15:36:23+02:00"
+    "instructionsText": "Per cominciare, prendete le bucce del daikon e della carota che vi sono avanzate e tagliatele a julienne. In una padella, versate un filo di olio di sesamo e fatelo scaldare. Aggiungete le vostre verdure a julienne e spadellate fino a farle appassire per bene. A questo punto, sfumate con un goccio di sake, dopodiché aggiungete il mirin e la salsa di soia. Se vi piace un contrasto più agrodolce, potete aggiungere anche un bel cucchiaio di zucchero. Continuate a cuocere dando un paio di spadellate finché i liquidi non si saranno assorbiti quasi completamente. Quando la salsa si è assorbita, aggiungete una pioggia di sesamo tostato e mescolate. Trasferite il Kinpira in una bella ciotolina, dategli \"un'acchittata\" e completate con un altro po' di sesamo in superficie. Il vostro piatto antispreco è pronto per essere gustato! Se ti piace il kinpira, prova anche la versione classica, il kinpira di gobo.",
+    "videoIds": [
+      "yO20Egoclpw"
+    ],
+    "datePublished": "2026-06-21T22:45:09+02:00"
   },
-  "ricette/fish/sudako_negi_vapore": {
-    "docId": "ricette/fish/sudako_negi_vapore",
-    "title": "Sudako con Negi al Vapore",
-    "description": "Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero",
+  "ricette/itamemono/kinpira_gobo": {
+    "docId": "ricette/itamemono/kinpira_gobo",
+    "title": "Kinpira Gobo",
+    "description": "Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.",
+    "image": "/img/ricette/kinpira_gobo.jpg",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/kinpira_gobo/",
+    "recipeCategory": "Saltati in padella",
+    "recipeKeywords": [
+      "gobo",
+      "sesame_oil",
+      "shoyu",
+      "mirin",
+      "sesamo",
+      "verdure",
+      "vegan",
+      "contorni"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [
+      "1/4 di radice di gobo (bardana)",
+      "1 carota",
+      "1 cucchiaio di olio di sesamo",
+      "1 cucchiaio e ½ di salsa di soia",
+      "1 cucchiaino di zucchero",
+      "1 cucchiaio di mirin",
+      "q.b. di peperoncino rosso secco a rondelle (opzionale)",
+      "1 cucchiaio di semi di sesamo"
+    ],
+    "instructionsText": "Iniziate la preparazione pulendo le verdure e tagliandole in modo molto sottile, ricavando una julienne sia dalla carota che dalla radice di gobo. Mettete una padella sul fuoco, versate un bel giro di olio di sesamo e fatevi saltare le verdure tagliate a julienne. Una volta che avranno iniziato ad ammorbidirsi, insaporite il tutto aggiungendo la salsa di soia, lo zucchero e il mirin. Fate saltare bene il tutto in padella per far assorbire i condimenti alle verdure. Se lo desiderate, potete aggiungere alla preparazione del peperoncino rosso, che conferirà una nota piccante al piatto. Una volta pronte e ben caramellate, trasferite le verdure in una piccola ciotola e completate il vostro Kinpira con una bella spolverata di semi di sesamo prima di servire.",
+    "videoIds": [
+      "YX9zj6b2YR0"
+    ],
+    "datePublished": "2026-09-21T14:56:29+02:00"
+  },
+  "ricette/itamemono/mugen_oba_nasu": {
+    "docId": "ricette/itamemono/mugen_oba_nasu",
+    "title": "Mugen Oba Nasu",
+    "description": "Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.",
     "image": null,
-    "recipeCategory": "Pesce",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/mugen_oba_nasu/",
+    "recipeCategory": "Saltati in padella",
     "recipeKeywords": [
-      "negi",
-      "shoyu"
+      "sesamo",
+      "shiso",
+      "verdure",
+      "contorni"
     ],
     "recipeYield": null,
     "recipeIngredient": [
-      "Moscardini (Iidako)",
-      "Negi (cipollotti lunghi o porri giapponesi)",
-      "Sale abbondante per la pulizia",
-      "Pepe nero"
+      "2 Melanzane grandi (circa 300g)",
+      "5 foglie di Shiso",
+      "1 cucchiaio di Olio vegetale"
     ],
-    "instructionsText": "Metti i moscardini in una ciotola di terracotta (o una ciotola capiente). Aggiungi abbondante sale e massaggiali con cura ed energia. Fallo finché non ti sembra di star esagerando: quella è la quantità giusta di frizione. Sciacquali molto bene sotto l'acqua corrente per rimuovere tutto il sale e le impurità. Porta a bollore una pentola d'acqua e aggiungi sale. Immergi i moscardini tenendoli per la testa e bagnando prima solo le punte dei tentacoli ripetutamente (\"choi choi\"). Facendo così, i tentacoli si arricceranno verso l'esterno e prenderanno una bella forma una volta cotti. Quando la testa diventa dura e compatta al tatto, sono pronti. Scolali. Prendi il negi e taglialo diagonalmente a pezzi grossolani. Mettili in un cestello per la cottura al vapore e cuocili finché non diventano teneri e dolci. Nel frattempo prepara la salsa: in un pentolino metti un cucchiaio di zucchero e il doppio della quantità di aceto. Scalda leggermente solo per far sciogliere lo zucchero. Lascia raffreddare e aggiungi una piccolissima quantità di shoyu. Taglia i moscardini bolliti a pezzi facili da mangiare (la tecnica di taglio dipende dai gusti). Impiattamento: disponi il negi cotto al vapore sul fondo del piatto, spargi sopra i pezzi di moscardino. Condisci versando la salsa agrodolce (amazu) e completa con una spolverata di pepe nero. Itadakimasu!",
+    "instructionsText": "In una ciotola capiente, unire tutti gli ingredienti per la salsa: salsa di soia, aceto, zucchero, brodo granulare, aglio, zenzero e semi di sesamo. Mescolare bene e mettere da parte. Rimuovere il gambo dalle foglie di shiso e tagliarle a julienne. Tagliare le melanzane: rimuovere il picciolo, dividerle a metà per il lungo e poi tagliare ogni metà in 3 o 4 spicchi a forma di ventaglio. Immergere gli spicchi in acqua per 5-10 minuti per eliminare l'amaro, quindi scolarli e asciugarli molto bene. Mettere le melanzane asciutte in una padella, aggiungere l'olio e mescolare per ungerle uniformemente. Cuocere a fuoco medio, prima dal lato della buccia e poi su tutti i lati, finché non saranno tenere e ben dorate. Trasferire le melanzane ancora calde direttamente nella ciotola con la salsa. Aggiungere la maggior parte dello shiso (tenendone un po' da parte per la guarnizione) e mescolare bene il tutto. Impiattare subito e guarnire con lo shiso rimasto.",
     "videoIds": [],
-    "datePublished": "2025-12-14T11:29:36+01:00"
+    "datePublished": "2025-10-27T22:43:02+01:00"
   },
-  "ricette/fish/teriyaki_salmon": {
-    "docId": "ricette/fish/teriyaki_salmon",
-    "title": "Salmone teriyaki: ricetta in padella",
-    "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
-    "image": "/img/ricette/teriyaki_salmon.webp",
-    "recipeCategory": "Pesce",
+  "ricette/itamemono/nasu_niku_miso": {
+    "docId": "ricette/itamemono/nasu_niku_miso",
+    "title": "Nasu no Niku Miso",
+    "description": "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco.",
+    "image": "/img/ricette/nasu_niku_miso.jpg",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/nasu-no-niku-miso/",
+    "recipeCategory": "Saltati in padella",
     "recipeKeywords": [
-      "sake"
+      "nasu",
+      "miso",
+      "shiso",
+      "sesamo",
+      "shoyu",
+      "mirin",
+      "sake",
+      "carne",
+      "verdure",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
-      "Salmone",
-      "Sale",
-      "Pepe nero appena macinato",
-      "Farina bianca",
-      "Olio da cucina o burro",
-      "1 cucchiaio di sake",
-      "Salsa Teriyaki"
+      "1 Melanzana",
+      "Carne macinata (di maiale o mista)",
+      "Mirin",
+      "Sake",
+      "Salsa di soia (Shoyu)",
+      "Aglio tritato",
+      "Zenzero tritato",
+      "1 cucchiaio di Miso",
+      "Foglie di Shiso",
+      "Sesamo tostato"
     ],
-    "instructionsText": "Condire il salmone con sale e pepe nero appena macinato, poi passarlo leggermente nella farina bianca. Scaldare l'olio da cucina o il burro in una padella e cuocere il salmone per 3 minuti da un lato fino a doratura. Girare il salmone, aggiungere 1 cucchiaio di sake e coprire la padella per cuocere per altri 3 minuti. Rimuovere il coperchio, versare la salsa Teriyaki e cospargere il salmone con la salsa per ricoprirlo uniformemente.",
-    "videoIds": [],
-    "datePublished": "2021-08-13T18:10:22+02:00"
+    "instructionsText": "Per prima cosa, tagliate la melanzana in pezzi irregolari (taglio rangiri) e mettetela a cuocere in una padella con un filo di olio di semi. Quando i pezzi si saranno ammorbiditi e dorati, toglieteli dal fuoco e teneteli da parte. Nella stessa padella, mettete a cuocere la carne macinata. Conditela con con mirin, sake e salsa di soia, ed aggiungiamo un trito di aglio e zenzero. Aggiungiamo un bel cucchiaio di miso, aiutandoci con un po' d'acqua per farlo sciogliere bene. Spadellate vigorosamente fino a quando la carne sarà ben rosolata e saporita. A questo punto, riunite le melanzane cotte in precedenza alla carne e saltate tutto insieme per far amalgamare i sapori. Ed ecco pronto il vostro Nasu no niku miso, una preparazione tipica di carne macinata al miso e melanzane. Guarnite con delle foglie di shiso tagliate finemente e concludete con una bella grattata di sesamo tostato, e gustatela con una bella ciotola di riso bianco!",
+    "videoIds": [
+      "oMWKn_h63x4"
+    ],
+    "datePublished": "2026-07-30T18:00:47+02:00"
+  },
+  "ricette/itamemono/shiitake_no_miso_itame": {
+    "docId": "ricette/itamemono/shiitake_no_miso_itame",
+    "title": "Shiitake no Miso Itame",
+    "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+    "image": "/img/ricette/shiitake_no_miso_itame.jpg",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/shiitake_no_miso_itame/",
+    "recipeCategory": "Saltati in padella",
+    "recipeKeywords": [
+      "shiitake",
+      "miso",
+      "mirin",
+      "sake",
+      "vegan",
+      "verdure",
+      "contorni"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Funghi shiitake freschi q.b.",
+      "1 spicchio d'aglio",
+      "Olio di semi q.b.",
+      "Sake q.b. (per sfumare)",
+      "Cipollotto tritato finemente q.b. (per guarnire)",
+      "2 parti di miso bianco",
+      "1 parte di mirin",
+      "1 parte di sake"
+    ],
+    "instructionsText": "Pulisci i funghi shiitake freschi eliminando il gambo e tagliali a fette piuttosto spesse. In una ciotolina mescola con una frusta 2 parti di miso bianco, 1 parte di mirin e 1 parte di sake fino a ottenere una salsa liscia e omogenea. Schiaccia lo spicchio d'aglio, mettilo in una padella con un filo di olio di semi e scalda a fuoco bassissimo per ottenere un olio aromatizzato istantaneo. Aggiungi i funghi shiitake in padella e mescola per ungerli bene su tutti i lati. Alza la fiamma al massimo e salta i funghi per circa 40 secondi, quindi sfuma con un goccio di sake e lascia cuocere per altri 20 secondi. Spegni il fuoco, versa la salsa al miso nella padella e manteca rapidamente sfruttando il calore residuo finché i funghi non risultano ben glassati. Impiatta i funghi ben caldi e completa con una manciata di cipollotto fresco tritato.",
+    "videoIds": [
+      "bvqFXW57a9E"
+    ],
+    "datePublished": "2026-11-30T17:52:13+01:00"
+  },
+  "ricette/itamemono/takenoko_niku_miso": {
+    "docId": "ricette/itamemono/takenoko_niku_miso",
+    "title": "Takenoko e Niku Miso",
+    "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
+    "image": "/img/ricette/takenoko_niku_miso.jpg",
+    "categoryId": "itamemono",
+    "permalink": "/ricette/takenoko-niku-miso/",
+    "recipeCategory": "Saltati in padella",
+    "recipeKeywords": [
+      "takenoko",
+      "sesame_oil",
+      "miso",
+      "negi",
+      "primaverile",
+      "carne",
+      "verdure",
+      "secondi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Germoglio di bambù (Takenoko) precotto e tagliato a fette",
+      "Carne trita di pollo o di maiale",
+      "1 spicchio d'aglio",
+      "Un pezzo di zenzero fresco",
+      "Olio di sesamo",
+      "1 cucchiaio di Miso",
+      "1 cucchiaio di salsa Tonkatsu (sostituibile con un sacco di altre salse)",
+      "Cipolline (Negi)",
+      "Olio al sesamo piccante (Raiu)"
+    ],
+    "instructionsText": "Per iniziare, sgrattugiamo finemente uno spicchio d'aglio e un pezzetto di zenzero fresco per creare la nostra base aromatica. In un padellino, scaldiamo dolcemente un po' di olio di sesamo e uniamo la nostra base di aglio e zenzero. Aggiungiamo la carne trita (che può essere di pollo o di maiale, a vostra scelta) e le fettine di takenoko. : A questo punto inseriamo i condimenti principali: un cucchiaio di miso e un cucchiaio di salsa tonkatsu. Procediamo con delle spadellate vigorose nel movimento ma sempre a fiamma dolce, lasciando che i liquidi si restringano piano e vengano assorbiti dalla carne e dal bambù. Una volta che il piatto è ben caramellato e ristretto, lo trasferiamo in una ciotola per servirlo. Per completare l'opera, guarniamo con le immancabili cipolline fresche tritate e aggiungiamo qualche goccia di raiu, l'olio al sesamo piccante che farà impazzire le vostre papille gustative. Buon appetito, o per meglio dire, Itadakimasu!",
+    "videoIds": [
+      "0CdyqA8cCfQ"
+    ],
+    "datePublished": "2026-06-08T12:56:37+02:00"
   },
   "ricette/menrui/bukkake_udon": {
     "docId": "ricette/menrui/bukkake_udon",
     "title": "Bukkake Udon",
     "description": "Udon freddi con condimento versato sopra.",
     "image": "/img/ricette/bukkake_udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/bukkake_udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
       "daikon",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -374,13 +1090,17 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Hiyashi Tori Dashi Somen",
     "description": "Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.",
     "image": null,
+    "categoryId": "menrui",
+    "permalink": "/ricette/hiyashi_tori_dashi_somen/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "kombu",
       "mirin",
       "sake",
       "shiso",
-      "estivo"
+      "estivo",
+      "pollo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
@@ -393,6 +1113,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Natto Soba",
     "description": "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie",
     "image": "/img/ricette/natto_soba.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/natto_soba/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "katsuobushi",
@@ -401,7 +1123,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "negi",
       "nori",
       "soba",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -421,13 +1144,17 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Niku Udon",
     "description": "Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.",
     "image": "/img/ricette/niku_udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/niku_udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
       "shoyu",
       "tsuyu",
       "sesame_oil",
-      "negi"
+      "negi",
+      "manzo",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -452,12 +1179,15 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Somen Freddi con Tororo e Lime",
     "description": "Una ricetta estiva freschissima e \"neba neba\", a base di somen ghiacciati, nagaimo grattugiato, tuorlo crudo e lime.",
     "image": "/img/ricette/somen_tororo_lime.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/somen-tororo-lime/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "somen",
       "tororo",
       "nagaimo",
-      "ponzu"
+      "ponzu",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -480,6 +1210,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Tamago Ankake Udon",
     "description": "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso.",
     "image": "/img/ricette/tamago_ankake_udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/tamago_ankake_udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
@@ -487,7 +1219,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "dashi",
       "potato_starch",
-      "negi"
+      "negi",
+      "uova",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [],
@@ -502,13 +1236,16 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Tōfu remon kurīmu sōmen",
     "description": "Una ricetta vegana fresca e avvolgente, dove i classici somen giapponesi vengono serviti con una ricca crema fredda a base di tofu e limone.",
     "image": "/img/ricette/tofu_remon_kurimu_somen.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/tofu-remon-kurimu-somen/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "tofu",
       "shoyu",
       "limone",
       "somen",
-      "vegan"
+      "vegan",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -533,13 +1270,16 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Tomato to Tsuna no Hiyashi Somen",
     "description": "Una ricetta estiva semplicissima e velocissima, un mix perfetto tra i sapori mediterranei e la dispensa giapponese.",
     "image": "/img/ricette/somen_freddi_tonno_pomodoro.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/tomato-tsuna-hiyashi-somen/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "somen",
       "tsuyu",
       "shiso",
       "kombu",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -562,8 +1302,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Tori dashi no nyūmen",
     "description": "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese",
     "image": "/img/ricette/tori-dashi-nyumen.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/tori_dashi_no_nyumen/",
     "recipeCategory": "Noodles",
-    "recipeKeywords": [],
+    "recipeKeywords": [
+      "pollo",
+      "primi"
+    ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
       "Ossa di pollo (circa 300-400g, come ali o carcasse)",
@@ -587,6 +1332,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Tororo Natto Shiso Udon",
     "description": "Una ricetta estiva veloce, nutriente e ricca di consistenze uniche grazie al contrasto tra il cremoso tororo e il natto.",
     "image": "/img/ricette/tororo-natto-shiso-udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/tororo-natto-shiso-udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
@@ -595,7 +1342,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "shiso",
       "negi",
       "shoyu",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -617,12 +1365,15 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Udon con Burro e Salsa di Soia",
     "description": "Il comfort food perfetto, l'equivalente giapponese del nostro \"burro e parmigiano\".",
     "image": "/img/ricette/udon_burro_e_shoyu.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/udon_burro_e_shoyu/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
       "katsuobushi",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -641,9 +1392,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Udon fatti in casa",
     "description": "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa.",
     "image": "/img/ricette/udon_fatti_in_casa.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/udon_fatti_in_casa/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
-      "udon"
+      "udon",
+      "vegan",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [],
@@ -656,12 +1411,16 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Yaki Udon",
     "description": "Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.",
     "image": "/img/ricette/yaki_udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/yaki-udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "shoyu",
       "mirin",
       "katsuobushi",
-      "beni_shoga"
+      "beni_shoga",
+      "maiale",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -688,11 +1447,15 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
     "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
     "image": "/img/ricette/yakisoba.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/yakisoba/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "aonori",
       "katsuobushi",
-      "shiitake"
+      "shiitake",
+      "maiale",
+      "primi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -715,12 +1478,15 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Zaru Soba",
     "description": "Spaghetti di grano saraceno freddi",
     "image": "/img/ricette/zaru_soba.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/zaru_soba/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "daikon",
       "kizami_nori",
       "nori",
-      "estivo"
+      "estivo",
+      "primi"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [
@@ -737,12 +1503,15 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Zaru Udon",
     "description": "Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.",
     "image": "/img/ricette/zaru_udon.jpg",
+    "categoryId": "menrui",
+    "permalink": "/ricette/zaru-udon/",
     "recipeCategory": "Noodles",
     "recipeKeywords": [
       "udon",
       "estivo",
       "kizami_nori",
-      "nori"
+      "nori",
+      "primi"
     ],
     "recipeYield": "1 persona",
     "recipeIngredient": [
@@ -757,11 +1526,94 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-08-09T14:15:07+02:00"
   },
+  "ricette/mushimono/chawanmushi": {
+    "docId": "ricette/mushimono/chawanmushi",
+    "title": "Chawanmushi",
+    "description": "Budino di uova cotto al vapore",
+    "image": "/img/ricette/chawanmushi.jpg",
+    "categoryId": "mushimono",
+    "permalink": "/ricette/chawanmushi/",
+    "recipeCategory": "Al vapore",
+    "recipeKeywords": [
+      "ginnan",
+      "mirin",
+      "sake",
+      "shiitake",
+      "uova",
+      "antipasti"
+    ],
+    "recipeYield": "4 persone",
+    "recipeIngredient": [
+      "120 ml di uovo, io uso 3 rossi e bianchi q.b. per arrivare a 120 ml",
+      "360 ml di dashi (rapporto di 3:1 con le uova)",
+      "30 ml di salsa di soia (meglio se chiara)",
+      "20 ml di mirin",
+      "20 ml di sake (opzionale)",
+      "un pizzico di sale"
+    ],
+    "instructionsText": "Unire in una ciotola le uova, con il dashi, il mirin, la salsa di soia (se si vuole, il sake) e il sale. Mescolare bene con luna frusta, cercando di non incorporare aria. Setacciare il composto con un colino a maglie strette in un'altra ciotola, e versare il composto nelle ciotoline di ceramica. Mettere nelle ciotoline uno o due gamberi, un paio di ginnan, e un fungo shiitake fatto a fettine. Versare il composto nelle ciotoline, e coprire con un foglio di alluminio. Mettere le ciotoline nella pentola per il vapore, e cuocere a circa 90 gradi per 10 minuti. La cosa piu' semplice per mantenere la temperatura é mettere una bacchetta tra il coperchio e la pentola, per tenere il coperchio socchiuso. Tenere la fiamma appena sufficiente a far sobbollire l'acqua. A questo punto si possono aggiungere altre decorazioni, come l'edamame, o un gambero o delle capesante fatte a fettine, e cuocere per altri 2 minuti. Altrimenti, si puo' cuocere per 12-13 minuti senza aggiungere nulla. Spegnere il fuoco, e lasciare riposare per 7-8 minuti. A questo punto aggiungere un po' di prezzemolo o cipolline, e servire caldo. Alternativamente, si puo' mettere in frigorifero e gustare freddo, con del buon vino bianco o del sake.",
+    "videoIds": [
+      "koIokEwbbMQ"
+    ],
+    "datePublished": "2025-10-27T22:43:02+01:00"
+  },
+  "ricette/mushimono/hiyashi_nasu": {
+    "docId": "ricette/mushimono/hiyashi_nasu",
+    "title": "Hiyashi Nasu",
+    "description": "Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.",
+    "image": "/img/ricette/hiyashi_nasu.jpg",
+    "categoryId": "mushimono",
+    "permalink": "/ricette/hiyashi_nasu/",
+    "recipeCategory": "Al vapore",
+    "recipeKeywords": [
+      "katsuobushi",
+      "estivo",
+      "verdure",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 o 2 Melanzane piccole e sode",
+      "Cipolline verdi",
+      "Salsa di soia",
+      "Katsuobushi"
+    ],
+    "instructionsText": "Sbucciare completamente la melanzana con un pelapatate. Avvolgerla poi molto stretta in un foglio di carta da cucina. Passare la melanzana avvolta sotto l'acqua corrente, bagnando uniformemente la carta. Strizzarla bene per eliminare l'acqua in eccesso. Avvolgere nuovamente il tutto, ben stretto, con della pellicola per alimenti adatta al microonde. Cuocere la melanzana nel microonde per 3 minuti alla massima potenza. Questo metodo è una scorciatoia per la classica cottura al vapore. Appena finita la cottura, scartare immediatamente la melanzana dalla pellicola e dalla carta. Lasciarla raffreddare prima a temperatura ambiente, poi metterla in un contenitore e trasferirla in frigorifero finché non sarà completamente fredda. Prendere la melanzana fredda dal frigo e tagliarla a fette o a tocchetti. Disporla su un piattino. Guarnire con le cipolline affettate finemente, condire con un po' di salsa di soia e completare con una generosa manciata di katsuobushi. Provate assolutamente a rifarlo perché è veramente buono, buono, buono. Itadakimasu!",
+    "videoIds": [],
+    "datePublished": "2025-08-04T10:18:26+02:00"
+  },
+  "ricette/mushimono/sudako_negi_vapore": {
+    "docId": "ricette/mushimono/sudako_negi_vapore",
+    "title": "Sudako con Negi al Vapore",
+    "description": "Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero",
+    "image": null,
+    "categoryId": "mushimono",
+    "permalink": "/ricette/sudako_negi_vapore/",
+    "recipeCategory": "Al vapore",
+    "recipeKeywords": [
+      "negi",
+      "shoyu",
+      "pesce",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Moscardini (Iidako)",
+      "Negi (cipollotti lunghi o porri giapponesi)",
+      "Sale abbondante per la pulizia",
+      "Pepe nero"
+    ],
+    "instructionsText": "Metti i moscardini in una ciotola di terracotta (o una ciotola capiente). Aggiungi abbondante sale e massaggiali con cura ed energia. Fallo finché non ti sembra di star esagerando: quella è la quantità giusta di frizione. Sciacquali molto bene sotto l'acqua corrente per rimuovere tutto il sale e le impurità. Porta a bollore una pentola d'acqua e aggiungi sale. Immergi i moscardini tenendoli per la testa e bagnando prima solo le punte dei tentacoli ripetutamente (\"choi choi\"). Facendo così, i tentacoli si arricceranno verso l'esterno e prenderanno una bella forma una volta cotti. Quando la testa diventa dura e compatta al tatto, sono pronti. Scolali. Prendi il negi e taglialo diagonalmente a pezzi grossolani. Mettili in un cestello per la cottura al vapore e cuocili finché non diventano teneri e dolci. Nel frattempo prepara la salsa: in un pentolino metti un cucchiaio di zucchero e il doppio della quantità di aceto. Scalda leggermente solo per far sciogliere lo zucchero. Lascia raffreddare e aggiungi una piccolissima quantità di shoyu. Taglia i moscardini bolliti a pezzi facili da mangiare (la tecnica di taglio dipende dai gusti). Impiattamento: disponi il negi cotto al vapore sul fondo del piatto, spargi sopra i pezzi di moscardino. Condisci versando la salsa agrodolce (amazu) e completa con una spolverata di pepe nero. Itadakimasu!",
+    "videoIds": [],
+    "datePublished": "2025-12-14T11:29:36+01:00"
+  },
   "ricette/nimono/chikuzenni": {
     "docId": "ricette/nimono/chikuzenni",
     "title": "Chikuzenni",
     "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
     "image": "/img/ricette/chikuzenni.jpg",
+    "categoryId": "nimono",
+    "permalink": "/ricette/chikuzenni/",
     "recipeCategory": "Stufati",
     "recipeKeywords": [
       "secondi",
@@ -800,6 +1652,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Daikon no Nimono",
     "description": "Una ricetta gourmet per preparare il daikon stufato, rendendolo tenero, dolce e ricco di umami.",
     "image": "/img/ricette/daikon_no_nimono.jpg",
+    "categoryId": "nimono",
+    "permalink": "/ricette/daikon-no-nimono/",
     "recipeCategory": "Stufati",
     "recipeKeywords": [
       "daikon",
@@ -807,7 +1661,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "verdure",
       "stufati",
       "vegan",
-      "vegetarian"
+      "vegetarian",
+      "contorni"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -829,12 +1684,16 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Kabocha no Nimono",
     "description": "La zucca giapponese stufata, un classico contorno autunnale vegano",
     "image": "/img/ricette/kabocha_no_nimono.jpg",
+    "categoryId": "nimono",
+    "permalink": "/ricette/kabocha-no-nimono/",
     "recipeCategory": "Stufati",
     "recipeKeywords": [
       "vegan",
       "mirin",
       "sake",
-      "autunnale"
+      "autunnale",
+      "verdure",
+      "contorni"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -856,6 +1715,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Buta Kaku-ni",
     "description": "Pancia di maiale cotta lentamente in salsa di soia",
     "image": "/img/ricette/kakuni.jpg",
+    "categoryId": "nimono",
+    "permalink": "/ricette/buta_kakuni/",
     "recipeCategory": "Stufati",
     "recipeKeywords": [
       "daikon",
@@ -863,7 +1724,9 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "mirin",
       "negi",
       "sake",
-      "invernale"
+      "invernale",
+      "maiale",
+      "secondi"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -886,10 +1749,14 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Nikujaga",
     "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
     "image": "/img/ricette/nikujaga.jpg",
+    "categoryId": "nimono",
+    "permalink": "/ricette/nikujaga/",
     "recipeCategory": "Stufati",
     "recipeKeywords": [
       "mirin",
-      "invernale"
+      "invernale",
+      "manzo",
+      "secondi"
     ],
     "recipeYield": "4 persone",
     "recipeIngredient": [
@@ -909,11 +1776,76 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-01-21T15:12:45+01:00"
   },
+  "ricette/nomimono/shogayu": {
+    "docId": "ricette/nomimono/shogayu",
+    "title": "Shogayu",
+    "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+    "image": "/img/ricette/shogayu.jpg",
+    "categoryId": "nomimono",
+    "permalink": "/ricette/shogayu/",
+    "recipeCategory": "Bevande",
+    "recipeKeywords": [
+      "invernale",
+      "tradizionale",
+      "vegetarian"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [],
+    "instructionsText": "Pela un pezzo generoso di zenzero fresco e grattugialo finemente con l'oroshigane, poi trasferiscilo in un pentolino raccogliendo anche tutto il succo rilasciato. Unisci le due tazze d'acqua nel pentolino e scalda a fuoco dolce. Nel frattempo sciogli il cucchiaio di fecola di patate in poca acqua fredda in una ciotolina, mescolando fino a ottenere un composto liscio. Appena l'acqua nel pentolino inizia a sobbollire, versa a filo il composto di fecola di patate mescolando in modo che la bevanda diventi leggermente vellutata. Aggiungi i due cucchiai di miele, dai un'ultima mescolata, versa nelle tazze e completa ciascuna con una fettina di limone prima di servire.",
+    "videoIds": [
+      "5G_gZjRIQqg"
+    ],
+    "datePublished": "2026-12-07T18:34:08+01:00"
+  },
+  "ricette/okashi/oshiruko": {
+    "docId": "ricette/okashi/oshiruko",
+    "title": "Oshiruko",
+    "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
+    "image": "/img/ricette/oshiruko.jpg",
+    "categoryId": "okashi",
+    "permalink": "/ricette/oshiruko/",
+    "recipeCategory": "Dolci",
+    "recipeKeywords": [
+      "azuki",
+      "mochi",
+      "vegan",
+      "dolci"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [],
+    "instructionsText": "Per iniziare, dobbiamo applicare una tecnica giapponese chiamata shibunuki, che serve per levare il sapore amaro dai fagioli. Facciamo bollire gli azuki in acqua per un paio di minuti, dopodiché scartiamo completamente quest'acqua. A questo punto, rimettiamo i fagioli in pentola e aggiungiamo il nostro litro di acqua fresca. Lasciamo sobbollire il tutto per 30-40 minuti, finché i fagioli non diventano così teneri da potersi schiacciare facilmente tra le dita. Solo ora possiamo aggiungere i condimenti: versiamo lo zucchero di canna e il pizzico di sale. Lasciamo restringere la zuppa sul fuoco, prendendocela comoda e schiumando le impurità in superficie, fino a farle assumere la consistenza densa che desideriamo. Ora arriva il momento preferito: grigliare i mochi! Posizioniamo questi panetti dall'apparenza innocua su una griglia rovente. Vedrete che si gonfieranno, diventando mortalmente tenerosi e acquisendo una consistenza collosa e tenace, molto simile a quella del formaggio fuso. Non ci resta che servire: versiamo la zuppa di azuki caldissima in una ciotola di legno e vi adagiamo dentro il mochi grigliato. Attenzione a masticarlo molto bene prima di deglutire!",
+    "videoIds": [
+      "0Mcg9AhAKbQ"
+    ],
+    "datePublished": "2026-05-21T14:55:29+02:00"
+  },
+  "ricette/okashi/warabi_mochi": {
+    "docId": "ricette/okashi/warabi_mochi",
+    "title": "Warabi Mochi",
+    "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
+    "image": "/img/ricette/warabi_mochi.jpg",
+    "categoryId": "okashi",
+    "permalink": "/ricette/warabi-mochi/",
+    "recipeCategory": "Dolci",
+    "recipeKeywords": [
+      "wagashi",
+      "potato_starch",
+      "vegan",
+      "dolci"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [],
+    "instructionsText": "Versate tutti gli ingredienti direttamente in una padella e mescolate per sciogliere eventuali grumi. Accendete il fuoco e, a fuoco basso, fate addensare lentamente mescolando costantemente. Quando diventa denso e inizia a solidificarsi, spegnete il fuoco e continuate a mescolare per circa 30 secondi. Preparate una ciotola con acqua e ghiaccio e trasferiteci dentro il composto. Aspettate che si raffreddi per poterlo toccare senza scottarvi. Da dentro l'acqua staccate i mochi della dimensione che preferite con le mani e riponeteli in un vassoio o piatto. Fateli raffreddare in frigo per almeno 10 minuti. Spolverateli con del kinako o del matcha, versateci sopra abbondante kuromitsu o sciroppo d'acero e gustateli freddi in una calda giornata estiva. — Aki",
+    "videoIds": [],
+    "datePublished": "2026-07-24T17:48:00+02:00"
+  },
   "ricette/preparazioni_di_base/brodi/dashi": {
     "docId": "ricette/preparazioni_di_base/brodi/dashi",
     "title": "Dashi: ricetta del brodo base giapponese",
     "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
     "image": "/img/ricette/dashi.jpg",
+    "categoryId": "brodi",
+    "permalink": "/ricette/dashi/",
     "recipeCategory": "Brodi",
     "recipeKeywords": [
       "katsuobushi",
@@ -937,6 +1869,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Mentsuyu",
     "description": "Il brodo per immergere soba e udon",
     "image": "/img/ricette/mentsuyu.jpg",
+    "categoryId": "brodi",
+    "permalink": "/ricette/mentsuyu/",
     "recipeCategory": "Brodi",
     "recipeKeywords": [
       "katsuobushi",
@@ -965,6 +1899,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Dashi Vegano",
     "description": "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake.",
     "image": null,
+    "categoryId": "brodi",
+    "permalink": "/ricette/dashi_vegan/",
     "recipeCategory": "Brodi",
     "recipeKeywords": [
       "dashi",
@@ -987,6 +1923,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Furikake",
     "description": "Condimento secco per riso",
     "image": "/img/ricette/furikake.jpg",
+    "categoryId": "condimenti",
+    "permalink": "/ricette/furikake/",
     "recipeCategory": "Condimenti",
     "recipeKeywords": [
       "katsuobushi",
@@ -1010,6 +1948,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Kinako",
     "description": "Il kinako è la farina di soia tostata giallo dorata dei dolci giapponesi: come prepararla in casa con soia secca, una padella e un tritatutto.",
     "image": "/img/ricette/kinako.jpg",
+    "categoryId": "condimenti",
+    "permalink": "/ricette/kinako/",
     "recipeCategory": "Condimenti",
     "recipeKeywords": [
       "soia",
@@ -1028,6 +1968,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa nikiri: ricetta per sushi e nigiri",
     "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_nikiri/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "mirin",
@@ -1049,6 +1991,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa okonomiyaki: ricetta fatta in casa",
     "description": "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_okonomiyaki/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "rice"
@@ -1071,6 +2015,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa ponzu: ricetta fatta in casa",
     "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
     "image": "/img/ricette/ponzu.jpg",
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_ponzu/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "mirin",
@@ -1097,6 +2043,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa Takoyaki",
     "description": "Salsa per i takoyaki",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_takoyaki/",
     "recipeCategory": "Salse",
     "recipeKeywords": [],
     "recipeYield": null,
@@ -1115,6 +2063,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa Tentsuyu: ricetta per tempura",
     "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/tentsuyu/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "daikon",
@@ -1136,6 +2086,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
     "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_teriyaki/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "mirin",
@@ -1161,6 +2113,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa tonkatsu: ricetta fatta in casa",
     "description": "Ricetta della salsa tonkatsu fatta in casa con ketchup e salsa Worcestershire: la salsa agrodolce giapponese per accompagnare la cotoletta. Dosi e consigli.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_tonkatsu/",
     "recipeCategory": "Salse",
     "recipeKeywords": [],
     "recipeYield": null,
@@ -1181,6 +2135,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa yakisoba: ricetta fatta in casa",
     "description": "Ricetta della salsa yakisoba fatta in casa: agrodolce e umami, si prepara a freddo in pochi minuti. Ingredienti, dosi e consigli per i noodles saltati.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_yakisoba/",
     "recipeCategory": "Salse",
     "recipeKeywords": [],
     "recipeYield": null,
@@ -1200,6 +2156,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Salsa tare per yakitori: ricetta fatta in casa",
     "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
     "image": null,
+    "categoryId": "salse",
+    "permalink": "/ricette/salsa_yakitori/",
     "recipeCategory": "Salse",
     "recipeKeywords": [
       "mirin",
@@ -1224,6 +2182,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "title": "Sushisu",
     "description": "Il condimento per il riso per il sushi",
     "image": null,
+    "categoryId": "sushi_and_sashimi",
+    "permalink": "/ricette/sushisu/",
     "recipeCategory": "Sushi",
     "recipeKeywords": [],
     "recipeYield": null,
@@ -1232,1117 +2192,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [],
     "datePublished": "2022-07-21T18:30:06+02:00"
   },
-  "ricette/riso/gohan": {
-    "docId": "ricette/riso/gohan",
-    "title": "Riso giapponese in pentola",
-    "description": "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto.",
-    "image": "/img/ricette/ciotola-di-riso.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "rice"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 misurino preciso di Riso giapponese (varietà Japonica o Originario)",
-      "1 misurino (più mezzo centimetro) di acqua fredda"
-    ],
-    "instructionsText": "Il primo passo fondamentale è la scelta del riso. Dimenticate le varietà nostrane come Carnaroli o Arborio, e anche quelle orientali come Basmati o Jasmine (che si cuociono per assorbimento ma non sono adatte alla cucina giapponese). Orientatevi su varietà Japonica o, più semplicemente, sul comunissimo riso Originario, che si trova in ogni supermercato. È essenziale misurare la quantità di riso con estrema precisione: anche pochi millimetri in più o in meno nel misurino possono alterare il risultato finale. Una volta misurato, il riso va lavato accuratamente. Questo passaggio è cruciale e richiede delicatezza: non dovete assolutamente sfregare i chicchi tra loro, altrimenti si romperanno. Utilizzate la mano \"a rastrellino\", muovendola circolarmente nell'acqua, poi scolate e ripetete l'operazione dalle 3 alle 10 volte, finché l'acqua di risciacquo non risulterà quasi trasparente. Dopo l'ultimo risciacquo, scolate il riso senza lasciarlo in ammollo, per limitare di introdurre altre variabili. La scelta della pentola è altrettanto importante. Evitate pentole in alluminio (sia normali che smaltate); l'ideale è una pentola in acciaio con il fondo molto spesso o una cocotte in ghisa. Versate il riso lavato nella pentola e aggiungete un misurino pieno d'acqua, più circa mezzo centimetro aggiuntivo (questa è la quantità ideale, ma dovrete imparare a conoscere il vostro riso per affinare la dose). Mettete il coperchio, che non dovrà mai essere tolto per tutta la durata della cottura. Accendete il fuoco al massimo. Dovrete fare affidamento al vostro udito e alla vista: quando sentirete il rumore dell'acqua in ebollizione e vedrete uscire un po' di vapore dal coperchio, abbassate immediatamente la fiamma al minimo. A partire da questo momento, lasciate cuocere per esattamente 10 minuti. Trascorsi i 10 minuti, spegnete il fuoco e, sempre senza aprire il coperchio, lasciate riposare il riso per altri 15 minuti: questo tempo è necessario per completare la cottura a vapore. Finalmente potete togliere il coperchio. Se avete seguito tutti i passaggi, il riso sarà sgranato, lucido e non si sarà incollato o bruciato sul fondo. Tuttavia, come abbiamo visto, questo metodo richiede attenzione costante; se volete un risultato garantito e meno stress, il consiglio è sempre quello di affidarsi a una cuociriso!",
-    "videoIds": [
-      "Dwru1wxbBek"
-    ],
-    "datePublished": "2026-05-18T12:11:41+02:00"
-  },
-  "ricette/riso/gyudon": {
-    "docId": "ricette/riso/gyudon",
-    "title": "Gyudon",
-    "description": "La ciotola di riso con carne di manzo e cipolla",
-    "image": "/img/ricette/gyudon.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "beni_shoga",
-      "mirin",
-      "rice",
-      "sake"
-    ],
-    "recipeYield": "2 persone",
-    "recipeIngredient": [
-      "riso bianco",
-      "300 g di manzo, io uso il cappello del prete tagliato a macchina, e' meglio usare un taglio molto grasso",
-      "1/2 cipolla gialla",
-      "1 cipollina verde",
-      "Beni shoga per guarnire",
-      "150 ml di dashi",
-      "3-4 cucchiai di salsa di soia",
-      "2 cucchiai di mirin",
-      "2 cucchiai di sake"
-    ],
-    "instructionsText": "Taglia la cipolla a fettine sottili per il lungo, e la cipollina verde a rondelle sottili. In una padella mmetti il dashi, la salsa di soia, il mirin e il sake e le cipolle, fai cuocere a fuoco medio fino a che le cipolle non si ammorbidiscono. Usa un coperchio per non far evaporare il brodo. Dopo 2-3 minuti aggiungi la carne e fai cuocere finche' la carne non e' piu' rosa. Quando la carne e' cotta, spegni il fuoco e aggiungi la cipollina verde. Versa il tutto sopra il riso caldo e guarnisci con beni shoga.",
-    "videoIds": [
-      "KYZHouOLnr4"
-    ],
-    "datePublished": "2024-05-01T10:21:45+02:00"
-  },
-  "ricette/riso/hamburger_don": {
-    "docId": "ricette/riso/hamburger_don",
-    "title": "Hamburger Don",
-    "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
-    "image": "/img/ricette/hamburger_don.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "rice"
-    ],
-    "recipeYield": "1 persona",
-    "recipeIngredient": [
-      "Una ciotola di Riso caldo",
-      "150g di Carne macinata a piacere (manzo, maiale o mista)",
-      "1 Uovo",
-      "1/2 Cipolla",
-      "Sale e pepe q.b.",
-      "1 cucchiaio di Olio di semi"
-    ],
-    "instructionsText": "Tritare finemente la cipolla. Scaldare l'olio di semi in una padella a fuoco medio. Aggiungere la cipolla e soffriggere finché non appassisce. Aggiungere la carne macinata mista, condire con sale e pepe. Continuare a cuocere, premendo la carne per rosolarla e sgranarla, finché non è ben cotta. Aggiungere il ketchup e la salsa Worcestershire e saltare per 1-2 minuti finché il liquido in eccesso non evapora. Creare tre incavi nel composto di carne. Rompere un uovo in ciascun incavo. Abbassare la fiamma e cuocere per circa 5 minuti, o finché le uova non raggiungono la cottura desiderata. Mettere il riso caldo nelle ciotole individuali e adagiarvi sopra il composto di carne e uova.",
-    "videoIds": [
-      "SJweMEALMks"
-    ],
-    "datePublished": "2025-10-30T12:42:13+01:00"
-  },
-  "ricette/riso/nira_shio_kombu_onigiri": {
-    "docId": "ricette/riso/nira_shio_kombu_onigiri",
-    "title": "Nira shio kombu no maze onigiri",
-    "description": "Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.",
-    "image": "/img/ricette/nira_shio_kombu_onigiri.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "rice",
-      "sesamo",
-      "sesame_oil",
-      "kombu",
-      "katsuobushi",
-      "nori",
-      "nira"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Riso bianco (ben caldo)",
-      "Nira (erba aglina)",
-      "Sesamo",
-      "Olio di sesamo",
-      "Shio kombu (striscioline di alga kombu salata)",
-      "Katsuobushi",
-      "Alga Nori",
-      "Sale q.b."
-    ],
-    "instructionsText": "Iniziamo tritando finemente l'erba aglina (nira) al coltello. In una ciotola capiente, disponiamo il riso cotto, che per questa preparazione deve essere rigorosamente ben caldo. Aggiungiamo in grande abbondanza la nira, il sesamo, un bel giro di olio di sesamo, lo shio kombu e il katsuobushi. Con l'aiuto di una spatola, mischiamo bene tutto il composto. Passiamo ora alla formatura delle nostre magiche polpette di riso giapponesi. È fondamentale avere le mani bagnate e ben salate per evitare che il riso si attacchi e per dare sapidità all'esterno. L'arte dell'onigiri sta nell'appallottolare e \"striangolare\" il composto con delicatezza: non dobbiamo fare una palla appiccicosa, ma dobbiamo assicurarci di mantenerlo arioso e \"fluffoso\" all'interno. Per aiutare gli onigiri a mantenere perfettamente la forma, è consentito e suggerito avvilupparli strettamente nella pellicola da cucina. Li lasciamo riposare così finché non si potranno raffreddare e solidificare a dovere. Il tocco finale è l'alga. Prendiamo un foglio di alga nori e, prestando attenzione, lo passiamo direttamente sopra la fiamma viva del fornello per averla bella croccante. Liberiamo gli onigiri dalla pellicola, li avvolgiamo nella nori appena tostata e la magia è servita.",
-    "videoIds": [
-      "wEFtXLWRuTQ"
-    ],
-    "datePublished": "2026-04-27T08:56:46+02:00"
-  },
-  "ricette/riso/onigiri": {
-    "docId": "ricette/riso/onigiri",
-    "title": "Onigiri: ricetta con tonno e maionese",
-    "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
-    "image": null,
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "nori",
-      "rice"
-    ],
-    "recipeYield": "2 onigiri",
-    "recipeIngredient": [
-      "1 tazza di Riso per sushi",
-      "1 tazza e un cicinino di più di acqua",
-      "120g di Tonno sott'olio (o al naturale)",
-      "3-4 cucchiai di Maionese (meglio la Kewpie)",
-      "Sale fino",
-      "2 Fogli di Alga Nori"
-    ],
-    "instructionsText": "Sciacqua il riso sotto acqua fredda fino a che l'acqua non risulta limpida. Cuoci il riso con la quantità di acqua indicata, utilizzando una pentola con coperchio o una cuociriso. Una volta cotto, lascia riposare coperto per 10 minuti. Mentre il riso cuoce, prepariamo il ripieno. Scola il tonno molto accuratamente. In una ciotola, mescola il tonno con la maionese fino a ottenere un composto omogeneo e cremoso, ma non eccessivamente liquido. Puoi aggiungere un pizzico di pepe nero o meglio ancora di shichimi togarashi). Tieni una piccola ciotola d'acqua con un pizzico di sale. Bagna le mani con l'acqua salata: questo aiuterà a non far attaccare il riso e a condire l'esterno dell'onigiri. Prendi una porzione di riso cotto, grande piu o meno come una palla da tennis, e appiattiscila nel palmo della mano, creando una conca al centro. Metti un cucchiaio abbondante di ripieno di tonno e maionese nella conca. Copri il ripieno con il riso circostante e sigillalo completamente, poi modella il tutto con entrambe le mani nella classica forma triangolare, premendo delicatamente per compattare. Taglia i fogli di alga nori a strisce (circa 3-4 cm di larghezza). Avvolgi una striscia alla base dell'onigiri, lasciando le estremità rivolte verso l'esterno, per creare un pratico punto in cui afferrare lo snack senza toccare il riso.",
-    "videoIds": [
-      "okzY1FVMwDg"
-    ],
-    "datePublished": "2021-05-23T18:10:27+02:00"
-  },
-  "ricette/riso/onigiri_kimchi_asiago": {
-    "docId": "ricette/riso/onigiri_kimchi_asiago",
-    "title": "Onigiri Kimchi e Asiago",
-    "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
-    "image": "/img/ricette/onigiri_kimchi_asiago.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "rice",
-      "nori"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Riso bianco cotto al vapore (deve essere bello fumante)",
-      "Kimchi",
-      "Formaggio Asiago",
-      "Alga Nori",
-      "Olio di semi q.b."
-    ],
-    "instructionsText": "Iniziamo la preparazione tritando finemente al coltello il kimchi e grattugiando il formaggio Asiago. In una ciotola capiente, uniamo questi due ingredienti al riso. È fondamentale che il riso sia ancora ben caldo, mi raccomando bello fumante, affinché i sapori si amalgamino perfettamente e il formaggio inizi a sciogliersi. Mescoliamo il composto con gran delicatezza: non vogliamo fare un pappone. Passiamo ora alla formatura. Ci bagniamo ben bene le mani con l'acqua per impedire al riso di appiccicarsi e iniziamo a striangolare il composto, compattandolo fino a dargli la classica forma a triangolo. Non preoccupatevi se all'inizio non vengono dei bellissimi onigiri. Un trucco professionale per assicurarci che tengano bene la forma è avvolgere ogni onigiri con della pellicola da cucina e farli riposare per una mezz'oretta, affinché si compattino bene. Trascorso il tempo di riposo, ungiamo una padella con un po' di olio di semi e la scaldiamo a fuoco basso. Adagiamo delicatamente i nostri onigiri e li facciamo croccare a fiamma bassa da tutti i lati, ma proprio tutti. Per completare, come dei veri professionisti, facciamo croccare la nostra alga nori passandola rapidamente a fiamma viva sul fornello. Capirete che è bella secca quando si spezzerà da sola. Aggiungiamo l'alga all'ultimo momento, a mo' di tovagliolino edibile, in maniera che rimanga bella croccante mentre addentiamo il nostro onigiri filante e saporito.",
-    "videoIds": [
-      "KNOLKWzaFMs"
-    ],
-    "datePublished": "2026-04-01T19:49:18+02:00"
-  },
-  "ricette/riso/onigiri_sakura_ebi": {
-    "docId": "ricette/riso/onigiri_sakura_ebi",
-    "title": "Onigiri ai Sakura Ebi",
-    "description": "Una ricetta deliziosa per preparare i \"maze onigiri\" con Sakura Ebi (microgamberetti rosa), erba cipollina, sesamo e alga shio kombu.",
-    "image": "/img/ricette/onigiri_sakura_ebi.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "rice",
-      "sesamo",
-      "shoyu",
-      "kombu",
-      "sakura ebi"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Riso bianco caldo per onigiri",
-      "Sakura Ebi (microgamberetti rosa secchi)",
-      "Erba cipollina fresca tritata",
-      "Semi di Sesamo",
-      "Salsa di soia (Shoyu)",
-      "Shio Kombu (alga kombu sotto sale)",
-      "Acqua e sale per la formatura"
-    ],
-    "instructionsText": "Per iniziare, versate il riso caldo appena cotto in una ciotola capiente. Aggiungete i delicati Sakura Ebi, l'erba cipollina fresca tritata, una spolverata di semi di sesamo e un filo di salsa di soia. Con l'aiuto di una spatola (shamoji), mescolate il tutto con cura. È fondamentale utilizzare un movimento \"convettivo\", dal basso verso l'alto, per non schiacciare i chicchi di riso. Aggiungete anche lo shio kombu, che agirà da vero e proprio \"turbo\" per il sapore, donando una spinta di umami incredibile. Mescolate nuovamente fino a distribuire tutti gli ingredienti in modo uniforme. Ora è il momento di formare gli onigiri. Bagnatevi le mani con dell'acqua e salatele abbondantemente. Prelevate una porzione di riso condito (se lo desiderate, potete aggiungere un cuore di prugna umeboshi al centro) e chiudetela delicatamente. Iniziate a \"striangolare\" la polpetta tra i palmi delle mani per darle la classica forma. I vostri onigiri ai Sakura Ebi sono pronti per essere gustati o confezionati per un pranzo fuori casa!",
-    "videoIds": [
-      "3kV_q6itqko"
-    ],
-    "datePublished": "2026-07-02T19:26:45+02:00"
-  },
-  "ricette/riso/oyakodon": {
-    "docId": "ricette/riso/oyakodon",
-    "title": "Oyakodon",
-    "description": "L'Oyakodon e' la carbonara giapponese",
-    "image": "/img/ricette/oyakodon.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "mirin",
-      "negi",
-      "rice",
-      "sake"
-    ],
-    "recipeYield": "1 persona",
-    "recipeIngredient": [
-      "riso bianco",
-      "2 uova grandi",
-      "60 ml dashi",
-      "30 ml di salsa di soia",
-      "60 ml di mirin",
-      "mezza cipolla bianca",
-      "2 cosce di pollo o quantita' equivalente del taglio che preferite",
-      "cipolline o negi o prezzemolo (meglio quello giapponese) per decorare",
-      "2 cucchiai di sake",
-      "olio di semi di arachide"
-    ],
-    "instructionsText": "L'Oyakodon va fatto su una padellina monoporzione, perche' poi lo fai scivolare tutto direttamente sulla ciotola di riso (caldo) Taglia la cipolla a fettine secondo la lunghezza della cipolla, il pollo a cubetti, e le cipolline a rondelle o losanghe. Rompi le uova in una ciotolina, e mescolale delicatamente (senza sbatterle) con le bacchette. Marina il pollo nel sake per 20 minuti. Asciuga bene il pollo e fallo rosolare a fuoco basso girandolo una sola volta quando si e' dorato. Quando e' dorato da entrambi i lati, toglierlo dalla padellina e metterlo da parte. Versa il dashi, il mirin e la salsa di soia nel pentolino, accendi il fuoco, aggiungi le cipolle e fai sobollire a fuoco medio-basso per 4 minuti. A questo punto abbassa la fiamma, e aggiungi il pollo. Fai sobollire per altri 2 minuti, fin quando il pollo non e' completamente cotto e il brodo non si e' ristretto un po'. Alza il fuoco a medio, versa delicatamente 2/3 dell'uovo cercando di coprire tutto. Mischia il resto dell'uovo alle cipolline e mettilo da parte. Fai andare 30-40 secondi a fuoco medio, poi abbassa la fiamma e cuoci un altro minuto, il brodo non si deve essere asciugato. Mischia molto delicatamente, e versa il restante uovo con le cipolline. A questo punto, spegni pure la fiamma e fai cuocere con il calore residuo per un altro minuto. La ricetta originale (come piace a me) prevede che l'uovo resti mezzo crudo e bello bavoso. Trasferisci il contenuto del pentolino direttamente sul riso facendocelo scivolare sopra. Servire caldo.",
-    "videoIds": [],
-    "datePublished": "2021-10-12T12:10:43+02:00"
-  },
-  "ricette/riso/soborodon": {
-    "docId": "ricette/riso/soborodon",
-    "title": "Soboro Don",
-    "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
-    "image": "/img/ricette/soboro_don.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "beni_shoga",
-      "mirin",
-      "shoyu",
-      "rice",
-      "sake",
-      "pollo",
-      "uova"
-    ],
-    "recipeYield": "2 persone",
-    "recipeIngredient": [
-      "Riso bianco cotto al vapore q.b.",
-      "2 uova",
-      "200g di carne macinata di pollo",
-      "1 cucchiaio di Mirin",
-      "1 cucchiaio di Sake",
-      "2 cucchiai di Salsa di soia (Shoyu)",
-      "Zenzero fresco (una piccola noce)",
-      "Piselli sbollentati (per guarnire)",
-      "Beni Shoga (zenzero rosso marinato) q.b.",
-      "Olio di semi q.b."
-    ],
-    "instructionsText": "Iniziamo occupandoci delle uova, che andranno a formare la prima metà del nostro colorato mosaico. Rompiamo le uova in una ciotola, sbattiamole leggermente con le bacchette e versiamole in una padella scaldata con un filo d'olio. Dobbiamo strapazzarle in modo continuo e veloce, cercando di creare dei grumi piccoli e soffici, senza seccarle troppo. Una volta pronte, trasferiamole su un piatto e teniamole da parte. Nella stessa padella (non serve lavarla), inseriamo la carne macinata di pollo cruda. Aggiungiamo subito i condimenti: il mirin, il sake, la salsa di soia e lo zenzero fresco grattugiato. Accendiamo il fuoco e iniziamo a cuocere sgranando la carne in continuazione con una spatola di legno. Questo passaggio è fondamentale: la carne deve cuocersi sminuzzandosi il più possibile, assorbendo tutti i liquidi della marinatura. Continuiamo la cottura fino a quando il sughetto sul fondo non si sarà quasi completamente asciugato, lasciando il macinato saporito e ben sgranato. Ora arriva il momento più divertente: l'assemblaggio. Prepariamo una ciotola capiente creando una base soffice di riso bianco. Disponiamo le uova strapazzate su una metà della ciotola e il macinato di pollo sull'altra metà. Per separare queste due \"tifoserie\", creiamo una coreografica linea di demarcazione centrale utilizzando i piselli sbollentati. Infine, per dare un tocco di acidità che pulisce il palato e un accento di colore rosso vivo, adagiamo al centro un ciuffetto di beni shoga. Il vostro Soboro Don è pronto per essere ammirato e, soprattutto, divorato!",
-    "videoIds": [
-      "K7zTH4QJgds"
-    ],
-    "datePublished": "2026-03-20T08:32:38+01:00"
-  },
-  "ricette/riso/takenoko_gohan": {
-    "docId": "ricette/riso/takenoko_gohan",
-    "title": "Takenoko Gohan",
-    "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
-    "image": "/img/ricette/takenoko_gohan.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "takenoko",
-      "mirin",
-      "rice",
-      "shoyu",
-      "primaverile"
-    ],
-    "recipeYield": "2 persone",
-    "recipeIngredient": [
-      "2 misurini di Riso (circa 300g)",
-      "120-150g di Germogli di bambù già bolliti",
-      "1 foglio piccolo di Aburaage (tofu fritto sottile)",
-      "Qualche foglia di Kinome (germogli di pepe sansho) per guarnire (opzionale)"
-    ],
-    "instructionsText": "",
-    "videoIds": [],
-    "datePublished": "2026-01-01T16:54:52+01:00"
-  },
-  "ricette/riso/takenoko_to_aburaage_takikomi_gohan": {
-    "docId": "ricette/riso/takenoko_to_aburaage_takikomi_gohan",
-    "title": "Takenoko to Aburaage no Takikomi Gohan",
-    "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
-    "image": "/img/ricette/takenoko_to_aburaage_no_takikomi_gohan.jpg",
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "takenoko",
-      "rice",
-      "shoyu",
-      "mirin",
-      "sake",
-      "negi",
-      "primaverile"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 misurino di Riso bianco varietà originario",
-      "Tofu fritto (Aburaage)",
-      "Germogli di bambù (Takenoko)",
-      "1 cucchiaio di Salsa di soia (Shoyu)",
-      "1 cucchiaio di Mirin",
-      "1 cucchiaio di Sake",
-      "1 cucchiaino di Dashi in polvere",
-      "Acqua q.b.",
-      "Cipollotto verde (Negi)"
-    ],
-    "instructionsText": "Per prima cosa ci occupiamo del tofu fritto, che necessita di un passaggio specifico: va lavato abbondantemente con acqua bollente, poi va strizzato con le mani e ben asciugato con della carta assorbente per fargli perdere tutto l'olio in eccesso. Una volta sgrassato, lo tagliamo a fettine sottili. Procediamo tagliando a fette anche il germoglio di bambù e immergiamo la parte verde del cipollotto tagliata a rondelle in una ciotola con acqua e ghiaccio. Passiamo alla preparazione del riso: utilizziamo un misurino preciso di varietà originario e lo laviamo più volte, scolandolo e massaggiandolo sotto l'acqua, finché l'acqua di risciacquo non diventerà completamente trasparente. Quando siamo soddisfatti del risultato, scoliamo bene il riso. Nello stesso misurino del riso uniamo la salsa di soia, il mirin, il sake e il dashi in polvere. A questa miscela di sapori aggiungiamo dell'acqua fresca fino a raggiungere lo stesso esatto volume del riso utilizzato in partenza. Se vogliamo fare più porzioni, basta moltiplicare tutto per il numero di misurini di riso che vogliamo cuocere. A questo punto componiamo il piatto direttamente nel cestello del cuociriso: inseriamo sul fondo il riso pulito, versiamo tutto il liquido e disponiamo sulla superficie i pezzetti di bambù e tofu fritto. Avviamo la cottura e lasciamo compiere la magia. Una volta terminata la cottura, apriamo il coperchio e diamo una bella mescolata al riso, portando in superficie la crosticina che si sarà formata sul fondo. Non ci resta che impiattare in una ciotola, guarnire con le magiche cipolline scolate dall'acqua e ghiaccio, e gustare.",
-    "videoIds": [
-      "2_bqX5GQij0"
-    ],
-    "datePublished": "2026-04-14T15:33:39+02:00"
-  },
-  "ricette/riso/takikomi_gohan": {
-    "docId": "ricette/riso/takikomi_gohan",
-    "title": "Takikomi Gohan",
-    "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
-    "image": null,
-    "recipeCategory": "Riso",
-    "recipeKeywords": [
-      "mirin",
-      "rice",
-      "shiitake"
-    ],
-    "recipeYield": "1 persona",
-    "recipeIngredient": [
-      "1 tazza di riso",
-      "1 cucchiaio di salsa di soia",
-      "1 cucchiaio di mirin",
-      "1 tazza di dashi",
-      "1 pizzico di sale (un cucchiaino piccolo? Da misurare)",
-      "3-4 shiitake",
-      "Mezza carota a julienne",
-      "pollo/tonno in scatola/varie ed eventuali"
-    ],
-    "instructionsText": "Quando lavi il riso poi lascialo a bagno una mezz’ora e poi un quarto d’ora ad asciugare: assorbira’ meglio il condimento Metti gli shiitake a mollo nel dashi tiepido, dopo mezz’ora filtra il tutto, otterrai lo shiitake dashi. Nella risiera metti il riso, il sale (non te lo scordare, molto poco ma ci vuole) la soia e il mirin, lo shiitake dashi (deve essere della stessa quantita’ in volume del riso) e mischia bene, fai depositare il riso e poi sopra metti, a strati, gli ingredienti, dal più duro al piu’ morbido. Accendi la risiera e non toccare, gira solo quando ha finito, e vedrai che ti mangi.",
-    "videoIds": [],
-    "datePublished": "2021-12-09T14:08:28+01:00"
-  },
-  "ricette/sides/bieta_gialla_ohitashi": {
-    "docId": "ricette/sides/bieta_gialla_ohitashi",
-    "title": "Bieta gialla ohitashi",
-    "description": "Un contorno di verdure vegano, senza grassi e ricco di storia",
-    "image": "/img/ricette/bieta-ohitashi.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 mazzo di bieta gialla (facilmente reperibile anche in Italia)",
-      "120 ml di Dashi (anche in versione vegana)",
-      "1 cucchiaio di Mirin",
-      "1 cucchiaio di Salsa di soia (Shoyu)",
-      "Sale q.b."
-    ],
-    "instructionsText": "Per prima cosa, portiamo a bollore abbondante acqua e la saliamo generosamente. La bieta ha consistenze diverse tra gambo e foglia, quindi richiede una cottura scaglionata. Immergiamo prima i gambi nell'acqua bollente tenendo le foglie fuori, calcolando circa 30-40 secondi. Trascorso questo tempo, spingiamo sotto anche tutta la parte fogliare e proseguiamo la cottura per altri 30 secondi. La verdura deve rimanere croccante e \"al dente\". Scoliamo la bieta e la tuffiamo immediatamente in una ciotola piena di acqua e ghiaccio. Questo passaggio fondamentale serve a fermare la cottura e a far raffreddare benissimo le foglie, fissando un colore verde brillante (e un giallo acceso per i gambi). Una volta fredda, allineiamo le foglie in modo ordinato e procediamo a strizzarle con molta cura. Partendo dai gambi e scendendo verso le punte, applichiamo un movimento \"strizzatorio\" deciso per eliminare tutta l'acqua in eccesso, che altrimenti annacquerebbe il condimento. Disponiamo la bieta compatta su un tagliere e la tagliamo in porzioni uguali, calcolando la misura in base al contenitore di vetro in cui la faremo riposare. Adagiamo i mazzetti tagliati nel contenitore con delicatezza e ordine. A parte, prepariamo la marinatura unendo il dashi, il mirin e la salsa di soia, assaggiando e correggendo le dosi a seconda del proprio gusto. Versiamo questo liquido sulle verdure in modo da coprirle. Per assicurarci che tutta la bieta resti uniformemente a contatto con il liquido, copriamo la superficie con un panno di carta da cucina, che si inzupperà fungendo da coperchio a contatto. Chiudiamo il contenitore e lasciamo riposare in frigorifero per qualche ora. Al momento di servire, con la pazienza di un giocatore di shangai, preleviamo i mazzetti e li disponiamo in maniera fotogenica in una ciotolina, ricordandoci di versare sopra qualche cucchiaio del loro squisito brodino freddo.",
-    "videoIds": [
-      "GSGDzrBpbUQ"
-    ],
-    "datePublished": "2026-03-15T20:04:18+01:00"
-  },
-  "ricette/sides/burokkori_no_okaka-ae": {
-    "docId": "ricette/sides/burokkori_no_okaka-ae",
-    "title": "Burokkori no okaka-ae",
-    "description": "Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.",
-    "image": "/img/ricette/burokkori_no_okaka-ae.png",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "verdure",
-      "sides",
-      "katsuobushi",
-      "sesamo",
-      "shoyu"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 testa di broccoli",
-      "1 cucchiaio di olio di sesamo (facoltativo ma consigliato)",
-      "1 cucchiaio di salsa di soia (shoyu)",
-      "Sesamo tostato q.b.",
-      "Katsuobushi (fiocchi di tonnetto essiccato) in abbondanza"
-    ],
-    "instructionsText": "Iniziamo dividendo i broccoli in cimette di dimensioni omogenee. Per la cottura tradizionale, sbollentiamo i broccoli in acqua per un paio di minuti: l'obiettivo è ammorbidirli leggermente mantenendoli però ben croccanti e tenaci al morso. Il passaggio fondamentale arriva subito dopo la scolatura: i broccoli caldi vanno letteralmente fiondati in una ciotola con acqua e ghiaccio. Questo shock termico serve a fermare immediatamente la cottura, fissare la loro naturale croccantezza e, soprattutto, a preservare quella meravigliosa \"verdosità\" e brillantezza che rende il piatto appagante anche alla vista. Una volta ben freddi, scoliamoli accuratamente e trasferiamoli in una ciotola capiente. Passiamo al condimento: aggiungiamo un cucchiaio di salsa di soia e un cucchiaio di olio di sesamo. Quest'ultimo non fa parte della ricetta canonica e tradizionale, ma regala una spinta aromatica che si sposa divinamente con gli altri sapori. Sgrattugiamo abbondante sesamo tostato direttamente sui broccoli e, infine, aggiungiamo il vero protagonista del piatto: una generosa manciata di katsuobushi. Diamo una bella mescolata per distribuire uniformemente i sapori e serviamo su un bel piatto di portata.",
-    "videoIds": [
-      "gCil7EuAVMU"
-    ],
-    "datePublished": "2026-03-03T08:21:17+01:00"
-  },
-  "ricette/sides/horenso_no_ohitashi": {
-    "docId": "ricette/sides/horenso_no_ohitashi",
-    "title": "Hōrensō no ohitashi",
-    "description": "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato.",
-    "image": "/img/ricette/horenso_no_ohitashi.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "vegan",
-      "mirin",
-      "shoyu"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "2 mazzi di Spinaci",
-      "1 cucchiaino colmo di Sale (per la bollitura)"
-    ],
-    "instructionsText": "",
-    "videoIds": [],
-    "datePublished": "2026-01-01T20:10:53+01:00"
-  },
-  "ricette/sides/kinpira_di_daikon_e_carote": {
-    "docId": "ricette/sides/kinpira_di_daikon_e_carote",
-    "title": "Kinpira di Daikon e Carote",
-    "description": "Il Kinpira è una ricetta tradizionale giapponese velocissima e vegana, perfetta per recuperare le bucce di daikon e carote saltandole in padella.",
-    "image": "/img/ricette/daikon_kinpira.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "daikon",
-      "sesame_oil",
-      "sake",
-      "mirin",
-      "shoyu",
-      "sesamo"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Bucce di daikon",
-      "Bucce di carota",
-      "Olio di sesamo",
-      "Un goccio di Sake",
-      "Mirin",
-      "Salsa di soia (Shoyu)",
-      "1 cucchiaio di zucchero (opzionale)",
-      "Sesamo tostato"
-    ],
-    "instructionsText": "Per cominciare, prendete le bucce del daikon e della carota che vi sono avanzate e tagliatele a julienne. In una padella, versate un filo di olio di sesamo e fatelo scaldare. Aggiungete le vostre verdure a julienne e spadellate fino a farle appassire per bene. A questo punto, sfumate con un goccio di sake, dopodiché aggiungete il mirin e la salsa di soia. Se vi piace un contrasto più agrodolce, potete aggiungere anche un bel cucchiaio di zucchero. Continuate a cuocere dando un paio di spadellate finché i liquidi non si saranno assorbiti quasi completamente. Quando la salsa si è assorbita, aggiungete una pioggia di sesamo tostato e mescolate. Trasferite il Kinpira in una bella ciotolina, dategli \"un'acchittata\" e completate con un altro po' di sesamo in superficie. Il vostro piatto antispreco è pronto per essere gustato! Se ti piace il kinpira, prova anche la versione classica, il kinpira di gobo.",
-    "videoIds": [
-      "yO20Egoclpw"
-    ],
-    "datePublished": "2026-06-21T22:45:09+02:00"
-  },
-  "ricette/sides/kinpira_gobo": {
-    "docId": "ricette/sides/kinpira_gobo",
-    "title": "Kinpira Gobo",
-    "description": "Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.",
-    "image": "/img/ricette/kinpira_gobo.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "gobo",
-      "sesame_oil",
-      "shoyu",
-      "mirin",
-      "sesamo",
-      "verdure",
-      "vegan",
-      "sides"
-    ],
-    "recipeYield": "2 persone",
-    "recipeIngredient": [
-      "1/4 di radice di gobo (bardana)",
-      "1 carota",
-      "1 cucchiaio di olio di sesamo",
-      "1 cucchiaio e ½ di salsa di soia",
-      "1 cucchiaino di zucchero",
-      "1 cucchiaio di mirin",
-      "q.b. di peperoncino rosso secco a rondelle (opzionale)",
-      "1 cucchiaio di semi di sesamo"
-    ],
-    "instructionsText": "Iniziate la preparazione pulendo le verdure e tagliandole in modo molto sottile, ricavando una julienne sia dalla carota che dalla radice di gobo. Mettete una padella sul fuoco, versate un bel giro di olio di sesamo e fatevi saltare le verdure tagliate a julienne. Una volta che avranno iniziato ad ammorbidirsi, insaporite il tutto aggiungendo la salsa di soia, lo zucchero e il mirin. Fate saltare bene il tutto in padella per far assorbire i condimenti alle verdure. Se lo desiderate, potete aggiungere alla preparazione del peperoncino rosso, che conferirà una nota piccante al piatto. Una volta pronte e ben caramellate, trasferite le verdure in una piccola ciotola e completate il vostro Kinpira con una bella spolverata di semi di sesamo prima di servire.",
-    "videoIds": [
-      "YX9zj6b2YR0"
-    ],
-    "datePublished": "2026-09-21T14:56:29+02:00"
-  },
-  "ricette/sides/mugen_oba_nasu": {
-    "docId": "ricette/sides/mugen_oba_nasu",
-    "title": "Mugen Oba Nasu",
-    "description": "Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.",
-    "image": null,
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "sesamo",
-      "shiso"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "2 Melanzane grandi (circa 300g)",
-      "5 foglie di Shiso",
-      "1 cucchiaio di Olio vegetale"
-    ],
-    "instructionsText": "In una ciotola capiente, unire tutti gli ingredienti per la salsa: salsa di soia, aceto, zucchero, brodo granulare, aglio, zenzero e semi di sesamo. Mescolare bene e mettere da parte. Rimuovere il gambo dalle foglie di shiso e tagliarle a julienne. Tagliare le melanzane: rimuovere il picciolo, dividerle a metà per il lungo e poi tagliare ogni metà in 3 o 4 spicchi a forma di ventaglio. Immergere gli spicchi in acqua per 5-10 minuti per eliminare l'amaro, quindi scolarli e asciugarli molto bene. Mettere le melanzane asciutte in una padella, aggiungere l'olio e mescolare per ungerle uniformemente. Cuocere a fuoco medio, prima dal lato della buccia e poi su tutti i lati, finché non saranno tenere e ben dorate. Trasferire le melanzane ancora calde direttamente nella ciotola con la salsa. Aggiungere la maggior parte dello shiso (tenendone un po' da parte per la guarnizione) e mescolare bene il tutto. Impiattare subito e guarnire con lo shiso rimasto.",
-    "videoIds": [],
-    "datePublished": "2025-10-27T22:43:02+01:00"
-  },
-  "ricette/sides/mugen_piiman": {
-    "docId": "ricette/sides/mugen_piiman",
-    "title": "Mugen Pīman",
-    "description": "Una ricetta estiva veloce e senza fornelli per preparare i peperoncini verdi in stile giapponese, perfetti da gustare sul riso.",
-    "image": "/img/ricette/mugen_piiman.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "sides",
-      "estivo",
-      "microonde",
-      "katsuobushi",
-      "sesame_oil"
-    ],
-    "recipeYield": "1-2 persone",
-    "recipeIngredient": [
-      "250 g di friggitelli",
-      "1 cucchiaio di salsa di soia",
-      "1 cucchiaio di mirin",
-      "1 cucchiaio di sake",
-      "1 cucchiaio di olio di sesamo tostato",
-      "1 cucchiaino di dashi in polvere",
-      "1 pizzico di peperoncino secco tritato",
-      "q.b. di sakura ebi (gamberetti essiccati)",
-      "q.b. di katsuobushi",
-      "q.b. di semi di sesamo"
-    ],
-    "instructionsText": "Iniziate lavando accuratamente i friggitelli. Rimuovete il picciolo, aprite il peperoncino per estrarre i semi interni e tagliate il tutto a rondelle piuttosto sottili. Trasferite i peperoncini appena tagliati all'interno di una ciotola di vetro. Aggiungete la salsa di soia, il mirin, il sake, l'olio di sesamo tostato, il dashi in polvere e il pizzico di peperoncino secco, mescolando bene per distribuire uniformemente i sapori. Infornate la ciotola nel forno a microonde e cuocete per 4 minuti a 600 watt. Una volta terminata la cottura, rimuovete il coperchio facendo attenzione al vapore caldo. Mescolate bene i friggitelli nel loro condimento e trasferiteli su un piatto da portata, magari adagiandoli su una foglia fresca di shiso per guarnizione. Completate il piatto condendo la superficie con i sakura ebi, una spolverata di semi di sesamo e una manciata generosa di katsuobushi.",
-    "videoIds": [
-      "ulksO-vcJdA"
-    ],
-    "datePublished": "2026-08-03T16:57:46+02:00"
-  },
-  "ricette/sides/nametake": {
-    "docId": "ricette/sides/nametake",
-    "title": "Nametake",
-    "description": "Una ricetta giapponese \"casalinga\" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.",
-    "image": "/img/ricette/nametake.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "enoki",
-      "mirin",
-      "rice",
-      "sake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 confezione di Funghi Enoki",
-      "2 cucchiai di Salsa di Soia",
-      "2 cucchiai di Mirin",
-      "1 cucchiaio di Sake",
-      "1 cucchiaino di Zucchero",
-      "1 cucchiaio di Aceto di Riso"
-    ],
-    "instructionsText": "Per iniziare, prendi il mazzetto di funghi Enoki e rimuovi con un coltello la base del cespo (la parte con le radici), quindi taglia i funghi restanti in tre parti uguali. Trasferisci tutto in un pentolino e aggiungi direttamente a freddo i condimenti: la salsa di soia, il mirin, il sake e il cucchiaino di zucchero. Accendi il fornello e fai cuocere a fuoco medio per circa 5 minuti, mescolando di tanto in tanto; noterai che i funghi rilasceranno la loro acqua e si ammorbidiranno rapidamente. Quando la salsa di cottura si sarà leggermente ritirata e addensata, versa un cucchiaio di aceto di riso e lascia andare sul fuoco ancora per un paio di minuti per far amalgamare bene i sapori. A questo punto il Nametake è pronto: puoi servirlo immediatamente sopra una ciotola di riso fumante o trasferirlo in un barattolo per conservarlo in frigorifero.",
-    "videoIds": [],
-    "datePublished": "2025-12-28T19:43:10+01:00"
-  },
-  "ricette/sides/nasu_dengaku": {
-    "docId": "ricette/sides/nasu_dengaku",
-    "title": "Nasu Dengaku",
-    "description": "Melanzane al miso",
-    "image": "/img/ricette/nasudengaku.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "sides",
-      "vegetarian",
-      "vegan"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [],
-    "instructionsText": "Metti subito a scaldare il grill del forno Tagliare la melanzana in 2, e inciderla a losanga (profondità’ 4-5 mm) per farla cuocere più’ uniformemente Mettere le melanzane in una padella con poco olio (arachide o girasole) caldo, dal lato della pelle, e farle cuocere senza coperchio per 2-3 minuti, girarle e farle cuocere dall’altro lato per altri 2-3 minuti. Se sono molto spesse mettere il coperchio. Mettere le melanzane in una teglia e spennellarle con la glassatura di miso, finire la cottura in forno con il grill al massimo, per 5 minuti o finche non sono dorate Vacci piano col miso che senno’ ti vengono salate Guarnire con negi (o cipolline)",
-    "videoIds": [],
-    "datePublished": "2021-06-07T17:54:44+02:00"
-  },
-  "ricette/sides/nasu_no_yaki-bitashi": {
-    "docId": "ricette/sides/nasu_no_yaki-bitashi",
-    "title": "Nasu no Yaki-bitashi",
-    "description": "Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.",
-    "image": null,
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "daikon",
-      "katsuobushi",
-      "mirin",
-      "shiso"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [],
-    "instructionsText": "Preparare il brodo di marinatura mescolando in una caraffa l'acqua, la salsa di soia, il mirin, lo zucchero, il dashi in polvere e lo zenzero grattugiato. Lavare e asciugare molto bene le melanzane. Rimuovere il picciolo e tagliarle a metà per il lungo. Con un coltello, incidere la superficie della buccia con tagli diagonali poco profondi, per favorire la cottura e l'assorbimento del sapore. Disporre le melanzane in una padella capiente. Spennellarle uniformemente su tutta la superficie (prima la buccia, poi la polpa) con i due cucchiai di olio. Cuocere a fuoco medio con la buccia rivolta verso il basso per circa 2-3 minuti. Girare le melanzane, abbassare la fiamma al minimo, coprire con un coperchio e cuocere lentamente finché la polpa non sarà tenera e ben dorata. Versare il brodo preparato direttamente nella padella sopra le melanzane. Alzare la fiamma a fuoco medio e portare a ebollizione. Appena il liquido bolle, spegnere immediatamente il fuoco. Trasferire con delicatezza le melanzane e tutto il loro brodo in un contenitore per alimenti. Lasciare raffreddare completamente a temperatura ambiente, dopodiché coprire e riporre in frigorifero a insaporire per almeno 3 ore. Servire le melanzane fredde, irrorandole con il loro brodo di marinatura e guarnendo a piacere con foglie di shiso tritate o katsuobushi.",
-    "videoIds": [],
-    "datePublished": "2025-10-27T22:43:02+01:00"
-  },
-  "ricette/sides/okura_no_shoga-joyu_ae": {
-    "docId": "ricette/sides/okura_no_shoga-joyu_ae",
-    "title": "Okura no shōga-jōyu ae",
-    "description": "Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.",
-    "image": "/img/ricette/okura-no-shoga-joyu-ae.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "shoyu",
-      "verdure",
-      "estivo",
-      "vegan",
-      "sides"
-    ],
-    "recipeYield": "1-2 persone",
-    "recipeIngredient": [
-      "7-8 baccelli di okra (okura)",
-      "1 cucchiaio di sale fino",
-      "1 pezzetto di zenzero fresco",
-      "1 cucchiaio di salsa di soia",
-      "acqua e ghiaccio (per raffreddare)"
-    ],
-    "instructionsText": "Iniziate la preparazione pulendo l'okra: con un coltellino smussate la parte superiore e rimuovete il picciolo. Cospargete gli ortaggi con il sale e massaggiateli delicatamente con le mani per pulirli e levigarli, prestando molta attenzione a non ammaccarli. Tuffate l'okra in una pentola con acqua bollente e lasciatela cuocere per circa 2-3 minuti. Una volta pronta, scolatela e trasferitela immediatamente in una ciotola ricolma di acqua e ghiaccio per arrestare la cottura e preservarne il colore verde brillante. Nel frattempo, preparate la salsina di condimento grattugiando lo zenzero fresco con una grattugia giapponese e mescolandolo in una ciotolina insieme a un generoso cucchiaio di salsa di soia. Recuperate l'okra ormai fredda e tagliatela applicando il tradizionale taglio obliquo giapponese, chiamato naname-giri. Trasferite i pezzetti di okra nella ciotola con la salsa di zenzero e soia, mescolate bene per ricoprire ogni fetta e servite questo delizioso e velocissimo contorno in tavola.",
-    "videoIds": [
-      "7STd-nEVRLg"
-    ],
-    "datePublished": "2026-09-26T18:54:25+02:00"
-  },
-  "ricette/sides/potetosarada": {
-    "docId": "ricette/sides/potetosarada",
-    "title": "Potetosarada",
-    "description": "Insalata di patate",
-    "image": "/img/ricette/potetosarada.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "sides",
-      "vegetarian",
-      "kewpie",
-      "mirin",
-      "rice"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Patate a pasta gialla 1 kg",
-      "Maionese Kewpie 250 ml circa (regolabili a piacere)",
-      "Cetriolo 1 grande",
-      "1 Cipolla media",
-      "2 Carote medie",
-      "1 cucchiaio di mirin",
-      "Aceto di riso 1 cucchiaio",
-      "Zucchero 2 cucchiaini circa",
-      "Sale qb",
-      "Pepe qb"
-    ],
-    "instructionsText": "Mettere a bollire le patate. Tagliare il cetriolo e la cipolla sottilissimi, metterli in uno scolapasta con un po' di sale e metterci sopra un canovaccio con un peso. Far drenare per 15-20 minuti. Dopo, eliminare il sale in eccesso (anche con una sciaquata veloce) e strizzare bene con un canovaccio (mi raccomando bene) Sbollentare le carota sbucciate per qualche minuto, poi tagliarle a fettine o cubetti (come prederite) Una volta che le patate sono pronte, sbucciarle senza scottarsi, metterle in una terrina e schiacciarle con una forchetta come per fare il pure', lasciando dei pezzetti per avere una consistenza piu' varia (aho poi a me piacciono cosi poi voi fate come vi pare) Aggiungere cetriolo, cipolla, carota, la maionese, il mirin e l'aceto di riso, lo zucchero, il sale e il pepe e mescolare. I condimenti finali vanno un po' a piacere, soprattutto per quanto riguarda lo zucchero.",
-    "videoIds": [],
-    "datePublished": "2021-08-04T12:25:47+02:00"
-  },
-  "ricette/sides/shiitake_no_miso_itame": {
-    "docId": "ricette/sides/shiitake_no_miso_itame",
-    "title": "Shiitake no Miso Itame",
-    "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
-    "image": "/img/ricette/shiitake_no_miso_itame.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "shiitake",
-      "miso",
-      "mirin",
-      "sake",
-      "vegan"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Funghi shiitake freschi q.b.",
-      "1 spicchio d'aglio",
-      "Olio di semi q.b.",
-      "Sake q.b. (per sfumare)",
-      "Cipollotto tritato finemente q.b. (per guarnire)",
-      "2 parti di miso bianco",
-      "1 parte di mirin",
-      "1 parte di sake"
-    ],
-    "instructionsText": "Pulisci i funghi shiitake freschi eliminando il gambo e tagliali a fette piuttosto spesse. In una ciotolina mescola con una frusta 2 parti di miso bianco, 1 parte di mirin e 1 parte di sake fino a ottenere una salsa liscia e omogenea. Schiaccia lo spicchio d'aglio, mettilo in una padella con un filo di olio di semi e scalda a fuoco bassissimo per ottenere un olio aromatizzato istantaneo. Aggiungi i funghi shiitake in padella e mescola per ungerli bene su tutti i lati. Alza la fiamma al massimo e salta i funghi per circa 40 secondi, quindi sfuma con un goccio di sake e lascia cuocere per altri 20 secondi. Spegni il fuoco, versa la salsa al miso nella padella e manteca rapidamente sfruttando il calore residuo finché i funghi non risultano ben glassati. Impiatta i funghi ben caldi e completa con una manciata di cipollotto fresco tritato.",
-    "videoIds": [
-      "bvqFXW57a9E"
-    ],
-    "datePublished": "2026-11-30T17:52:13+01:00"
-  },
-  "ricette/sides/unagi-di-melanzane": {
-    "docId": "ricette/sides/unagi-di-melanzane",
-    "title": "Unagi di melanzane",
-    "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
-    "image": "/img/ricette/unagi_di_melanzane.jpg",
-    "recipeCategory": "Contorni",
-    "recipeKeywords": [
-      "vegan",
-      "Semi di sesamo",
-      "Cipolline verdi",
-      "mirin",
-      "potato_starch",
-      "rice",
-      "sake",
-      "sesamo"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 Melanzana",
-      "Fecola di patate",
-      "1 cucchiaio di Sakè da cucina",
-      "1 cucchiaio di Mirin",
-      "2 cucchiai di Salsa di Soia",
-      "1 cucchiaino di Zucchero",
-      "Olio di semi per la cottura",
-      "Riso bianco cotto per servire",
-      "Semi di sesamo tostati per guarnire",
-      "Cipolline verdi per guarnire"
-    ],
-    "instructionsText": "Sbucciare una striscia sì e una striscia no (come la divisa della Juve). Poi incartarla in un foglio di carta da cucina bagnato e strizzato, e poi nella pellicola per alimenti. Così avvolta, metterla in un microonde per 2-3 minuti alla massima potenza per accelerare la cottura. Scartarla e, con una forchetta, incidere dei solchi sulla polpa nel senso della lunghezza per imitare la consistenza di un'anguilla. Dopodiché, spennellarla con della fecola di patate, spennellando via l'eccesso. La salsa di cottura: In una ciotolina prepariamo la salsa mescolando sakè, mirin, salsa di soia e lo zucchero. In padella!: Metterla in una padella con un filo d'olio di semi e ripassarla a fuoco medio da ambo i lati, per farla diventare fuori croccantissima e dentro morbidissima. La glassatura: A questo punto, le concediamo un bel bagnetto versando la salsa di cottura direttamente in padella. A fuoco lentissimo, lasciamo che la salsa si riduca e glassi la melanzana. Ecco la trasformazione. Il gran finale: \"Sono un'anguilla, sono un'anguilla!\" gridava la nostra melanzana. E le fu preparato un letto di riso trionfale su cui fu dolcemente adagiata. Per guarnirla, come farle mancare dei semi di sesamo appena tostati e delle gloriose cipolline verdi? E la nostra melanzana è diventata un'anguilla.",
-    "videoIds": [],
-    "datePublished": "2025-09-03T20:09:44+02:00"
-  },
-  "ricette/tsukemono/daikon": {
-    "docId": "ricette/tsukemono/daikon",
-    "title": "Daikon-dzuke (大根の漬物)",
-    "description": "Daikon piccante sott'aceto",
-    "image": null,
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [
-      "daikon",
-      "rice",
-      "sake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "450g daikon",
-      "1 peperoncino rosso secco",
-      "2 cucchiai aceto di riso",
-      "1 cucchiaino di sake (opzionale)",
-      "1 cucchiaio di sale marino in fiocchi o mezzo cuucchiaio di sale in polvere",
-      "⅓ cup sugar (provato con 2 cucchiai grandi)"
-    ],
-    "instructionsText": "Taglia il daikon a meta', e poi a fettine di 5mm circa di spessore, ottenendo delle mezze lune. Mischia tutto molto bene e metti in un sacchetto di plastica a chiusura ermetica, cercando di far uscire tutta l'aria. All'inizio il liquido di marinatura sembrera' un po' poco, ma con il tempo il daikon, grazie al sale, espellera' un sacco di acqua. Metti in frigorifero, e' buono dopo 2-3 ore, ma suggerisco di aspettare almeno una settimana. Non ho idea di quanto si conservi, ma ne ho trovato uno dimenticato in frigo da mesi, ed era il migliore che avessi provato (e sono ancora vivo mesi dopo). Suppongo che se vada a male, sia anche facile accorgersene.",
-    "videoIds": [],
-    "datePublished": "2021-08-13T18:10:22+02:00"
-  },
-  "ricette/tsukemono/daikon_shiokombuzuke": {
-    "docId": "ricette/tsukemono/daikon_shiokombuzuke",
-    "title": "Daikon Shiokombuzuke",
-    "description": "Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!",
-    "image": "/img/ricette/daikon_shiokombuzuke.jpg",
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [
-      "daikon",
-      "kombu",
-      "sesame_oil",
-      "sesamo",
-      "shoyu"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "500g di Daikon",
-      "Sale (circa 2 cucchiai abbondanti per la spurgatura)",
-      "Shio Kombu (striscioline di alga kombu salata)",
-      "Peperoncino (a filetti o a scaglie)",
-      "2 cucchiai di Olio di sesamo",
-      "2 cucchiai di Shoyu (salsa di soia)",
-      "1 cucchiaio di Zucchero"
-    ],
-    "instructionsText": "Per prima cosa, prepara il daikon: taglialo in pezzi lunghi circa 6-7 cm, poi affettalo e ricavane delle listarelle. Metti le listarelle in una ciotola capiente e aggiungi il sale (\"copioso\", circa due cucchiai per mezzo chilo di daikon). Mischia bene con le mani per distribuirlo ovunque. Trasferisci il tutto in un colino, posiziona un piattino con un peso sopra (un barattolo pieno d'acqua va benissimo) e lascia riposare per circa mezz'ora. Il daikon rilascerà moltissima acqua. Passata la mezz'ora, sciacqua velocemente il daikon sotto l'acqua corrente per rimuovere il sale in eccesso. Ora la parte fondamentale: strizzalo con forza! Prendi un barattolo di vetro e inizia a comporre gli strati alternando: 1. Una dose di Daikon strizzato; 2. Una presa di Shio Kombu (l'ingrediente segreto, una vera bomba umami); 3. Un po' di peperoncino. Ripeti fino a riempire il barattolo. Per il condimento finale, versa nel barattolo: l'olio di sesamo, la salsa di soia e lo zucchero. Chiudi il barattolo e agita energicamente per amalgamare tutto. Metti in frigorifero. Sebbene basti qualche ora, lasciarlo riposare una notte intera è il top per far insaporire bene il tutto. Si conserva per qualche giorno, ma è così buono che finirà subito! Itadakimasu!",
-    "videoIds": [
-      "OoqRYJGzWmA"
-    ],
-    "datePublished": "2025-12-17T17:44:02+01:00"
-  },
-  "ricette/tsukemono/gari": {
-    "docId": "ricette/tsukemono/gari",
-    "title": "Gari",
-    "description": "Zenzero marinato",
-    "image": null,
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "250g zenzero fresco",
-      "1 cucchiaino di sale fino"
-    ],
-    "instructionsText": "Sbuccia lo zenzero raschiandolo con un cucchiaio, e lavalo con acqua fredda. Taglialo a fettine sottili, usando un pelapatate o una mandolina, e mettile in una ciotola. Aggiungi un cucchiaio di sale e lascia riposare per 10 minuti, viene meglio ancora se lo metti sotto un peso per far rilasciare il liquido. Intanto metti una pentola con l'acqua sul fuoco, e porta a bollore. Strizza bene lo zenzero, e mettilo a bollire per 1-2 minuti. Se lo zenzero e' molto piccante, puoi bollirlo per 2-3 minuti. Scolalo bene e distribuiscilo su un panno pulito, e lascialo asciugare finche' non si fredda completamente. Strizzalo bene e mettilo in un barattolo di vetro sterilizzato. Mentre lo zenzero asciuga, prepara l'amazu. Metti l'aceto, lo zucchero e il sale in una pentola, e porta a bollore. Lascia bollire per 1-2 minuti, finche' lo zucchero non si e' sciolto completamente. Lascia raffreddare completamente. Versa l'amazu sullo zenzero, e lascia riposare per 1-2 giorni prima di consumarlo. Si conserva per mesi in frigo.",
-    "videoIds": [
-      "eRxAtgrW2CE"
-    ],
-    "datePublished": "2023-10-21T11:35:53+02:00"
-  },
-  "ricette/tsukemono/kyuri-no-tsukemono": {
-    "docId": "ricette/tsukemono/kyuri-no-tsukemono",
-    "title": "Kyuri no Tsukemono",
-    "description": "Cetrioli sottaceto veloci",
-    "image": "/img/ricette/kyuri_no_tsukemono.jpg",
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [
-      "senape_karashi"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 Cetriolo",
-      "Sale q.b.",
-      "2 cucchiaini di Sushisu (aceto per sushi) (in alternativa, 2 cucchiaini di aceto di riso + 1 cucchiaino di zucchero)",
-      "1 cucchiaino di senape Karashi (in alternativa, va bene anche la senape comune)"
-    ],
-    "instructionsText": "Per prima cosa, preparare il cetriolo. Con la lama di un coltello, raschiare via le asperità dalla buccia. Spargere un po' di sale su un tagliere e massaggiare vigorosamente il cetriolo sul sale per qualche istante. Eliminare il sale in eccesso e inserire il cetriolo (tagliato a metà se necessario) in un sacchetto di plastica per alimenti. Aggiungere nel sacchetto i due cucchiaini di sushisu (o due chucchiaini di aceto di riso e un cucchiaino di zucchero) e il cucchiaino di senape. Per creare un effetto \"sottovuoto dei poveri\", immergere il sacchetto in acqua (lasciando l'apertura fuori) per far uscire tutta l'aria, quindi sigillarlo. Mettere il sacchetto in frigorifero a marinare per qualche ora. Una volta pronto, togliere il cetriolo dal sacchetto, tagliarlo a fette in diagonale, e disporle nel modo piu coreografico possibile su un bel piatto di portata per fare scena con i vostri ospiti. Condire con un po' del liquido di marinatura avanzato nel sacchetto e servire. Itadakimasu!",
-    "videoIds": [
-      "WcxIkdZa2XI"
-    ],
-    "datePublished": "2025-09-03T20:09:44+02:00"
-  },
-  "ricette/tsukemono/ninniku-no-misozuke": {
-    "docId": "ricette/tsukemono/ninniku-no-misozuke",
-    "title": "Ninniku no Misozuke",
-    "description": "Aglio conservato sotto miso",
-    "image": null,
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [
-      "mirin",
-      "miso",
-      "sake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "150g miso chiaro",
-      "25ml di sake",
-      "45ml di mirin",
-      "3 teste d'aglio"
-    ],
-    "instructionsText": "Pulire gli spicchi d'aglio e privarli del picciolo. Sterilizzare un barattolo di vetro. Tagliare gli spicchi per il lungo e togliere l'anima. Mettere gli spicchi d'aglio su una griglia, e lasciare asciugare tutta la notte. Questo aiuta a concentrare il sapore dell'aglio e a ridurre la quantita' di umidita' al suo interno. Mescolare il miso, il sake e il mirin in un piccolo pentolino, e scaldare mischiando per 2-3 minuti, fiche' non avra' assunto una consistenza liscia, cremosa e uniforme. Mettere il composto alternandolo a strati con l'aglio in un un barattolo. Far fermentare almeno 3 mesi in frigorifero.",
-    "videoIds": [],
-    "datePublished": "2024-04-09T20:09:34+02:00"
-  },
-  "ricette/tsukemono/ninniku-shoyuzuke": {
-    "docId": "ricette/tsukemono/ninniku-shoyuzuke",
-    "title": "Ninniku Shoyuzuke (ニンニク醤油漬け)",
-    "description": "Aglio conservato in salsa di soia",
-    "image": null,
-    "recipeCategory": "Marinati",
-    "recipeKeywords": [
-      "rice"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 tazza di spicchi di aglio",
-      "3/4 tazza di zucchero (a me sembra troppa)",
-      "1 tazza di salsa di soia",
-      "1/2 tazza di aceto di riso"
-    ],
-    "instructionsText": "Mettere la salsa di soia, lo zucchero e l'aceto di riso in un pentolino, portare a bollore e spegnere il fuoco. Versare il preparato in un barattolo di vetro sterilizzato insieme all'aglio. Chiudere il barattolo e mettere in frigo. Il composto e' pronto dopo 3-4 settimane (meglio 4-5) e si conserva in frigo almeno 12 settimane.",
-    "videoIds": [],
-    "datePublished": "2022-01-17T19:27:34+01:00"
-  },
-  "ricette/wagashi/oshiruko": {
-    "docId": "ricette/wagashi/oshiruko",
-    "title": "Oshiruko",
-    "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
-    "image": "/img/ricette/oshiruko.jpg",
-    "recipeCategory": null,
-    "recipeKeywords": [
-      "azuki",
-      "mochi"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [],
-    "instructionsText": "Per iniziare, dobbiamo applicare una tecnica giapponese chiamata shibunuki, che serve per levare il sapore amaro dai fagioli. Facciamo bollire gli azuki in acqua per un paio di minuti, dopodiché scartiamo completamente quest'acqua. A questo punto, rimettiamo i fagioli in pentola e aggiungiamo il nostro litro di acqua fresca. Lasciamo sobbollire il tutto per 30-40 minuti, finché i fagioli non diventano così teneri da potersi schiacciare facilmente tra le dita. Solo ora possiamo aggiungere i condimenti: versiamo lo zucchero di canna e il pizzico di sale. Lasciamo restringere la zuppa sul fuoco, prendendocela comoda e schiumando le impurità in superficie, fino a farle assumere la consistenza densa che desideriamo. Ora arriva il momento preferito: grigliare i mochi! Posizioniamo questi panetti dall'apparenza innocua su una griglia rovente. Vedrete che si gonfieranno, diventando mortalmente tenerosi e acquisendo una consistenza collosa e tenace, molto simile a quella del formaggio fuso. Non ci resta che servire: versiamo la zuppa di azuki caldissima in una ciotola di legno e vi adagiamo dentro il mochi grigliato. Attenzione a masticarlo molto bene prima di deglutire!",
-    "videoIds": [
-      "0Mcg9AhAKbQ"
-    ],
-    "datePublished": "2026-05-21T14:55:29+02:00"
-  },
-  "ricette/wagashi/warabi_mochi": {
-    "docId": "ricette/wagashi/warabi_mochi",
-    "title": "Warabi Mochi",
-    "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
-    "image": "/img/ricette/warabi_mochi.jpg",
-    "recipeCategory": null,
-    "recipeKeywords": [
-      "wagashi",
-      "potato_starch"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [],
-    "instructionsText": "Versate tutti gli ingredienti direttamente in una padella e mescolate per sciogliere eventuali grumi. Accendete il fuoco e, a fuoco basso, fate addensare lentamente mescolando costantemente. Quando diventa denso e inizia a solidificarsi, spegnete il fuoco e continuate a mescolare per circa 30 secondi. Preparate una ciotola con acqua e ghiaccio e trasferiteci dentro il composto. Aspettate che si raffreddi per poterlo toccare senza scottarvi. Da dentro l'acqua staccate i mochi della dimensione che preferite con le mani e riponeteli in un vassoio o piatto. Fateli raffreddare in frigo per almeno 10 minuti. Spolverateli con del kinako o del matcha, versateci sopra abbondante kuromitsu o sciroppo d'acero e gustateli freddi in una calda giornata estiva. — Aki",
-    "videoIds": [],
-    "datePublished": "2026-07-24T17:48:00+02:00"
-  },
-  "ricette/yakimono/gyoza": {
-    "docId": "ricette/yakimono/gyoza",
-    "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
-    "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
-    "image": "/img/ricette/gyoza1.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "nira",
-      "sake",
-      "sesame_oil",
-      "sesamo",
-      "shiitake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "250g di carne di maiale macinata, preferite un taglio grasso come il collo.",
-      "300g di cavolo cappuccio",
-      "2 spicchi d'aglio",
-      "1 cucchiaio di zenzero fresco grattugiato",
-      "1 pizzico di sale",
-      "pepe nero macinato a piacere",
-      "50g di nira (erba aglina, circa mezzo mazzo)",
-      "2 funghi shiitake (opzionali)",
-      "1 cucchiaio di olio di sesamo",
-      "1 cucchiaio di salsa di soia",
-      "1 cucchiaio di sake"
-    ],
-    "instructionsText": "Tritare finemente il cavolo e metterlo in una ciotola con un cucchiaio di sale. Lasciar riposare per 10 minuti, poi sciacquate e strizzare bene il cavolo per eliminare l'acqua in eccesso. Mentre il cavolo sta li per conto suo a perdere acqua, tritare finemente l'aglio, lo zenzero e il nira (il nira non va salato: ha poca acqua e si aggiunge direttamente al ripieno). Mettere tutto in una ciotola con la carne di maiale e gli altri ingredienti e mescolare finché non si rompono le proteine della carne e il composto diventa omogeneo e quasi colloso. Con un cucchiaino, prendere un po' di ripieno e metterlo al centro di una sfoglia di pasta per gyoza. Bagnare i bordi con un po' d'acqua e chiudere a mezzaluna, facendo delle pieghe a ventaglio. Siccome faccio pena a chiudere i gyoza, vi linko un video di come si chiudono i gyoza: link Mettete i gyoza chiusi su un foglio di carta da forno, cosparso leggermente con della fecola di patate, o amido di mais. Questo non solo evita che i gyoza si attacchino al foglio, ma l'amido, sciogliendosi nell'acqua in cottura, fara' una splendida crosticina dorata. Piu' o meno il risultato e' questo (notare quello in basso a sinistra, detto anche Gyozimodo): !Gyoza",
-    "videoIds": [],
-    "datePublished": "2024-05-07T17:16:28+02:00"
-  },
-  "ricette/yakimono/harami_kushi": {
-    "docId": "ricette/yakimono/harami_kushi",
-    "title": "Harami Kushi",
-    "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
-    "image": "/img/ricette/harami_kushi.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "shoyu",
-      "mirin",
-      "teriyaki",
-      "secondi"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "diaframma di manzo q.b.",
-      "sale q.b.",
-      "pepe q.b.",
-      "1 parte di salsa di soia",
-      "1 parte di mirin",
-      "1 parte di zucchero",
-      "2 parti di salsa teriyaki",
-      "1 parte di aceto di riso"
-    ],
-    "instructionsText": "Taglia il diaframma di manzo a striscioline, prestando attenzione a fare il taglio controvena. Infilza le striscioline di carne sugli spiedini nel senso della lunghezza. Per la variante A, condisci gli spiedini in maniera semplice utilizzando solo sale e pepe. Per la variante B, prepara una marinata mescolando la salsa di soia, il mirin e lo zucchero, e lascia marinare gli spiedini per circa un'ora. Per la variante C, unisci in una ciotolina la salsa teriyaki e l'aceto di riso per ottenere una salsa dal gusto deciso. Scalda molto bene una padella in ferro e cuoci gli spiedini fino a rosolarli a dovere, in modo da favorire la reazione di Maillard.",
-    "videoIds": [
-      "9fqNjvAB6qg"
-    ],
-    "datePublished": "2026-11-23T16:48:13+01:00"
-  },
-  "ricette/yakimono/isobeyaki": {
-    "docId": "ricette/yakimono/isobeyaki",
-    "title": "Isobeyaki",
-    "description": "Mochi grigliato avvolto nell'alga nori, uno snack semplice e \"pericolosamente\" buono",
-    "image": "/img/ricette/isobeyaki.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "snack",
-      "vegan",
-      "nori",
-      "shoyu"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Kirimochi (panetti di riso glutinoso essiccati)",
-      "Salsa di soia (Shoyu)",
-      "Alga Nori (tagliata a strisce)"
-    ],
-    "instructionsText": "Per questa ricetta partiamo dai Kirimochi, i classici blocchetti di mochi duri e rettangolari che si trovano in commercio. Il primo passaggio è la cottura: possiamo usare una griglia a maglia fine (se avete i fornelli a gas) oppure una semplice padella antiaderente. Cuociamo il mochi a fuoco medio. Vedrete che piano piano inizierà a gonfiarsi, dorarsi in superficie e diventare morbido. Una volta grigliato, il Kirimochi cambia nome e diventa Yakimochi (letteralmente \"mochi grigliato\"). Preparate una ciotolina con della salsa di soia. Prendete il mochi caldissimo direttamente dalla griglia e tuffatelo rapidamente nella soia, rigirandolo per farlo insaporire bene su entrambi i lati. Infine, prendete una striscia di alga nori e avvolgetela intorno al mochi ancora caldo: l'alga si attaccherà grazie all'umidità della soia e al calore, permettendovi di afferrarlo con le mani (facendo attenzione a non scottarvi). Ecco a voi l'Isobeyaki, pronto per essere addentato.",
-    "videoIds": [
-      "4XRlLfW_Wf0"
-    ],
-    "datePublished": "2026-01-25T16:29:55+01:00"
-  },
-  "ricette/yakimono/nasu_niku_miso": {
-    "docId": "ricette/yakimono/nasu_niku_miso",
-    "title": "Nasu no Niku Miso",
-    "description": "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco.",
-    "image": "/img/ricette/nasu_niku_miso.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "nasu",
-      "miso",
-      "shiso",
-      "sesamo",
-      "shoyu",
-      "mirin",
-      "sake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "1 Melanzana",
-      "Carne macinata (di maiale o mista)",
-      "Mirin",
-      "Sake",
-      "Salsa di soia (Shoyu)",
-      "Aglio tritato",
-      "Zenzero tritato",
-      "1 cucchiaio di Miso",
-      "Foglie di Shiso",
-      "Sesamo tostato"
-    ],
-    "instructionsText": "Per prima cosa, tagliate la melanzana in pezzi irregolari (taglio rangiri) e mettetela a cuocere in una padella con un filo di olio di semi. Quando i pezzi si saranno ammorbiditi e dorati, toglieteli dal fuoco e teneteli da parte. Nella stessa padella, mettete a cuocere la carne macinata. Conditela con con mirin, sake e salsa di soia, ed aggiungiamo un trito di aglio e zenzero. Aggiungiamo un bel cucchiaio di miso, aiutandoci con un po' d'acqua per farlo sciogliere bene. Spadellate vigorosamente fino a quando la carne sarà ben rosolata e saporita. A questo punto, riunite le melanzane cotte in precedenza alla carne e saltate tutto insieme per far amalgamare i sapori. Ed ecco pronto il vostro Nasu no niku miso, una preparazione tipica di carne macinata al miso e melanzane. Guarnite con delle foglie di shiso tagliate finemente e concludete con una bella grattata di sesamo tostato, e gustatela con una bella ciotola di riso bianco!",
-    "videoIds": [
-      "oMWKn_h63x4"
-    ],
-    "datePublished": "2026-07-30T18:00:47+02:00"
-  },
-  "ricette/yakimono/negi_shio_remon_chikin": {
-    "docId": "ricette/yakimono/negi_shio_remon_chikin",
-    "title": "Negi Shio Remon Chikin",
-    "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
-    "image": "/img/ricette/negi_shio_remon_chikin.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "pollo",
-      "estivo",
-      "negi",
-      "limone",
-      "sake"
-    ],
-    "recipeYield": "1-2 persone",
-    "recipeIngredient": [
-      "1 trancio di pollo (preferibilmente sovracoscia disossata)",
-      "1 cucchiaio di sake",
-      "1 bel mucchio di cipolline (o negi)",
-      "1 cucchiaino di salsa d'ostriche",
-      "1 cucchiaino di olio di sesamo",
-      "1 cucchiaino di dashi in polvere",
-      "q.b. di sale e pepe",
-      "1/2 limone (succo e scorza)",
-      "q.b. di fecola di patate"
-    ],
-    "instructionsText": "Iniziate mettendo a marinare il trancio di pollo con un cucchiaio di sake, massaggiandolo leggermente per far assorbire il liquido. Nel frattempo, dedicatevi alla preparazione del condimento. Tagliate le cipolline a rondelle molto sottili e trasferitele in una ciotolina. Conditele con la salsa d'ostriche, l'olio di sesamo, il dashi in polvere, sale, pepe, il succo e la scorza grattugiata del limone. Mescolate bene il tutto e mettete la salsa a riposare affinché i sapori si amalgamino alla perfezione. Recuperate il pollo dalla marinatura e asciugatelo con molta cura utilizzando della carta assorbente. Salate la superficie e procedete a incipriare delicatamente ambo i lati con un velo sottile di fecola di patate. Una volta che il pollo risulterà ben dorato e croccante, trasferitelo su un tagliere e affettatelo a striscioline. Questo taglio è essenziale per poter gustare comodamente il piatto utilizzando le bacchette. Adagiate le fettine di pollo sul piatto da portata, magari decorando il fondo con delle foglie fresche, e andate a scofanare sulla superficie tutto il vostro delizioso condimento a base di cipolline e limone.",
-    "videoIds": [
-      "W7fclMAPLX0"
-    ],
-    "datePublished": "2026-08-10T15:06:00+02:00"
-  },
-  "ricette/yakimono/shogayaki": {
-    "docId": "ricette/yakimono/shogayaki",
-    "title": "Shogayaki: ricetta del maiale allo zenzero",
-    "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
-    "image": "/img/ricette/shogayaki.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "mirin",
-      "potato_starch",
-      "sake"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "4 fettine di arista di maiale, sottili ma non troppo, meno di 1 cm",
-      "fecola di patate per infarinare leggermente le fettine"
-    ],
-    "instructionsText": "Trita finemente lo zenzero, la mela e la cipolla, poi mescolali insieme agli altri ingredienti della salsa in una ciotola. Fai qualche taglietto sui bordi e sui nervetti delle fettine, come per i saltimbocca, per evitare che si accartoccino in cottura. Infarina leggerissimamente le fettine di maiale con la fecola di patate. Così leggermente che puoi usare un pennello, come fosse cipria. Anzi, meglio dire “incipriare” le fettine piuttosto che infarinarle. Scalda una padella antiaderente con un filo di olio. Metti a rosolare tutte le fettine da un lato per circa un minuto, o poco meno, finché sono ben rosolate. Girale e cuocile dall’altro lato per circa 30 secondi. A questo punto aggiungi la salsa direttamente in padella e lascia cuocere ancora per al massimo un minuto, giusto il tempo che la carne si insaporisca bene. Togli le fettine dalla padella e fai finire di addensare la salsa. Servi gli shogayaki guarnendo con la salsa rimasta.",
-    "videoIds": [
-      "kq9OBEQw4E4"
-    ],
-    "datePublished": "2021-06-07T17:46:15+02:00"
-  },
-  "ricette/yakimono/takenoko_niku_miso": {
-    "docId": "ricette/yakimono/takenoko_niku_miso",
-    "title": "Takenoko e Niku Miso",
-    "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
-    "image": "/img/ricette/takenoko_niku_miso.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "takenoko",
-      "sesame_oil",
-      "miso",
-      "negi",
-      "primaverile"
-    ],
-    "recipeYield": null,
-    "recipeIngredient": [
-      "Germoglio di bambù (Takenoko) precotto e tagliato a fette",
-      "Carne trita di pollo o di maiale",
-      "1 spicchio d'aglio",
-      "Un pezzo di zenzero fresco",
-      "Olio di sesamo",
-      "1 cucchiaio di Miso",
-      "1 cucchiaio di salsa Tonkatsu (sostituibile con un sacco di altre salse)",
-      "Cipolline (Negi)",
-      "Olio al sesamo piccante (Raiu)"
-    ],
-    "instructionsText": "Per iniziare, sgrattugiamo finemente uno spicchio d'aglio e un pezzetto di zenzero fresco per creare la nostra base aromatica. In un padellino, scaldiamo dolcemente un po' di olio di sesamo e uniamo la nostra base di aglio e zenzero. Aggiungiamo la carne trita (che può essere di pollo o di maiale, a vostra scelta) e le fettine di takenoko. : A questo punto inseriamo i condimenti principali: un cucchiaio di miso e un cucchiaio di salsa tonkatsu. Procediamo con delle spadellate vigorose nel movimento ma sempre a fiamma dolce, lasciando che i liquidi si restringano piano e vengano assorbiti dalla carne e dal bambù. Una volta che il piatto è ben caramellato e ristretto, lo trasferiamo in una ciotola per servirlo. Per completare l'opera, guarniamo con le immancabili cipolline fresche tritate e aggiungiamo qualche goccia di raiu, l'olio al sesamo piccante che farà impazzire le vostre papille gustative. Buon appetito, o per meglio dire, Itadakimasu!",
-    "videoIds": [
-      "0CdyqA8cCfQ"
-    ],
-    "datePublished": "2026-06-08T12:56:37+02:00"
-  },
-  "ricette/yakimono/teriyaki_chicken": {
-    "docId": "ricette/yakimono/teriyaki_chicken",
-    "title": "Pollo teriyaki: ricetta giapponese originale",
-    "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
-    "image": null,
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [],
-    "recipeYield": "1 persona",
-    "recipeIngredient": [
-      "1 sovracoscia di pollo (preferibilmente con la pelle)",
-      "3 cucchiai di Mirin",
-      "3 cucchiai di Sake",
-      "3 cucchiai di Salsa di soia (Shoyu)",
-      "Riso bianco al vapore come accompagnamento"
-    ],
-    "instructionsText": "La chiave per un ottimo pollo teriyaki risiede nella gestione del calore e del grasso. Iniziamo disponendo la sovracoscia in un pentolino o una padella antiaderente ancora fredda, posizionandola con il lato della pelle verso il basso. Accendiamo il fuoco e lo regoliamo al minimo: il segreto è la lentezza. Lasciamo che il pollo rosoli dolcemente per circa 7-8 minuti; questo permetterà al grasso sottocutaneo di sciogliersi lentamente, rendendo la pelle croccante e sottile. Una volta che la pelle è ben dorata, giriamo il pollo e procediamo con la cottura dell'altro lato. Durante questa fase, è fondamentale utilizzare della carta assorbente per tamponare ed eliminare tutto il grasso in eccesso rilasciato dal pollo nella padella. Questo passaggio è cruciale per evitare che la salsa finale risulti untuosa. Continuiamo la cottura per altri 3-4 minuti fino a quando entrambi i lati saranno ben rosolati, quindi togliamo temporaneamente il pollo dalla padella e lasciamolo riposare. Prepariamo ora la salsa teriyaki nella stessa padella. Versiamo il mirin e il sake, alziamo leggermente la fiamma per far evaporare l'alcol e poi aggiungiamo la salsa di soia. Quando l'intruglio inizia a sobbollire, lasciamolo restringere per circa un minuto. Reintroduciamo il pollo nella padella e iniziamo a glassarlo con cura, girandolo più volte per farlo caramellare uniformemente su tutti i lati. Vogliamo che la salsa diventi splendente e affascinante, avvolgendo il pollo come una lacca. Infine, affettiamo il pollo a striscioline, come farebbe un vero chef di Hokuto, e disponiamolo coreograficamente su un letto di riso bianco al vapore. Non dimentichiamo di versare sopra tutta la salsa rimasta nella padella: sarebbe un delitto sprecarla.",
-    "videoIds": [
-      "4urhrkpiV5o"
-    ],
-    "datePublished": "2021-06-07T17:54:53+02:00"
-  },
-  "ricette/yakimono/yurin_butakoma": {
-    "docId": "ricette/yakimono/yurin_butakoma",
-    "title": "Yurin Butakoma",
-    "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
-    "image": "/img/ricette/yurin_butakoma.jpg",
-    "recipeCategory": "Griglia",
-    "recipeKeywords": [
-      "shoyu",
-      "sake",
-      "potato_starch",
-      "negi"
-    ],
-    "recipeYield": "1 persona",
-    "recipeIngredient": [],
-    "instructionsText": "Taglia i cipollotti a rondelle sottili e tienili da parte: serviranno per la guarnizione finale. Prendi la carne di maiale tagliata sottilissima: pancetta, collo o spalla vanno benissimo. Infarina la carne, anzi \"infecolala\", con la , massaggiandola con le mani in modo che ogni fettina sia ricoperta da un velo sottile. Prepara la salsina di cottura: in una ciotolina mescola la salsa ponzu, la salsa di soia, lo zucchero, l'aglio schiacciato con lo spremiaglio e il sake. Scalda un filo di olio di semi in una padella, aggiungi la carne e cuocila a fuoco medio, girandola spesso per farla cuocere in modo uniforme. Non appena la carne perde il colore rosa, versa la salsina e lasciala asciugare finché il maiale diventa croccante e quasi caramellato. Servi il maiale in una ciotola, guarnito con i cipollotti tagliati all'inizio, e accompagnalo con una ciotola di riso bianco.",
-    "videoIds": [
-      "5TMcRlMi1V0"
-    ],
-    "datePublished": "2026-10-26T14:08:38+01:00"
-  },
-  "ricette/zuppe/misoshiru": {
-    "docId": "ricette/zuppe/misoshiru",
+  "ricette/shirumono/misoshiru": {
+    "docId": "ricette/shirumono/misoshiru",
     "title": "Zuppa di miso (misoshiru): ricetta classica",
     "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
     "image": "/img/ricette/misoshiru.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/zuppa_di_miso/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "miso",
@@ -2364,11 +2220,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2025-10-27T22:43:02+01:00"
   },
-  "ricette/zuppe/osuimono": {
-    "docId": "ricette/zuppe/osuimono",
+  "ricette/shirumono/osuimono": {
+    "docId": "ricette/shirumono/osuimono",
     "title": "Osuimono Vegano",
     "description": "Zuppa trasparente e delicatissima, una versione vegana facile facile.",
     "image": null,
+    "categoryId": "shirumono",
+    "permalink": "/ricette/osuimono/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "vegan",
@@ -2388,11 +2246,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [],
     "datePublished": "2025-09-03T20:16:10+02:00"
   },
-  "ricette/zuppe/renkon_no_misoshiru": {
-    "docId": "ricette/zuppe/renkon_no_misoshiru",
+  "ricette/shirumono/renkon_no_misoshiru": {
+    "docId": "ricette/shirumono/renkon_no_misoshiru",
     "title": "Renkon no Misoshiru",
     "description": "Zuppa di miso vegana con fette di radice di loto intagliate a teschio: la ricetta di Halloween spaventosamente facile, bella e buona.",
     "image": "/img/ricette/renkon_no_misoshiru.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/renkon_no_misoshiru/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "vegan",
@@ -2408,35 +2268,21 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-10-12T09:31:33+02:00"
   },
-  "ricette/zuppe/shogayu": {
-    "docId": "ricette/zuppe/shogayu",
-    "title": "Shogayu",
-    "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
-    "image": "/img/ricette/shogayu.jpg",
-    "recipeCategory": "Zuppe",
-    "recipeKeywords": [
-      "invernale",
-      "tradizionale"
-    ],
-    "recipeYield": "2 persone",
-    "recipeIngredient": [],
-    "instructionsText": "Pela un pezzo generoso di zenzero fresco e grattugialo finemente con l'oroshigane, poi trasferiscilo in un pentolino raccogliendo anche tutto il succo rilasciato. Unisci le due tazze d'acqua nel pentolino e scalda a fuoco dolce. Nel frattempo sciogli il cucchiaio di fecola di patate in poca acqua fredda in una ciotolina, mescolando fino a ottenere un composto liscio. Appena l'acqua nel pentolino inizia a sobbollire, versa a filo il composto di fecola di patate mescolando in modo che la bevanda diventi leggermente vellutata. Aggiungi i due cucchiai di miele, dai un'ultima mescolata, versa nelle tazze e completa ciascuna con una fettina di limone prima di servire.",
-    "videoIds": [
-      "5G_gZjRIQqg"
-    ],
-    "datePublished": null
-  },
-  "ricette/zuppe/supu_gyoza": {
-    "docId": "ricette/zuppe/supu_gyoza",
+  "ricette/shirumono/supu_gyoza": {
+    "docId": "ricette/shirumono/supu_gyoza",
     "title": "Sūpu Gyōza",
     "description": "Sūpu Gyōza: una variante calda e confortante dei classici gyoza, cotti direttamente in un saporito brodo di dashi, soia e mirin con cavolo cinese e carote.",
     "image": "/img/ricette/supu_gyoza.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/supu_gyoza/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "dashi",
       "shoyu",
       "mirin",
-      "invernale"
+      "invernale",
+      "maiale",
+      "chuka"
     ],
     "recipeYield": "2 persone",
     "recipeIngredient": [],
@@ -2446,16 +2292,20 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-11-02T15:09:56+01:00"
   },
-  "ricette/zuppe/tofu_and_eggs": {
-    "docId": "ricette/zuppe/tofu_and_eggs",
+  "ricette/shirumono/tofu_and_eggs": {
+    "docId": "ricette/shirumono/tofu_and_eggs",
     "title": "Tofu in \"stracciatella\" con verdure",
     "description": "Una ricetta buona, economica, sana, proteica e facile da fare.",
     "image": "/img/ricette/tofu_and_eggs.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/zuppa_di_tofu_e_uova/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "mirin",
       "potato_starch",
-      "shiitake"
+      "shiitake",
+      "tofu",
+      "uova"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2474,11 +2324,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [],
     "datePublished": "2025-10-01T15:17:03+02:00"
   },
-  "ricette/zuppe/tonjiru": {
-    "docId": "ricette/zuppe/tonjiru",
+  "ricette/shirumono/tonjiru": {
+    "docId": "ricette/shirumono/tonjiru",
     "title": "Tonjiru",
     "description": "La zuppa giapponese più confortante, un \"reset dell'anima\" ricco di maiale e verdure di radice.",
     "image": "/img/ricette/tonjiru.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/tonjiru/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "daikon",
@@ -2486,7 +2338,8 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
       "miso",
       "sesame_oil",
       "sesamo",
-      "invernale"
+      "invernale",
+      "maiale"
     ],
     "recipeYield": "4 persone",
     "recipeIngredient": [
@@ -2512,11 +2365,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2025-02-15T15:15:08+01:00"
   },
-  "ricette/zuppe/vegan-misoshiru": {
-    "docId": "ricette/zuppe/vegan-misoshiru",
+  "ricette/shirumono/vegan-misoshiru": {
+    "docId": "ricette/shirumono/vegan-misoshiru",
     "title": "Zuppa di Miso Vegana",
     "description": "La versione vegana della zuppa di miso.",
     "image": "/img/ricette/vegan_misoshiru.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/zuppa_di_miso_vegana/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "vegan",
@@ -2535,18 +2390,21 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [],
     "datePublished": "2025-09-05T10:46:48+02:00"
   },
-  "ricette/zuppe/wakatake": {
-    "docId": "ricette/zuppe/wakatake",
+  "ricette/shirumono/wakatake": {
+    "docId": "ricette/shirumono/wakatake",
     "title": "Wakatake",
     "description": "Una zuppa giapponese facilissima, velocissima e buonissima a base di germogli di bambù e alga wakame.",
     "image": "/img/ricette/wakatake.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/wakatake/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "takenoko",
       "dashi",
       "wakame",
       "shoyu",
-      "primaverile"
+      "primaverile",
+      "verdure"
     ],
     "recipeYield": null,
     "recipeIngredient": [
@@ -2562,11 +2420,13 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2026-06-08T12:56:57+02:00"
   },
-  "ricette/zuppe/zuppa_di_miso_e_funghi": {
-    "docId": "ricette/zuppe/zuppa_di_miso_e_funghi",
+  "ricette/shirumono/zuppa_di_miso_e_funghi": {
+    "docId": "ricette/shirumono/zuppa_di_miso_e_funghi",
     "title": "Zuppa di Miso e Funghi Vegana",
     "description": "Una zuppa di miso vegana, perfetta per l'autunno, con shiitake, enoki e miso rosso.",
     "image": "/img/ricette/zuppa-miso-funghi.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/zuppa-miso-funghi-vegana/",
     "recipeCategory": "Zuppe",
     "recipeKeywords": [
       "vegan",
@@ -2587,5 +2447,2062 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "instructionsText": "Questa ricetta si prepara in due fasi: la preparazione del dashi (giorno 1) e la cottura della zuppa (giorno 2).",
     "videoIds": [],
     "datePublished": "2025-11-16T17:49:50+01:00"
+  },
+  "ricette/tsukemono/daikon": {
+    "docId": "ricette/tsukemono/daikon",
+    "title": "Daikon-dzuke (大根の漬物)",
+    "description": "Daikon piccante sott'aceto",
+    "image": null,
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/daikon_dzuke/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "daikon",
+      "rice",
+      "sake",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "450g daikon",
+      "1 peperoncino rosso secco",
+      "2 cucchiai aceto di riso",
+      "1 cucchiaino di sake (opzionale)",
+      "1 cucchiaio di sale marino in fiocchi o mezzo cuucchiaio di sale in polvere",
+      "⅓ cup sugar (provato con 2 cucchiai grandi)"
+    ],
+    "instructionsText": "Taglia il daikon a meta', e poi a fettine di 5mm circa di spessore, ottenendo delle mezze lune. Mischia tutto molto bene e metti in un sacchetto di plastica a chiusura ermetica, cercando di far uscire tutta l'aria. All'inizio il liquido di marinatura sembrera' un po' poco, ma con il tempo il daikon, grazie al sale, espellera' un sacco di acqua. Metti in frigorifero, e' buono dopo 2-3 ore, ma suggerisco di aspettare almeno una settimana. Non ho idea di quanto si conservi, ma ne ho trovato uno dimenticato in frigo da mesi, ed era il migliore che avessi provato (e sono ancora vivo mesi dopo). Suppongo che se vada a male, sia anche facile accorgersene.",
+    "videoIds": [],
+    "datePublished": "2021-08-13T18:10:22+02:00"
+  },
+  "ricette/tsukemono/daikon_shiokombuzuke": {
+    "docId": "ricette/tsukemono/daikon_shiokombuzuke",
+    "title": "Daikon Shiokombuzuke",
+    "description": "Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!",
+    "image": "/img/ricette/daikon_shiokombuzuke.jpg",
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/daikon_shiokombuzuke/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "daikon",
+      "kombu",
+      "sesame_oil",
+      "sesamo",
+      "shoyu",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "500g di Daikon",
+      "Sale (circa 2 cucchiai abbondanti per la spurgatura)",
+      "Shio Kombu (striscioline di alga kombu salata)",
+      "Peperoncino (a filetti o a scaglie)",
+      "2 cucchiai di Olio di sesamo",
+      "2 cucchiai di Shoyu (salsa di soia)",
+      "1 cucchiaio di Zucchero"
+    ],
+    "instructionsText": "Per prima cosa, prepara il daikon: taglialo in pezzi lunghi circa 6-7 cm, poi affettalo e ricavane delle listarelle. Metti le listarelle in una ciotola capiente e aggiungi il sale (\"copioso\", circa due cucchiai per mezzo chilo di daikon). Mischia bene con le mani per distribuirlo ovunque. Trasferisci il tutto in un colino, posiziona un piattino con un peso sopra (un barattolo pieno d'acqua va benissimo) e lascia riposare per circa mezz'ora. Il daikon rilascerà moltissima acqua. Passata la mezz'ora, sciacqua velocemente il daikon sotto l'acqua corrente per rimuovere il sale in eccesso. Ora la parte fondamentale: strizzalo con forza! Prendi un barattolo di vetro e inizia a comporre gli strati alternando: 1. Una dose di Daikon strizzato; 2. Una presa di Shio Kombu (l'ingrediente segreto, una vera bomba umami); 3. Un po' di peperoncino. Ripeti fino a riempire il barattolo. Per il condimento finale, versa nel barattolo: l'olio di sesamo, la salsa di soia e lo zucchero. Chiudi il barattolo e agita energicamente per amalgamare tutto. Metti in frigorifero. Sebbene basti qualche ora, lasciarlo riposare una notte intera è il top per far insaporire bene il tutto. Si conserva per qualche giorno, ma è così buono che finirà subito! Itadakimasu!",
+    "videoIds": [
+      "OoqRYJGzWmA"
+    ],
+    "datePublished": "2025-12-17T17:44:02+01:00"
+  },
+  "ricette/tsukemono/gari": {
+    "docId": "ricette/tsukemono/gari",
+    "title": "Gari",
+    "description": "Zenzero marinato",
+    "image": null,
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/gari/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "250g zenzero fresco",
+      "1 cucchiaino di sale fino"
+    ],
+    "instructionsText": "Sbuccia lo zenzero raschiandolo con un cucchiaio, e lavalo con acqua fredda. Taglialo a fettine sottili, usando un pelapatate o una mandolina, e mettile in una ciotola. Aggiungi un cucchiaio di sale e lascia riposare per 10 minuti, viene meglio ancora se lo metti sotto un peso per far rilasciare il liquido. Intanto metti una pentola con l'acqua sul fuoco, e porta a bollore. Strizza bene lo zenzero, e mettilo a bollire per 1-2 minuti. Se lo zenzero e' molto piccante, puoi bollirlo per 2-3 minuti. Scolalo bene e distribuiscilo su un panno pulito, e lascialo asciugare finche' non si fredda completamente. Strizzalo bene e mettilo in un barattolo di vetro sterilizzato. Mentre lo zenzero asciuga, prepara l'amazu. Metti l'aceto, lo zucchero e il sale in una pentola, e porta a bollore. Lascia bollire per 1-2 minuti, finche' lo zucchero non si e' sciolto completamente. Lascia raffreddare completamente. Versa l'amazu sullo zenzero, e lascia riposare per 1-2 giorni prima di consumarlo. Si conserva per mesi in frigo.",
+    "videoIds": [
+      "eRxAtgrW2CE"
+    ],
+    "datePublished": "2023-10-21T11:35:53+02:00"
+  },
+  "ricette/tsukemono/kyuri-no-tsukemono": {
+    "docId": "ricette/tsukemono/kyuri-no-tsukemono",
+    "title": "Kyuri no Tsukemono",
+    "description": "Cetrioli sottaceto veloci",
+    "image": "/img/ricette/kyuri_no_tsukemono.jpg",
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/kyuri_no_tsukemono/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "senape_karashi",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 Cetriolo",
+      "Sale q.b.",
+      "2 cucchiaini di Sushisu (aceto per sushi) (in alternativa, 2 cucchiaini di aceto di riso + 1 cucchiaino di zucchero)",
+      "1 cucchiaino di senape Karashi (in alternativa, va bene anche la senape comune)"
+    ],
+    "instructionsText": "Per prima cosa, preparare il cetriolo. Con la lama di un coltello, raschiare via le asperità dalla buccia. Spargere un po' di sale su un tagliere e massaggiare vigorosamente il cetriolo sul sale per qualche istante. Eliminare il sale in eccesso e inserire il cetriolo (tagliato a metà se necessario) in un sacchetto di plastica per alimenti. Aggiungere nel sacchetto i due cucchiaini di sushisu (o due chucchiaini di aceto di riso e un cucchiaino di zucchero) e il cucchiaino di senape. Per creare un effetto \"sottovuoto dei poveri\", immergere il sacchetto in acqua (lasciando l'apertura fuori) per far uscire tutta l'aria, quindi sigillarlo. Mettere il sacchetto in frigorifero a marinare per qualche ora. Una volta pronto, togliere il cetriolo dal sacchetto, tagliarlo a fette in diagonale, e disporle nel modo piu coreografico possibile su un bel piatto di portata per fare scena con i vostri ospiti. Condire con un po' del liquido di marinatura avanzato nel sacchetto e servire. Itadakimasu!",
+    "videoIds": [
+      "WcxIkdZa2XI"
+    ],
+    "datePublished": "2025-09-03T20:09:44+02:00"
+  },
+  "ricette/tsukemono/nametake": {
+    "docId": "ricette/tsukemono/nametake",
+    "title": "Nametake",
+    "description": "Una ricetta giapponese \"casalinga\" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.",
+    "image": "/img/ricette/nametake.jpg",
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/nametake/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "enoki",
+      "mirin",
+      "rice",
+      "sake",
+      "verdure",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 confezione di Funghi Enoki",
+      "2 cucchiai di Salsa di Soia",
+      "2 cucchiai di Mirin",
+      "1 cucchiaio di Sake",
+      "1 cucchiaino di Zucchero",
+      "1 cucchiaio di Aceto di Riso"
+    ],
+    "instructionsText": "Per iniziare, prendi il mazzetto di funghi Enoki e rimuovi con un coltello la base del cespo (la parte con le radici), quindi taglia i funghi restanti in tre parti uguali. Trasferisci tutto in un pentolino e aggiungi direttamente a freddo i condimenti: la salsa di soia, il mirin, il sake e il cucchiaino di zucchero. Accendi il fornello e fai cuocere a fuoco medio per circa 5 minuti, mescolando di tanto in tanto; noterai che i funghi rilasceranno la loro acqua e si ammorbidiranno rapidamente. Quando la salsa di cottura si sarà leggermente ritirata e addensata, versa un cucchiaio di aceto di riso e lascia andare sul fuoco ancora per un paio di minuti per far amalgamare bene i sapori. A questo punto il Nametake è pronto: puoi servirlo immediatamente sopra una ciotola di riso fumante o trasferirlo in un barattolo per conservarlo in frigorifero.",
+    "videoIds": [],
+    "datePublished": "2025-12-28T19:43:10+01:00"
+  },
+  "ricette/tsukemono/ninniku-no-misozuke": {
+    "docId": "ricette/tsukemono/ninniku-no-misozuke",
+    "title": "Ninniku no Misozuke",
+    "description": "Aglio conservato sotto miso",
+    "image": null,
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/ninniku_no_misozuke/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "mirin",
+      "miso",
+      "sake",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "150g miso chiaro",
+      "25ml di sake",
+      "45ml di mirin",
+      "3 teste d'aglio"
+    ],
+    "instructionsText": "Pulire gli spicchi d'aglio e privarli del picciolo. Sterilizzare un barattolo di vetro. Tagliare gli spicchi per il lungo e togliere l'anima. Mettere gli spicchi d'aglio su una griglia, e lasciare asciugare tutta la notte. Questo aiuta a concentrare il sapore dell'aglio e a ridurre la quantita' di umidita' al suo interno. Mescolare il miso, il sake e il mirin in un piccolo pentolino, e scaldare mischiando per 2-3 minuti, fiche' non avra' assunto una consistenza liscia, cremosa e uniforme. Mettere il composto alternandolo a strati con l'aglio in un un barattolo. Far fermentare almeno 3 mesi in frigorifero.",
+    "videoIds": [],
+    "datePublished": "2024-04-09T20:09:34+02:00"
+  },
+  "ricette/tsukemono/ninniku-shoyuzuke": {
+    "docId": "ricette/tsukemono/ninniku-shoyuzuke",
+    "title": "Ninniku Shoyuzuke (ニンニク醤油漬け)",
+    "description": "Aglio conservato in salsa di soia",
+    "image": null,
+    "categoryId": "tsukemono",
+    "permalink": "/ricette/ninniku_shoyuzuke/",
+    "recipeCategory": "Marinati",
+    "recipeKeywords": [
+      "rice",
+      "vegan"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 tazza di spicchi di aglio",
+      "3/4 tazza di zucchero (a me sembra troppa)",
+      "1 tazza di salsa di soia",
+      "1/2 tazza di aceto di riso"
+    ],
+    "instructionsText": "Mettere la salsa di soia, lo zucchero e l'aceto di riso in un pentolino, portare a bollore e spegnere il fuoco. Versare il preparato in un barattolo di vetro sterilizzato insieme all'aglio. Chiudere il barattolo e mettere in frigo. Il composto e' pronto dopo 3-4 settimane (meglio 4-5) e si conserva in frigo almeno 12 settimane.",
+    "videoIds": [],
+    "datePublished": "2022-01-17T19:27:34+01:00"
+  },
+  "ricette/yakimono/gyoza": {
+    "docId": "ricette/yakimono/gyoza",
+    "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+    "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
+    "image": "/img/ricette/gyoza1.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/gyoza/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "nira",
+      "sake",
+      "sesame_oil",
+      "sesamo",
+      "shiitake",
+      "maiale",
+      "chuka",
+      "secondi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "250g di carne di maiale macinata, preferite un taglio grasso come il collo.",
+      "300g di cavolo cappuccio",
+      "2 spicchi d'aglio",
+      "1 cucchiaio di zenzero fresco grattugiato",
+      "1 pizzico di sale",
+      "pepe nero macinato a piacere",
+      "50g di nira (erba aglina, circa mezzo mazzo)",
+      "2 funghi shiitake (opzionali)",
+      "1 cucchiaio di olio di sesamo",
+      "1 cucchiaio di salsa di soia",
+      "1 cucchiaio di sake"
+    ],
+    "instructionsText": "Tritare finemente il cavolo e metterlo in una ciotola con un cucchiaio di sale. Lasciar riposare per 10 minuti, poi sciacquate e strizzare bene il cavolo per eliminare l'acqua in eccesso. Mentre il cavolo sta li per conto suo a perdere acqua, tritare finemente l'aglio, lo zenzero e il nira (il nira non va salato: ha poca acqua e si aggiunge direttamente al ripieno). Mettere tutto in una ciotola con la carne di maiale e gli altri ingredienti e mescolare finché non si rompono le proteine della carne e il composto diventa omogeneo e quasi colloso. Con un cucchiaino, prendere un po' di ripieno e metterlo al centro di una sfoglia di pasta per gyoza. Bagnare i bordi con un po' d'acqua e chiudere a mezzaluna, facendo delle pieghe a ventaglio. Siccome faccio pena a chiudere i gyoza, vi linko un video di come si chiudono i gyoza: link Mettete i gyoza chiusi su un foglio di carta da forno, cosparso leggermente con della fecola di patate, o amido di mais. Questo non solo evita che i gyoza si attacchino al foglio, ma l'amido, sciogliendosi nell'acqua in cottura, fara' una splendida crosticina dorata. Piu' o meno il risultato e' questo (notare quello in basso a sinistra, detto anche Gyozimodo): !Gyoza",
+    "videoIds": [],
+    "datePublished": "2024-05-07T17:16:28+02:00"
+  },
+  "ricette/yakimono/harami_kushi": {
+    "docId": "ricette/yakimono/harami_kushi",
+    "title": "Harami Kushi",
+    "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
+    "image": "/img/ricette/harami_kushi.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/harami_kushi/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "shoyu",
+      "mirin",
+      "teriyaki",
+      "secondi",
+      "manzo",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "diaframma di manzo q.b.",
+      "sale q.b.",
+      "pepe q.b.",
+      "1 parte di salsa di soia",
+      "1 parte di mirin",
+      "1 parte di zucchero",
+      "2 parti di salsa teriyaki",
+      "1 parte di aceto di riso"
+    ],
+    "instructionsText": "Taglia il diaframma di manzo a striscioline, prestando attenzione a fare il taglio controvena. Infilza le striscioline di carne sugli spiedini nel senso della lunghezza. Per la variante A, condisci gli spiedini in maniera semplice utilizzando solo sale e pepe. Per la variante B, prepara una marinata mescolando la salsa di soia, il mirin e lo zucchero, e lascia marinare gli spiedini per circa un'ora. Per la variante C, unisci in una ciotolina la salsa teriyaki e l'aceto di riso per ottenere una salsa dal gusto deciso. Scalda molto bene una padella in ferro e cuoci gli spiedini fino a rosolarli a dovere, in modo da favorire la reazione di Maillard.",
+    "videoIds": [
+      "9fqNjvAB6qg"
+    ],
+    "datePublished": "2026-11-23T16:48:13+01:00"
+  },
+  "ricette/yakimono/isobeyaki": {
+    "docId": "ricette/yakimono/isobeyaki",
+    "title": "Isobeyaki",
+    "description": "Mochi grigliato avvolto nell'alga nori, uno snack semplice e \"pericolosamente\" buono",
+    "image": "/img/ricette/isobeyaki.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/isobeyaki/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "snack",
+      "vegan",
+      "nori",
+      "shoyu",
+      "antipasti"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Kirimochi (panetti di riso glutinoso essiccati)",
+      "Salsa di soia (Shoyu)",
+      "Alga Nori (tagliata a strisce)"
+    ],
+    "instructionsText": "Per questa ricetta partiamo dai Kirimochi, i classici blocchetti di mochi duri e rettangolari che si trovano in commercio. Il primo passaggio è la cottura: possiamo usare una griglia a maglia fine (se avete i fornelli a gas) oppure una semplice padella antiaderente. Cuociamo il mochi a fuoco medio. Vedrete che piano piano inizierà a gonfiarsi, dorarsi in superficie e diventare morbido. Una volta grigliato, il Kirimochi cambia nome e diventa Yakimochi (letteralmente \"mochi grigliato\"). Preparate una ciotolina con della salsa di soia. Prendete il mochi caldissimo direttamente dalla griglia e tuffatelo rapidamente nella soia, rigirandolo per farlo insaporire bene su entrambi i lati. Infine, prendete una striscia di alga nori e avvolgetela intorno al mochi ancora caldo: l'alga si attaccherà grazie all'umidità della soia e al calore, permettendovi di afferrarlo con le mani (facendo attenzione a non scottarvi). Ecco a voi l'Isobeyaki, pronto per essere addentato.",
+    "videoIds": [
+      "4XRlLfW_Wf0"
+    ],
+    "datePublished": "2026-01-25T16:29:55+01:00"
+  },
+  "ricette/yakimono/nasu_dengaku": {
+    "docId": "ricette/yakimono/nasu_dengaku",
+    "title": "Nasu Dengaku",
+    "description": "Melanzane al miso",
+    "image": "/img/ricette/nasudengaku.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/nasu_dengaku/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "contorni",
+      "vegetarian",
+      "vegan",
+      "verdure"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [],
+    "instructionsText": "Metti subito a scaldare il grill del forno Tagliare la melanzana in 2, e inciderla a losanga (profondità’ 4-5 mm) per farla cuocere più’ uniformemente Mettere le melanzane in una padella con poco olio (arachide o girasole) caldo, dal lato della pelle, e farle cuocere senza coperchio per 2-3 minuti, girarle e farle cuocere dall’altro lato per altri 2-3 minuti. Se sono molto spesse mettere il coperchio. Mettere le melanzane in una teglia e spennellarle con la glassatura di miso, finire la cottura in forno con il grill al massimo, per 5 minuti o finche non sono dorate Vacci piano col miso che senno’ ti vengono salate Guarnire con negi (o cipolline)",
+    "videoIds": [],
+    "datePublished": "2021-06-07T17:54:44+02:00"
+  },
+  "ricette/yakimono/nasu_no_yaki-bitashi": {
+    "docId": "ricette/yakimono/nasu_no_yaki-bitashi",
+    "title": "Nasu no Yaki-bitashi",
+    "description": "Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.",
+    "image": null,
+    "categoryId": "yakimono",
+    "permalink": "/ricette/nasu_no_yaki-bitashi/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "daikon",
+      "katsuobushi",
+      "mirin",
+      "shiso",
+      "verdure",
+      "contorni"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [],
+    "instructionsText": "Preparare il brodo di marinatura mescolando in una caraffa l'acqua, la salsa di soia, il mirin, lo zucchero, il dashi in polvere e lo zenzero grattugiato. Lavare e asciugare molto bene le melanzane. Rimuovere il picciolo e tagliarle a metà per il lungo. Con un coltello, incidere la superficie della buccia con tagli diagonali poco profondi, per favorire la cottura e l'assorbimento del sapore. Disporre le melanzane in una padella capiente. Spennellarle uniformemente su tutta la superficie (prima la buccia, poi la polpa) con i due cucchiai di olio. Cuocere a fuoco medio con la buccia rivolta verso il basso per circa 2-3 minuti. Girare le melanzane, abbassare la fiamma al minimo, coprire con un coperchio e cuocere lentamente finché la polpa non sarà tenera e ben dorata. Versare il brodo preparato direttamente nella padella sopra le melanzane. Alzare la fiamma a fuoco medio e portare a ebollizione. Appena il liquido bolle, spegnere immediatamente il fuoco. Trasferire con delicatezza le melanzane e tutto il loro brodo in un contenitore per alimenti. Lasciare raffreddare completamente a temperatura ambiente, dopodiché coprire e riporre in frigorifero a insaporire per almeno 3 ore. Servire le melanzane fredde, irrorandole con il loro brodo di marinatura e guarnendo a piacere con foglie di shiso tritate o katsuobushi.",
+    "videoIds": [],
+    "datePublished": "2025-10-27T22:43:02+01:00"
+  },
+  "ricette/yakimono/negi_shio_remon_chikin": {
+    "docId": "ricette/yakimono/negi_shio_remon_chikin",
+    "title": "Negi Shio Remon Chikin",
+    "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
+    "image": "/img/ricette/negi_shio_remon_chikin.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/negi-shio-remon-chikin/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "pollo",
+      "estivo",
+      "negi",
+      "limone",
+      "sake",
+      "secondi"
+    ],
+    "recipeYield": "1-2 persone",
+    "recipeIngredient": [
+      "1 trancio di pollo (preferibilmente sovracoscia disossata)",
+      "1 cucchiaio di sake",
+      "1 bel mucchio di cipolline (o negi)",
+      "1 cucchiaino di salsa d'ostriche",
+      "1 cucchiaino di olio di sesamo",
+      "1 cucchiaino di dashi in polvere",
+      "q.b. di sale e pepe",
+      "1/2 limone (succo e scorza)",
+      "q.b. di fecola di patate"
+    ],
+    "instructionsText": "Iniziate mettendo a marinare il trancio di pollo con un cucchiaio di sake, massaggiandolo leggermente per far assorbire il liquido. Nel frattempo, dedicatevi alla preparazione del condimento. Tagliate le cipolline a rondelle molto sottili e trasferitele in una ciotolina. Conditele con la salsa d'ostriche, l'olio di sesamo, il dashi in polvere, sale, pepe, il succo e la scorza grattugiata del limone. Mescolate bene il tutto e mettete la salsa a riposare affinché i sapori si amalgamino alla perfezione. Recuperate il pollo dalla marinatura e asciugatelo con molta cura utilizzando della carta assorbente. Salate la superficie e procedete a incipriare delicatamente ambo i lati con un velo sottile di fecola di patate. Una volta che il pollo risulterà ben dorato e croccante, trasferitelo su un tagliere e affettatelo a striscioline. Questo taglio è essenziale per poter gustare comodamente il piatto utilizzando le bacchette. Adagiate le fettine di pollo sul piatto da portata, magari decorando il fondo con delle foglie fresche, e andate a scofanare sulla superficie tutto il vostro delizioso condimento a base di cipolline e limone.",
+    "videoIds": [
+      "W7fclMAPLX0"
+    ],
+    "datePublished": "2026-08-10T15:06:00+02:00"
+  },
+  "ricette/yakimono/shogayaki": {
+    "docId": "ricette/yakimono/shogayaki",
+    "title": "Shogayaki: ricetta del maiale allo zenzero",
+    "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
+    "image": "/img/ricette/shogayaki.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/shogayaki/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "mirin",
+      "potato_starch",
+      "sake",
+      "maiale",
+      "secondi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "4 fettine di arista di maiale, sottili ma non troppo, meno di 1 cm",
+      "fecola di patate per infarinare leggermente le fettine"
+    ],
+    "instructionsText": "Trita finemente lo zenzero, la mela e la cipolla, poi mescolali insieme agli altri ingredienti della salsa in una ciotola. Fai qualche taglietto sui bordi e sui nervetti delle fettine, come per i saltimbocca, per evitare che si accartoccino in cottura. Infarina leggerissimamente le fettine di maiale con la fecola di patate. Così leggermente che puoi usare un pennello, come fosse cipria. Anzi, meglio dire “incipriare” le fettine piuttosto che infarinarle. Scalda una padella antiaderente con un filo di olio. Metti a rosolare tutte le fettine da un lato per circa un minuto, o poco meno, finché sono ben rosolate. Girale e cuocile dall’altro lato per circa 30 secondi. A questo punto aggiungi la salsa direttamente in padella e lascia cuocere ancora per al massimo un minuto, giusto il tempo che la carne si insaporisca bene. Togli le fettine dalla padella e fai finire di addensare la salsa. Servi gli shogayaki guarnendo con la salsa rimasta.",
+    "videoIds": [
+      "kq9OBEQw4E4"
+    ],
+    "datePublished": "2021-06-07T17:46:15+02:00"
+  },
+  "ricette/yakimono/teriyaki_chicken": {
+    "docId": "ricette/yakimono/teriyaki_chicken",
+    "title": "Pollo teriyaki: ricetta giapponese originale",
+    "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
+    "image": null,
+    "categoryId": "yakimono",
+    "permalink": "/ricette/pollo_teriyaki/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "pollo",
+      "secondi"
+    ],
+    "recipeYield": "1 persona",
+    "recipeIngredient": [
+      "1 sovracoscia di pollo (preferibilmente con la pelle)",
+      "3 cucchiai di Mirin",
+      "3 cucchiai di Sake",
+      "3 cucchiai di Salsa di soia (Shoyu)",
+      "Riso bianco al vapore come accompagnamento"
+    ],
+    "instructionsText": "La chiave per un ottimo pollo teriyaki risiede nella gestione del calore e del grasso. Iniziamo disponendo la sovracoscia in un pentolino o una padella antiaderente ancora fredda, posizionandola con il lato della pelle verso il basso. Accendiamo il fuoco e lo regoliamo al minimo: il segreto è la lentezza. Lasciamo che il pollo rosoli dolcemente per circa 7-8 minuti; questo permetterà al grasso sottocutaneo di sciogliersi lentamente, rendendo la pelle croccante e sottile. Una volta che la pelle è ben dorata, giriamo il pollo e procediamo con la cottura dell'altro lato. Durante questa fase, è fondamentale utilizzare della carta assorbente per tamponare ed eliminare tutto il grasso in eccesso rilasciato dal pollo nella padella. Questo passaggio è cruciale per evitare che la salsa finale risulti untuosa. Continuiamo la cottura per altri 3-4 minuti fino a quando entrambi i lati saranno ben rosolati, quindi togliamo temporaneamente il pollo dalla padella e lasciamolo riposare. Prepariamo ora la salsa teriyaki nella stessa padella. Versiamo il mirin e il sake, alziamo leggermente la fiamma per far evaporare l'alcol e poi aggiungiamo la salsa di soia. Quando l'intruglio inizia a sobbollire, lasciamolo restringere per circa un minuto. Reintroduciamo il pollo nella padella e iniziamo a glassarlo con cura, girandolo più volte per farlo caramellare uniformemente su tutti i lati. Vogliamo che la salsa diventi splendente e affascinante, avvolgendo il pollo come una lacca. Infine, affettiamo il pollo a striscioline, come farebbe un vero chef di Hokuto, e disponiamolo coreograficamente su un letto di riso bianco al vapore. Non dimentichiamo di versare sopra tutta la salsa rimasta nella padella: sarebbe un delitto sprecarla.",
+    "videoIds": [
+      "4urhrkpiV5o"
+    ],
+    "datePublished": "2021-06-07T17:54:53+02:00"
+  },
+  "ricette/yakimono/teriyaki_salmon": {
+    "docId": "ricette/yakimono/teriyaki_salmon",
+    "title": "Salmone teriyaki: ricetta in padella",
+    "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
+    "image": "/img/ricette/teriyaki_salmon.webp",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/salmone_teriyaki/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "sake",
+      "pesce",
+      "secondi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "Salmone",
+      "Sale",
+      "Pepe nero appena macinato",
+      "Farina bianca",
+      "Olio da cucina o burro",
+      "1 cucchiaio di sake",
+      "Salsa Teriyaki"
+    ],
+    "instructionsText": "Condire il salmone con sale e pepe nero appena macinato, poi passarlo leggermente nella farina bianca. Scaldare l'olio da cucina o il burro in una padella e cuocere il salmone per 3 minuti da un lato fino a doratura. Girare il salmone, aggiungere 1 cucchiaio di sake e coprire la padella per cuocere per altri 3 minuti. Rimuovere il coperchio, versare la salsa Teriyaki e cospargere il salmone con la salsa per ricoprirlo uniformemente.",
+    "videoIds": [],
+    "datePublished": "2021-08-13T18:10:22+02:00"
+  },
+  "ricette/yakimono/unagi-di-melanzane": {
+    "docId": "ricette/yakimono/unagi-di-melanzane",
+    "title": "Unagi di melanzane",
+    "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
+    "image": "/img/ricette/unagi_di_melanzane.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/unagi_di_melanzane/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "vegan",
+      "Semi di sesamo",
+      "Cipolline verdi",
+      "mirin",
+      "potato_starch",
+      "rice",
+      "sake",
+      "sesamo",
+      "verdure",
+      "secondi"
+    ],
+    "recipeYield": null,
+    "recipeIngredient": [
+      "1 Melanzana",
+      "Fecola di patate",
+      "1 cucchiaio di Sakè da cucina",
+      "1 cucchiaio di Mirin",
+      "2 cucchiai di Salsa di Soia",
+      "1 cucchiaino di Zucchero",
+      "Olio di semi per la cottura",
+      "Riso bianco cotto per servire",
+      "Semi di sesamo tostati per guarnire",
+      "Cipolline verdi per guarnire"
+    ],
+    "instructionsText": "Sbucciare una striscia sì e una striscia no (come la divisa della Juve). Poi incartarla in un foglio di carta da cucina bagnato e strizzato, e poi nella pellicola per alimenti. Così avvolta, metterla in un microonde per 2-3 minuti alla massima potenza per accelerare la cottura. Scartarla e, con una forchetta, incidere dei solchi sulla polpa nel senso della lunghezza per imitare la consistenza di un'anguilla. Dopodiché, spennellarla con della fecola di patate, spennellando via l'eccesso. La salsa di cottura: In una ciotolina prepariamo la salsa mescolando sakè, mirin, salsa di soia e lo zucchero. In padella!: Metterla in una padella con un filo d'olio di semi e ripassarla a fuoco medio da ambo i lati, per farla diventare fuori croccantissima e dentro morbidissima. La glassatura: A questo punto, le concediamo un bel bagnetto versando la salsa di cottura direttamente in padella. A fuoco lentissimo, lasciamo che la salsa si riduca e glassi la melanzana. Ecco la trasformazione. Il gran finale: \"Sono un'anguilla, sono un'anguilla!\" gridava la nostra melanzana. E le fu preparato un letto di riso trionfale su cui fu dolcemente adagiata. Per guarnirla, come farle mancare dei semi di sesamo appena tostati e delle gloriose cipolline verdi? E la nostra melanzana è diventata un'anguilla.",
+    "videoIds": [],
+    "datePublished": "2025-09-03T20:09:44+02:00"
+  },
+  "ricette/yakimono/yurin_butakoma": {
+    "docId": "ricette/yakimono/yurin_butakoma",
+    "title": "Yurin Butakoma",
+    "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
+    "image": "/img/ricette/yurin_butakoma.jpg",
+    "categoryId": "yakimono",
+    "permalink": "/ricette/yurin_butakoma/",
+    "recipeCategory": "Griglia",
+    "recipeKeywords": [
+      "shoyu",
+      "sake",
+      "potato_starch",
+      "negi",
+      "maiale",
+      "chuka",
+      "secondi"
+    ],
+    "recipeYield": "1 persona",
+    "recipeIngredient": [],
+    "instructionsText": "Taglia i cipollotti a rondelle sottili e tienili da parte: serviranno per la guarnizione finale. Prendi la carne di maiale tagliata sottilissima: pancetta, collo o spalla vanno benissimo. Infarina la carne, anzi \"infecolala\", con la , massaggiandola con le mani in modo che ogni fettina sia ricoperta da un velo sottile. Prepara la salsina di cottura: in una ciotolina mescola la salsa ponzu, la salsa di soia, lo zucchero, l'aglio schiacciato con lo spremiaglio e il sake. Scalda un filo di olio di semi in una padella, aggiungi la carne e cuocila a fuoco medio, girandola spesso per farla cuocere in modo uniforme. Non appena la carne perde il colore rosa, versa la salsina e lasciala asciugare finché il maiale diventa croccante e quasi caramellato. Servi il maiale in una ciotola, guarnito con i cipollotti tagliati all'inizio, e accompagnalo con una ciotola di riso bianco.",
+    "videoIds": [
+      "5TMcRlMi1V0"
+    ],
+    "datePublished": "2026-10-26T14:08:38+01:00"
   }
 };
+
+/** Tutte le ricette (anche senza sezioni parsabili), ordinate per titolo. */
+export const RECIPE_INDEX: RecipeIndexEntry[] = [
+  {
+    "docId": "ricette/aemono/bieta_gialla_ohitashi",
+    "title": "Bieta gialla ohitashi",
+    "description": "Un contorno di verdure vegano, senza grassi e ricco di storia",
+    "permalink": "/ricette/bieta-gialla-ohitashi/",
+    "categoryId": "aemono",
+    "tags": [
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/bukkake_udon",
+    "title": "Bukkake Udon",
+    "description": "Udon freddi con condimento versato sopra.",
+    "permalink": "/ricette/bukkake_udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "daikon",
+      "estivo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/burokkori_no_okaka-ae",
+    "title": "Burokkori no okaka-ae",
+    "description": "Un contorno giapponese velocissimo, dal colore brillante e ricco di umami, perfetto per esaltare i broccoli.",
+    "permalink": "/ricette/burokkori-no-okaka-ae/",
+    "categoryId": "aemono",
+    "tags": [
+      "verdure",
+      "contorni",
+      "katsuobushi",
+      "sesamo",
+      "shoyu"
+    ]
+  },
+  {
+    "docId": "ricette/nimono/kakuni",
+    "title": "Buta Kaku-ni",
+    "description": "Pancia di maiale cotta lentamente in salsa di soia",
+    "permalink": "/ricette/buta_kakuni/",
+    "categoryId": "nimono",
+    "tags": [
+      "daikon",
+      "kombu",
+      "mirin",
+      "negi",
+      "sake",
+      "invernale",
+      "maiale",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/mushimono/chawanmushi",
+    "title": "Chawanmushi",
+    "description": "Budino di uova cotto al vapore",
+    "permalink": "/ricette/chawanmushi/",
+    "categoryId": "mushimono",
+    "tags": [
+      "ginnan",
+      "mirin",
+      "sake",
+      "shiitake",
+      "uova",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/agemono/chicken_nanban",
+    "title": "Chicken Nanban",
+    "description": "Chicken Nanban, il pollo fritto di Miyazaki immerso nel Nanban-zu e servito con salsa tartara",
+    "permalink": "/ricette/chicken-nanban/",
+    "categoryId": "agemono",
+    "tags": [
+      "mirin",
+      "kewpie",
+      "pollo",
+      "yoshoku",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/nimono/chikuzenni",
+    "title": "Chikuzenni",
+    "description": "Un ricco e confortante stufato della tradizione giapponese originario di Fukuoka, preparato con pollo, gobo, radice di loto e shiitake.",
+    "permalink": "/ricette/chikuzenni/",
+    "categoryId": "nimono",
+    "tags": [
+      "secondi",
+      "pollo",
+      "verdure",
+      "tradizionale",
+      "stufato",
+      "gobo",
+      "konnyaku",
+      "shiitake",
+      "sake"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/chuka_tataki_kyuri",
+    "title": "Chūka-fū tataki kyūri",
+    "description": "Insalata estiva di cetriolo giapponese schiacciato e marinato con salsa di soia, aceto di riso, olio di sesamo e sesamo tostato.",
+    "permalink": "/ricette/chuka_tataki_kyuri/",
+    "categoryId": "aemono",
+    "tags": [
+      "antipasti",
+      "sesamo",
+      "verdure",
+      "chuka"
+    ]
+  },
+  {
+    "docId": "ricette/nimono/daikon_no_nimono",
+    "title": "Daikon no Nimono",
+    "description": "Una ricetta gourmet per preparare il daikon stufato, rendendolo tenero, dolce e ricco di umami.",
+    "permalink": "/ricette/daikon-no-nimono/",
+    "categoryId": "nimono",
+    "tags": [
+      "daikon",
+      "nimono",
+      "verdure",
+      "stufati",
+      "vegan",
+      "vegetarian",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/daikon_shiokombuzuke",
+    "title": "Daikon Shiokombuzuke",
+    "description": "Daikon marinato con shio kombu, sesamo e shoyu. Una bomba di umami!",
+    "permalink": "/ricette/daikon_shiokombuzuke/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "daikon",
+      "kombu",
+      "sesame_oil",
+      "sesamo",
+      "shoyu",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/daikon",
+    "title": "Daikon-dzuke (大根の漬物)",
+    "description": "Daikon piccante sott'aceto",
+    "permalink": "/ricette/daikon_dzuke/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "daikon",
+      "rice",
+      "sake",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/brodi/vegan_dashi",
+    "title": "Dashi Vegano",
+    "description": "La base fondamentale della cucina giapponese in versione vegana. Un brodo ricco di umami preparato con alga kombu e funghi shiitake.",
+    "permalink": "/ricette/dashi_vegan/",
+    "categoryId": "brodi",
+    "tags": [
+      "dashi",
+      "vegan",
+      "kombu",
+      "shiitake"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/brodi/dashi",
+    "title": "Dashi: ricetta del brodo base giapponese",
+    "description": "Ricetta del dashi, il brodo base giapponese con acqua, kombu e katsuobushi: come prepararlo, conservarlo e usarlo per zuppa di miso, udon e oden.",
+    "permalink": "/ricette/dashi/",
+    "categoryId": "brodi",
+    "tags": [
+      "katsuobushi",
+      "kombu"
+    ]
+  },
+  {
+    "docId": "ricette/agemono/enoki_tatsuta-age",
+    "title": "Enoki Tatsuta-age",
+    "description": "Funghi enoki croccanti e saporiti, il contorno perfetto \"ladro di riso\"",
+    "permalink": "/ricette/enoki-tatsuta-age/",
+    "categoryId": "agemono",
+    "tags": [
+      "enoki",
+      "shoyu",
+      "sesamo",
+      "potato_starch",
+      "verdure",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/condimenti/furikake",
+    "title": "Furikake",
+    "description": "Condimento secco per riso",
+    "permalink": "/ricette/furikake/",
+    "categoryId": "condimenti",
+    "tags": [
+      "katsuobushi",
+      "kombu",
+      "nori",
+      "sesamo"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/gari",
+    "title": "Gari",
+    "description": "Zenzero marinato",
+    "permalink": "/ricette/gari/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/gyoza",
+    "title": "Gyoza: ricetta dei ravioli giapponesi alla piastra",
+    "description": "Ricetta dei gyoza, i ravioli giapponesi alla piastra: ripieno, piegatura e cottura, anche con la pasta per gyoza già pronta dei negozi etnici.",
+    "permalink": "/ricette/gyoza/",
+    "categoryId": "yakimono",
+    "tags": [
+      "nira",
+      "sake",
+      "sesame_oil",
+      "sesamo",
+      "shiitake",
+      "maiale",
+      "chuka",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/gyudon",
+    "title": "Gyudon",
+    "description": "La ciotola di riso con carne di manzo e cipolla",
+    "permalink": "/ricette/gyudon/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "beni_shoga",
+      "mirin",
+      "rice",
+      "sake",
+      "manzo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/hamburger_don",
+    "title": "Hamburger Don",
+    "description": "Una ciotola di riso (donburi) facile e veloce con carne macinata e uova.",
+    "permalink": "/ricette/hamburger-donburi/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "rice",
+      "carne",
+      "uova",
+      "yoshoku",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/harami_kushi",
+    "title": "Harami Kushi",
+    "description": "Harami Kushi: spiedini di diaframma di manzo cotti in padella di ferro e proposti in tre sfiziose varianti (sale e pepe, marinati, teriyaki e aceto). Un secondo saporito e tenace ideale con la birra.",
+    "permalink": "/ricette/harami_kushi/",
+    "categoryId": "yakimono",
+    "tags": [
+      "shoyu",
+      "mirin",
+      "teriyaki",
+      "secondi",
+      "manzo",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/mushimono/hiyashi_nasu",
+    "title": "Hiyashi Nasu",
+    "description": "Un piatto tipico degli Izakaya giapponesi, semplicissimo e incredibilmente buono.",
+    "permalink": "/ricette/hiyashi_nasu/",
+    "categoryId": "mushimono",
+    "tags": [
+      "katsuobushi",
+      "estivo",
+      "verdure",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/hiyashi_tori_dashi_somen",
+    "title": "Hiyashi Tori Dashi Somen",
+    "description": "Un piatto di noodles freddi rinfrescante e saporito, con un tocco di aceto che lo rende perfetto per l'estate.",
+    "permalink": "/ricette/hiyashi_tori_dashi_somen/",
+    "categoryId": "menrui",
+    "tags": [
+      "kombu",
+      "mirin",
+      "sake",
+      "shiso",
+      "estivo",
+      "pollo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/hiyayakko",
+    "title": "Hiyayakko",
+    "description": "Tofu freddo con condimento",
+    "permalink": "/ricette/hiyayakko/",
+    "categoryId": "aemono",
+    "tags": [
+      "katsuobushi",
+      "negi",
+      "estivo",
+      "tofu",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/tofu_natto_kimchi_ponzu",
+    "title": "Hiyayakko con Natto e Kimchi",
+    "description": "Tofu freddo caricato con natto, kimchi e salsa ponzu — un accostamento apparentemente caotico che regala un sapore sorprendente.",
+    "permalink": "/ricette/tofu-natto-kimchi-ponzu/",
+    "categoryId": "aemono",
+    "tags": [
+      "antipasti",
+      "natto",
+      "tofu",
+      "kimchi",
+      "salsa ponzu"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/horenso_no_ohitashi",
+    "title": "Hōrensō no ohitashi",
+    "description": "Un contorno fondamentale della cucina giapponese: spinaci sbollentati e marinati in un brodo dashi delicato.",
+    "permalink": "/ricette/horenso_no_ohitashi/",
+    "categoryId": "aemono",
+    "tags": [
+      "vegan",
+      "mirin",
+      "shoyu",
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/isobeyaki",
+    "title": "Isobeyaki",
+    "description": "Mochi grigliato avvolto nell'alga nori, uno snack semplice e \"pericolosamente\" buono",
+    "permalink": "/ricette/isobeyaki/",
+    "categoryId": "yakimono",
+    "tags": [
+      "snack",
+      "vegan",
+      "nori",
+      "shoyu",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/nimono/kabocha_no_nimono",
+    "title": "Kabocha no Nimono",
+    "description": "La zucca giapponese stufata, un classico contorno autunnale vegano",
+    "permalink": "/ricette/kabocha-no-nimono/",
+    "categoryId": "nimono",
+    "tags": [
+      "vegan",
+      "mirin",
+      "sake",
+      "autunnale",
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/agemono/kara-age",
+    "title": "Kara-age: ricetta del pollo fritto giapponese",
+    "description": "Ricetta del kara-age, il pollo fritto giapponese con coscia e sottocoscia disossata: marinatura, panatura e frittura per un risultato croccante.",
+    "permalink": "/ricette/kara-age/",
+    "categoryId": "agemono",
+    "tags": [
+      "mirin",
+      "potato_starch",
+      "kewpie",
+      "sake",
+      "pollo",
+      "antipasti",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/condimenti/kinako",
+    "title": "Kinako",
+    "description": "Il kinako è la farina di soia tostata giallo dorata dei dolci giapponesi: come prepararla in casa con soia secca, una padella e un tritatutto.",
+    "permalink": "/ricette/kinako/",
+    "categoryId": "condimenti",
+    "tags": [
+      "soia",
+      "wagashi"
+    ]
+  },
+  {
+    "docId": "ricette/itamemono/kinpira_di_daikon_e_carote",
+    "title": "Kinpira di Daikon e Carote",
+    "description": "Il Kinpira è una ricetta tradizionale giapponese velocissima e vegana, perfetta per recuperare le bucce di daikon e carote saltandole in padella.",
+    "permalink": "/ricette/kinpira-di-daikon-e-carote/",
+    "categoryId": "itamemono",
+    "tags": [
+      "daikon",
+      "sesame_oil",
+      "sake",
+      "mirin",
+      "shoyu",
+      "sesamo",
+      "verdure",
+      "contorni",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/itamemono/kinpira_gobo",
+    "title": "Kinpira Gobo",
+    "description": "Un contorno tradizionale giapponese a base di bardana e carote, famoso per la sua consistenza croccante e il sapore agrodolce.",
+    "permalink": "/ricette/kinpira_gobo/",
+    "categoryId": "itamemono",
+    "tags": [
+      "gobo",
+      "sesame_oil",
+      "shoyu",
+      "mirin",
+      "sesamo",
+      "verdure",
+      "vegan",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/kyuri-no-tsukemono",
+    "title": "Kyuri no Tsukemono",
+    "description": "Cetrioli sottaceto veloci",
+    "permalink": "/ricette/kyuri_no_tsukemono/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "senape_karashi",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/brodi/mentsuyu",
+    "title": "Mentsuyu",
+    "description": "Il brodo per immergere soba e udon",
+    "permalink": "/ricette/mentsuyu/",
+    "categoryId": "brodi",
+    "tags": [
+      "katsuobushi",
+      "kombu",
+      "mirin",
+      "sake",
+      "shiitake"
+    ]
+  },
+  {
+    "docId": "ricette/itamemono/mugen_oba_nasu",
+    "title": "Mugen Oba Nasu",
+    "description": "Un piatto velocissimo dove le melanzane tenere incontrano la freschezza dello shiso e una salsa agrodolce irresistibile.",
+    "permalink": "/ricette/mugen_oba_nasu/",
+    "categoryId": "itamemono",
+    "tags": [
+      "sesamo",
+      "shiso",
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/mugen_piiman",
+    "title": "Mugen Pīman",
+    "description": "Una ricetta estiva veloce e senza fornelli per preparare i peperoncini verdi in stile giapponese, perfetti da gustare sul riso.",
+    "permalink": "/ricette/mugen-piiman/",
+    "categoryId": "aemono",
+    "tags": [
+      "contorni",
+      "estivo",
+      "microonde",
+      "katsuobushi",
+      "sesame_oil",
+      "verdure"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/nama_harumaki",
+    "title": "Nama Harumaki",
+    "description": "Gli involtini primavera giapponesi in carta di riso, freschi e non fritti, ripieni di pollo teriyaki",
+    "permalink": "/ricette/nama-harumaki/",
+    "categoryId": "aemono",
+    "tags": [
+      "kewpie",
+      "teriyaki",
+      "estivo",
+      "pollo",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/nametake",
+    "title": "Nametake",
+    "description": "Una ricetta giapponese \"casalinga\" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.",
+    "permalink": "/ricette/nametake/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "enoki",
+      "mirin",
+      "rice",
+      "sake",
+      "verdure",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/nasu_dengaku",
+    "title": "Nasu Dengaku",
+    "description": "Melanzane al miso",
+    "permalink": "/ricette/nasu_dengaku/",
+    "categoryId": "yakimono",
+    "tags": [
+      "contorni",
+      "vegetarian",
+      "vegan",
+      "verdure"
+    ]
+  },
+  {
+    "docId": "ricette/itamemono/nasu_niku_miso",
+    "title": "Nasu no Niku Miso",
+    "description": "Una ricetta velocissima che unisce la cucina giapponese a quella italiana: carne trita, melanzane e miso per un condimento perfetto per il riso bianco.",
+    "permalink": "/ricette/nasu-no-niku-miso/",
+    "categoryId": "itamemono",
+    "tags": [
+      "nasu",
+      "miso",
+      "shiso",
+      "sesamo",
+      "shoyu",
+      "mirin",
+      "sake",
+      "carne",
+      "verdure",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/nasu_no_yaki-bitashi",
+    "title": "Nasu no Yaki-bitashi",
+    "description": "Nasu no Yaki-bitashi, ovvero melanzane grigliate in brodo - Un'alternativa più leggera e salutare alle classiche melanzane fritte (Agebitashi), che richiede solo due cucchiai d'olio per un risultato tenero, succoso e pieno di sapore.",
+    "permalink": "/ricette/nasu_no_yaki-bitashi/",
+    "categoryId": "yakimono",
+    "tags": [
+      "daikon",
+      "katsuobushi",
+      "mirin",
+      "shiso",
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/natto_soba",
+    "title": "Natto Soba",
+    "description": "Spaghetti di grano saraceno freddi con natto, cipolline, alga nori e altre delizie",
+    "permalink": "/ricette/natto_soba/",
+    "categoryId": "menrui",
+    "tags": [
+      "katsuobushi",
+      "kizami_nori",
+      "natto",
+      "negi",
+      "nori",
+      "soba",
+      "estivo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/negi_shio_remon_chikin",
+    "title": "Negi Shio Remon Chikin",
+    "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
+    "permalink": "/ricette/negi-shio-remon-chikin/",
+    "categoryId": "yakimono",
+    "tags": [
+      "pollo",
+      "estivo",
+      "negi",
+      "limone",
+      "sake",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/niku_udon",
+    "title": "Niku Udon",
+    "description": "Una ricetta velocissima e gustosa per preparare i Niku Udon, un piatto a base di noodles, carne e cipolla pronto in soli 10 minuti.",
+    "permalink": "/ricette/niku_udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "shoyu",
+      "tsuyu",
+      "sesame_oil",
+      "negi",
+      "manzo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/nimono/nikujaga",
+    "title": "Nikujaga",
+    "description": "Carne e patate, il comfort food per eccellenza della cucina casalinga giapponese",
+    "permalink": "/ricette/nikujaga/",
+    "categoryId": "nimono",
+    "tags": [
+      "mirin",
+      "invernale",
+      "manzo",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/ninniku-no-misozuke",
+    "title": "Ninniku no Misozuke",
+    "description": "Aglio conservato sotto miso",
+    "permalink": "/ricette/ninniku_no_misozuke/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "mirin",
+      "miso",
+      "sake",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/tsukemono/ninniku-shoyuzuke",
+    "title": "Ninniku Shoyuzuke (ニンニク醤油漬け)",
+    "description": "Aglio conservato in salsa di soia",
+    "permalink": "/ricette/ninniku_shoyuzuke/",
+    "categoryId": "tsukemono",
+    "tags": [
+      "rice",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/nira_shio_kombu_onigiri",
+    "title": "Nira shio kombu no maze onigiri",
+    "description": "Un onigiri ricco di umami, preparato mescolando il riso caldo con erba aglina, shio kombu, katsuobushi e olio di sesamo.",
+    "permalink": "/ricette/nira-shio-kombu-maze-onigiri/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "rice",
+      "sesamo",
+      "sesame_oil",
+      "kombu",
+      "katsuobushi",
+      "nori",
+      "nira"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/okura_no_shoga-joyu_ae",
+    "title": "Okura no shōga-jōyu ae",
+    "description": "Un contorno giapponese velocissimo e salutare a base di okra, condita con una semplice e gustosa salsa di soia e zenzero fresco.",
+    "permalink": "/ricette/okura-no-shoga-joyu-ae/",
+    "categoryId": "aemono",
+    "tags": [
+      "shoyu",
+      "verdure",
+      "estivo",
+      "vegan",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/onigiri_sakura_ebi",
+    "title": "Onigiri ai Sakura Ebi",
+    "description": "Una ricetta deliziosa per preparare i \"maze onigiri\" con Sakura Ebi (microgamberetti rosa), erba cipollina, sesamo e alga shio kombu.",
+    "permalink": "/ricette/onigiri-sakura-ebi/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "rice",
+      "sesamo",
+      "shoyu",
+      "kombu",
+      "sakura ebi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/onigiri_kimchi_asiago",
+    "title": "Onigiri Kimchi e Asiago",
+    "description": "Una golosa contaminazione nippo-coreana-italiana per un onigiri croccante e saporitissimo.",
+    "permalink": "/ricette/onigiri-kimchi-asiago/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "rice",
+      "nori"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/onigiri",
+    "title": "Onigiri: ricetta con tonno e maionese",
+    "description": "Ricetta degli onigiri, le polpette di riso giapponesi: come modellarli, avvolgerli nel nori e farcirli con tonno e maionese (tsunamayo).",
+    "permalink": "/ricette/onigiri/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "nori",
+      "rice"
+    ]
+  },
+  {
+    "docId": "ricette/okashi/oshiruko",
+    "title": "Oshiruko",
+    "description": "Una vera e propria zuppa dolce giapponese a base di fagioli azuki e mochi grigliati, resa celebre dall'anime One Piece.",
+    "permalink": "/ricette/oshiruko/",
+    "categoryId": "okashi",
+    "tags": [
+      "azuki",
+      "mochi",
+      "vegan",
+      "dolci"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/osuimono",
+    "title": "Osuimono Vegano",
+    "description": "Zuppa trasparente e delicatissima, una versione vegana facile facile.",
+    "permalink": "/ricette/osuimono/",
+    "categoryId": "shirumono",
+    "tags": [
+      "vegan",
+      "daikon",
+      "sesame_oil",
+      "sesamo"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/oyakodon",
+    "title": "Oyakodon",
+    "description": "L'Oyakodon e' la carbonara giapponese",
+    "permalink": "/ricette/oyakodon/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "mirin",
+      "negi",
+      "rice",
+      "sake",
+      "pollo",
+      "uova",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/teriyaki_chicken",
+    "title": "Pollo teriyaki: ricetta giapponese originale",
+    "description": "Ricetta del pollo teriyaki giapponese: pelle dorata, carne tenera e glassa lucida con il metodo tradizionale. Ingredienti, dosi e preparazione.",
+    "permalink": "/ricette/pollo_teriyaki/",
+    "categoryId": "yakimono",
+    "tags": [
+      "pollo",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/potetosarada",
+    "title": "Potetosarada",
+    "description": "Insalata di patate",
+    "permalink": "/ricette/potetosarada/",
+    "categoryId": "aemono",
+    "tags": [
+      "contorni",
+      "vegetarian",
+      "kewpie",
+      "mirin",
+      "rice",
+      "verdure",
+      "yoshoku"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/sushi_and_sashimi/fish_preparation",
+    "title": "Prepare il pesce per sushi e sashimi",
+    "description": "Come preparare il pesce per sushi e sashimi",
+    "permalink": "/ricette/preparazione_pesce_sushi_sashimi/",
+    "categoryId": "sushi_and_sashimi",
+    "tags": []
+  },
+  {
+    "docId": "ricette/shirumono/renkon_no_misoshiru",
+    "title": "Renkon no Misoshiru",
+    "description": "Zuppa di miso vegana con fette di radice di loto intagliate a teschio: la ricetta di Halloween spaventosamente facile, bella e buona.",
+    "permalink": "/ricette/renkon_no_misoshiru/",
+    "categoryId": "shirumono",
+    "tags": [
+      "vegan",
+      "miso",
+      "wakame",
+      "halloween"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/gohan",
+    "title": "Riso giapponese in pentola",
+    "description": "Come cuocere il riso giapponese in pentola: una tecnica che richiede attenzione e precisione per un risultato perfetto.",
+    "permalink": "/ricette/riso-giapponese-in-pentola/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "rice",
+      "vegan"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/teriyaki_salmon",
+    "title": "Salmone teriyaki: ricetta in padella",
+    "description": "Ricetta del salmone teriyaki in padella: filetti glassati con salsa teriyaki fatta in casa, pronti in pochi minuti. Ingredienti, dosi e preparazione.",
+    "permalink": "/ricette/salmone_teriyaki/",
+    "categoryId": "yakimono",
+    "tags": [
+      "sake",
+      "pesce",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/nikiri",
+    "title": "Salsa nikiri: ricetta per sushi e nigiri",
+    "description": "Ricetta della salsa nikiri, la glassa densa di sake, mirin e salsa di soia da spennellare su nigiri e sushi. Ingredienti, dosi e preparazione.",
+    "permalink": "/ricette/salsa_nikiri/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "sake"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/okonomiyaki",
+    "title": "Salsa okonomiyaki: ricetta fatta in casa",
+    "description": "Ricetta della salsa okonomiyaki fatta in casa con ketchup, Worcestershire e salsa di ostriche: si prepara in pochi minuti, ingredienti e dosi precise.",
+    "permalink": "/ricette/salsa_okonomiyaki/",
+    "categoryId": "salse",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/ponzu",
+    "title": "Salsa ponzu: ricetta fatta in casa",
+    "description": "Ricetta della salsa ponzu fatta in casa: fresca, sapida e agrumata, con yuzu o limone. Ingredienti, dosi e usi in cucina giapponese.",
+    "permalink": "/ricette/salsa_ponzu/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "yuzu",
+      "shoyu",
+      "dashi"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/takoyaki",
+    "title": "Salsa Takoyaki",
+    "description": "Salsa per i takoyaki",
+    "permalink": "/ricette/salsa_takoyaki/",
+    "categoryId": "salse",
+    "tags": []
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/yakitori",
+    "title": "Salsa tare per yakitori: ricetta fatta in casa",
+    "description": "Ricetta della salsa tare per yakitori a base di salsa di soia e mirin: la glassa dolce e sapida per spiedini di pollo, da preparare in casa.",
+    "permalink": "/ricette/salsa_yakitori/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "sake"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/tentsuyu",
+    "title": "Salsa Tentsuyu: ricetta per tempura",
+    "description": "Ricetta della salsa tentsuyu, il condimento giapponese per il tempura a base di dashi, mirin e salsa di soia. Ingredienti, dosi e preparazione.",
+    "permalink": "/ricette/tentsuyu/",
+    "categoryId": "salse",
+    "tags": [
+      "daikon",
+      "mirin"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/teriyaki",
+    "title": "Salsa teriyaki: ricetta giapponese fatta in casa",
+    "description": "Ricetta della salsa teriyaki fatta in casa con sake, mirin e salsa di soia: la glassa lucida giapponese per pollo, salmone e carne. Dosi e preparazione.",
+    "permalink": "/ricette/salsa_teriyaki/",
+    "categoryId": "salse",
+    "tags": [
+      "mirin",
+      "potato_starch",
+      "sake"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/tonkatsu",
+    "title": "Salsa tonkatsu: ricetta fatta in casa",
+    "description": "Ricetta della salsa tonkatsu fatta in casa con ketchup e salsa Worcestershire: la salsa agrodolce giapponese per accompagnare la cotoletta. Dosi e consigli.",
+    "permalink": "/ricette/salsa_tonkatsu/",
+    "categoryId": "salse",
+    "tags": []
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/salse/yakisoba_sauce",
+    "title": "Salsa yakisoba: ricetta fatta in casa",
+    "description": "Ricetta della salsa yakisoba fatta in casa: agrodolce e umami, si prepara a freddo in pochi minuti. Ingredienti, dosi e consigli per i noodles saltati.",
+    "permalink": "/ricette/salsa_yakisoba/",
+    "categoryId": "salse",
+    "tags": []
+  },
+  {
+    "docId": "ricette/itamemono/shiitake_no_miso_itame",
+    "title": "Shiitake no Miso Itame",
+    "description": "Shiitake no Miso Itame: funghi shiitake freschi saltati velocemente in padella con olio all'aglio e mantecati fuori dal fuoco con una salsa a base di miso bianco, mirin e sake. Una ricetta vegana pronta in meno di due minuti.",
+    "permalink": "/ricette/shiitake_no_miso_itame/",
+    "categoryId": "itamemono",
+    "tags": [
+      "shiitake",
+      "miso",
+      "mirin",
+      "sake",
+      "vegan",
+      "verdure",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/shogayaki",
+    "title": "Shogayaki: ricetta del maiale allo zenzero",
+    "description": "Ricetta dello shogayaki, le scaloppine di maiale allo zenzero giapponesi: veloci da preparare in padella, da servire con riso bianco e cavolo a julienne.",
+    "permalink": "/ricette/shogayaki/",
+    "categoryId": "yakimono",
+    "tags": [
+      "mirin",
+      "potato_starch",
+      "sake",
+      "maiale",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/nomimono/shogayu",
+    "title": "Shogayu",
+    "description": "Shogayu: bevanda calda giapponese a base di zenzero fresco grattugiato, amido di patate, miele e una fettina di limone, ideale per scaldarsi in inverno.",
+    "permalink": "/ricette/shogayu/",
+    "categoryId": "nomimono",
+    "tags": [
+      "invernale",
+      "tradizionale",
+      "vegetarian"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/soborodon",
+    "title": "Soboro Don",
+    "description": "La colorata e sfiziosa ciotola di riso giapponese a base di pollo e uova strapazzate, perfetta per un pasto ricco di proteine",
+    "permalink": "/ricette/soboro-don/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "beni_shoga",
+      "mirin",
+      "shoyu",
+      "rice",
+      "sake",
+      "pollo",
+      "uova",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/somen_tororo_lime",
+    "title": "Somen Freddi con Tororo e Lime",
+    "description": "Una ricetta estiva freschissima e \"neba neba\", a base di somen ghiacciati, nagaimo grattugiato, tuorlo crudo e lime.",
+    "permalink": "/ricette/somen-tororo-lime/",
+    "categoryId": "menrui",
+    "tags": [
+      "somen",
+      "tororo",
+      "nagaimo",
+      "ponzu",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/mushimono/sudako_negi_vapore",
+    "title": "Sudako con Negi al Vapore",
+    "description": "Moscardini bolliti e cipollotti al vapore conditi con una salsa agrodolce all'aceto e pepe nero",
+    "permalink": "/ricette/sudako_negi_vapore/",
+    "categoryId": "mushimono",
+    "tags": [
+      "negi",
+      "shoyu",
+      "pesce",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/sunomono",
+    "title": "Sunomono di Cetrioli e Wakame (con variante al Polpo)",
+    "description": "Insalatine giapponesi con condimento a base di aceto, perfette per l'estate.",
+    "permalink": "/ricette/sunomono/",
+    "categoryId": "aemono",
+    "tags": [
+      "sesame_oil",
+      "sesamo",
+      "wakame",
+      "estivo",
+      "verdure",
+      "antipasti",
+      "contorni"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/supu_gyoza",
+    "title": "Sūpu Gyōza",
+    "description": "Sūpu Gyōza: una variante calda e confortante dei classici gyoza, cotti direttamente in un saporito brodo di dashi, soia e mirin con cavolo cinese e carote.",
+    "permalink": "/ricette/supu_gyoza/",
+    "categoryId": "shirumono",
+    "tags": [
+      "dashi",
+      "shoyu",
+      "mirin",
+      "invernale",
+      "maiale",
+      "chuka"
+    ]
+  },
+  {
+    "docId": "ricette/preparazioni_di_base/sushi_and_sashimi/sushi_vinegar",
+    "title": "Sushisu",
+    "description": "Il condimento per il riso per il sushi",
+    "permalink": "/ricette/sushisu/",
+    "categoryId": "sushi_and_sashimi",
+    "tags": []
+  },
+  {
+    "docId": "ricette/itamemono/takenoko_niku_miso",
+    "title": "Takenoko e Niku Miso",
+    "description": "Un secondo piatto ricco e saporito a base di germogli di bambù, carne trita, zenzero e una glassa umami al miso.",
+    "permalink": "/ricette/takenoko-niku-miso/",
+    "categoryId": "itamemono",
+    "tags": [
+      "takenoko",
+      "sesame_oil",
+      "miso",
+      "negi",
+      "primaverile",
+      "carne",
+      "verdure",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/takenoko_gohan",
+    "title": "Takenoko Gohan",
+    "description": "Un classico primaverile: riso condito (Takikomi Gohan) cotto con germogli di bambù, aburaage e brodo dashi.",
+    "permalink": "/ricette/takenoko_gohan/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "takenoko",
+      "mirin",
+      "rice",
+      "shoyu",
+      "primaverile",
+      "verdure",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/takenoko_to_aburaage_takikomi_gohan",
+    "title": "Takenoko to Aburaage no Takikomi Gohan",
+    "description": "Un classico piatto casalingo giapponese, il Takikomi Gohan è un riso magico cotto comodamente nel cuociriso insieme ai suoi condimenti.",
+    "permalink": "/ricette/takenoko_to_aburaage_no_takikomi_gohan/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "takenoko",
+      "rice",
+      "shoyu",
+      "mirin",
+      "sake",
+      "negi",
+      "primaverile",
+      "verdure",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/gohanmono/takikomi_gohan",
+    "title": "Takikomi Gohan",
+    "description": "Takikomi Gohan (Riso misto) 炊き込みご飯 - Riso svuotafrigo cotto direttamente nella risiera",
+    "permalink": "/ricette/takikomi_gohan/",
+    "categoryId": "gohanmono",
+    "tags": [
+      "mirin",
+      "rice",
+      "shiitake",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tamago_ankake_udon",
+    "title": "Tamago Ankake Udon",
+    "description": "Tamago Ankake Udon con uovo e zenzero: una ciotola calda, corroborante e confortante, ideale quando hai il raffreddore e cerchi un pasto sostanzioso.",
+    "permalink": "/ricette/tamago_ankake_udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "shoyu",
+      "mirin",
+      "dashi",
+      "potato_starch",
+      "negi",
+      "uova",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tantanmen",
+    "title": "Tantanmen",
+    "description": "Tantanmen: il ramen giapponese nato dal dandanmian del Sichuan, con brodo cremoso al sesamo e latte di soia, carne di maiale piccante, bok choy e cipollotto.",
+    "permalink": "/ricette/tantanmen/",
+    "categoryId": "menrui",
+    "tags": [
+      "ramen",
+      "sesamo",
+      "miso",
+      "shoyu",
+      "layu",
+      "sake",
+      "negi",
+      "maiale",
+      "chuka",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/tofu_and_eggs",
+    "title": "Tofu in \"stracciatella\" con verdure",
+    "description": "Una ricetta buona, economica, sana, proteica e facile da fare.",
+    "permalink": "/ricette/zuppa_di_tofu_e_uova/",
+    "categoryId": "shirumono",
+    "tags": [
+      "mirin",
+      "potato_starch",
+      "shiitake",
+      "tofu",
+      "uova"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tofu_remon_kurimu_somen",
+    "title": "Tōfu remon kurīmu sōmen",
+    "description": "Una ricetta vegana fresca e avvolgente, dove i classici somen giapponesi vengono serviti con una ricca crema fredda a base di tofu e limone.",
+    "permalink": "/ricette/tofu-remon-kurimu-somen/",
+    "categoryId": "menrui",
+    "tags": [
+      "tofu",
+      "shoyu",
+      "limone",
+      "somen",
+      "vegan",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tomato_to_tsuna_no_hiyashi_somen",
+    "title": "Tomato to Tsuna no Hiyashi Somen",
+    "description": "Una ricetta estiva semplicissima e velocissima, un mix perfetto tra i sapori mediterranei e la dispensa giapponese.",
+    "permalink": "/ricette/tomato-tsuna-hiyashi-somen/",
+    "categoryId": "menrui",
+    "tags": [
+      "somen",
+      "tsuyu",
+      "shiso",
+      "kombu",
+      "estivo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/tonjiru",
+    "title": "Tonjiru",
+    "description": "La zuppa giapponese più confortante, un \"reset dell'anima\" ricco di maiale e verdure di radice.",
+    "permalink": "/ricette/tonjiru/",
+    "categoryId": "shirumono",
+    "tags": [
+      "daikon",
+      "konnyaku",
+      "miso",
+      "sesame_oil",
+      "sesamo",
+      "invernale",
+      "maiale"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tori_dashi_no_nyumen",
+    "title": "Tori dashi no nyūmen",
+    "description": "Somen in brodo di pollo caldo, la versione confortante e super economica di un classico giapponese",
+    "permalink": "/ricette/tori_dashi_no_nyumen/",
+    "categoryId": "menrui",
+    "tags": [
+      "pollo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/tororo_natto_shiso_udon",
+    "title": "Tororo Natto Shiso Udon",
+    "description": "Una ricetta estiva veloce, nutriente e ricca di consistenze uniche grazie al contrasto tra il cremoso tororo e il natto.",
+    "permalink": "/ricette/tororo-natto-shiso-udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "yamaimo",
+      "natto",
+      "shiso",
+      "negi",
+      "shoyu",
+      "estivo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/udon_burro_e_shoyu",
+    "title": "Udon con Burro e Salsa di Soia",
+    "description": "Il comfort food perfetto, l'equivalente giapponese del nostro \"burro e parmigiano\".",
+    "permalink": "/ricette/udon_burro_e_shoyu/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "katsuobushi",
+      "kizami_nori",
+      "nori",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/udon_fatti_in_casa",
+    "title": "Udon fatti in casa",
+    "description": "L'impasto base degli udon — farina, sale e acqua — preparato a mano. Da qui parti per ogni piatto di udon: in brodo, freddi, saltati o immersi in salsa.",
+    "permalink": "/ricette/udon_fatti_in_casa/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "vegan",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/unagi-di-melanzane",
+    "title": "Unagi di melanzane",
+    "description": "La Melanzana che voleva essere un'Anguilla! Una ricetta vegana così buona che la sceglierebbe anche un onnivoro.",
+    "permalink": "/ricette/unagi_di_melanzane/",
+    "categoryId": "yakimono",
+    "tags": [
+      "vegan",
+      "Semi di sesamo",
+      "Cipolline verdi",
+      "mirin",
+      "potato_starch",
+      "rice",
+      "sake",
+      "sesamo",
+      "verdure",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/wakatake",
+    "title": "Wakatake",
+    "description": "Una zuppa giapponese facilissima, velocissima e buonissima a base di germogli di bambù e alga wakame.",
+    "permalink": "/ricette/wakatake/",
+    "categoryId": "shirumono",
+    "tags": [
+      "takenoko",
+      "dashi",
+      "wakame",
+      "shoyu",
+      "primaverile",
+      "verdure"
+    ]
+  },
+  {
+    "docId": "ricette/okashi/warabi_mochi",
+    "title": "Warabi Mochi",
+    "description": "Il warabi mochi è il dolce estivo giapponese gelatinoso e quasi trasparente, servito freddo con kinako e kuromitsu.",
+    "permalink": "/ricette/warabi-mochi/",
+    "categoryId": "okashi",
+    "tags": [
+      "wagashi",
+      "potato_starch",
+      "vegan",
+      "dolci"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/yaki_udon",
+    "title": "Yaki Udon",
+    "description": "Un piatto giapponese completo, economico e velocissimo da preparare, nato per caso nel dopoguerra.",
+    "permalink": "/ricette/yaki-udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "shoyu",
+      "mirin",
+      "katsuobushi",
+      "beni_shoga",
+      "maiale",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/yakisoba",
+    "title": "Yakisoba: ricetta dei noodles saltati giapponesi",
+    "description": "Ricetta degli yakisoba, i noodles saltati alla giapponese con la loro salsa agrodolce e umami: ingredienti, dosi e preparazione passo passo.",
+    "permalink": "/ricette/yakisoba/",
+    "categoryId": "menrui",
+    "tags": [
+      "aonori",
+      "katsuobushi",
+      "shiitake",
+      "maiale",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/yakitori",
+    "title": "Yakitori",
+    "description": "Spiedini giapponesi",
+    "permalink": "/ricette/yakitori/",
+    "categoryId": "yakimono",
+    "tags": [
+      "pollo",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/aemono/yamitsuki_kyabesu",
+    "title": "Yamitsuki Kyabesu",
+    "description": "Il cavolo che te da la rota!",
+    "permalink": "/ricette/yamitsuki_kyabesu/",
+    "categoryId": "aemono",
+    "tags": [
+      "vegan",
+      "sesame_oil",
+      "sesamo",
+      "verdure",
+      "antipasti"
+    ]
+  },
+  {
+    "docId": "ricette/yakimono/yurin_butakoma",
+    "title": "Yurin Butakoma",
+    "description": "Yurin Butakoma: fettine sottilissime di maiale infecolate, saltate in padella e glassate con ponzu, salsa di soia, zucchero, aglio e sake fino a diventare croccanti e caramellate. Pronto in 5 minuti, perfetto con il riso.",
+    "permalink": "/ricette/yurin_butakoma/",
+    "categoryId": "yakimono",
+    "tags": [
+      "shoyu",
+      "sake",
+      "potato_starch",
+      "negi",
+      "maiale",
+      "chuka",
+      "secondi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/zaru_soba",
+    "title": "Zaru Soba",
+    "description": "Spaghetti di grano saraceno freddi",
+    "permalink": "/ricette/zaru_soba/",
+    "categoryId": "menrui",
+    "tags": [
+      "daikon",
+      "kizami_nori",
+      "nori",
+      "estivo",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/menrui/zaru_udon",
+    "title": "Zaru Udon",
+    "description": "Un primo piatto estivo e freschissimo, servito sul classico vassoio di bambù con salsa tsuyu e un tocco pungente di wasabi.",
+    "permalink": "/ricette/zaru-udon/",
+    "categoryId": "menrui",
+    "tags": [
+      "udon",
+      "estivo",
+      "kizami_nori",
+      "nori",
+      "primi"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/misoshiru",
+    "title": "Zuppa di miso (misoshiru): ricetta classica",
+    "description": "Ricetta della zuppa di miso (misoshiru) con dashi e miso: la versione base e tante varianti con verdure, funghi, tofu e alghe, passo passo.",
+    "permalink": "/ricette/zuppa_di_miso/",
+    "categoryId": "shirumono",
+    "tags": [
+      "miso",
+      "negi",
+      "wakame"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/zuppa_di_miso_e_funghi",
+    "title": "Zuppa di Miso e Funghi Vegana",
+    "description": "Una zuppa di miso vegana, perfetta per l'autunno, con shiitake, enoki e miso rosso.",
+    "permalink": "/ricette/zuppa-miso-funghi-vegana/",
+    "categoryId": "shirumono",
+    "tags": [
+      "vegan",
+      "enoki",
+      "kombu",
+      "miso",
+      "shiitake"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/vegan-misoshiru",
+    "title": "Zuppa di Miso Vegana",
+    "description": "La versione vegana della zuppa di miso.",
+    "permalink": "/ricette/zuppa_di_miso_vegana/",
+    "categoryId": "shirumono",
+    "tags": [
+      "vegan",
+      "miso",
+      "wakame"
+    ]
+  }
+];
+
+/** Categorie in ordine di menu, da src/data/recipe-categories.json. */
+export const RECIPE_CATEGORIES: RecipeCategory[] = [
+  {
+    "id": "gohanmono",
+    "name": "Gohanmono",
+    "kanji": "ご飯物",
+    "label": "Riso"
+  },
+  {
+    "id": "shirumono",
+    "name": "Shirumono",
+    "kanji": "汁物",
+    "label": "Zuppe"
+  },
+  {
+    "id": "yakimono",
+    "name": "Yakimono",
+    "kanji": "焼き物",
+    "label": "Griglia"
+  },
+  {
+    "id": "itamemono",
+    "name": "Itamemono",
+    "kanji": "炒め物",
+    "label": "Saltati in padella"
+  },
+  {
+    "id": "nimono",
+    "name": "Nimono",
+    "kanji": "煮物",
+    "label": "Stufati"
+  },
+  {
+    "id": "mushimono",
+    "name": "Mushimono",
+    "kanji": "蒸し物",
+    "label": "Al vapore"
+  },
+  {
+    "id": "agemono",
+    "name": "Agemono",
+    "kanji": "揚げ物",
+    "label": "Fritti"
+  },
+  {
+    "id": "aemono",
+    "name": "Aemono",
+    "kanji": "和え物",
+    "label": "Piatti conditi"
+  },
+  {
+    "id": "nabemono",
+    "name": "Nabemono",
+    "kanji": "鍋物",
+    "label": "Nabe"
+  },
+  {
+    "id": "menrui",
+    "name": "Menrui",
+    "kanji": "麺類",
+    "label": "Noodles"
+  },
+  {
+    "id": "tsukemono",
+    "name": "Tsukemono",
+    "kanji": "漬物",
+    "label": "Marinati"
+  },
+  {
+    "id": "okashi",
+    "name": "Okashi",
+    "kanji": "お菓子",
+    "label": "Dolci"
+  },
+  {
+    "id": "nomimono",
+    "name": "Nomimono",
+    "kanji": "飲み物",
+    "label": "Bevande"
+  },
+  {
+    "id": "brodi",
+    "name": "Brodi",
+    "kanji": "出汁",
+    "label": "Brodi"
+  },
+  {
+    "id": "salse",
+    "name": "Salse",
+    "kanji": "たれ",
+    "label": "Salse"
+  },
+  {
+    "id": "condimenti",
+    "name": "Condimenti",
+    "kanji": "調味料",
+    "label": "Condimenti"
+  },
+  {
+    "id": "sushi_and_sashimi",
+    "name": "Sushi e sashimi",
+    "kanji": "寿司・刺身",
+    "label": "Sushi"
+  }
+];
