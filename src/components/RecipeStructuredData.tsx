@@ -103,15 +103,14 @@ function buildRecipeSchema(
   if (data.recipeCategory) schema.recipeCategory = data.recipeCategory;
   if (data.recipeYield) schema.recipeYield = data.recipeYield;
   if (data.recipeIngredient.length > 0) schema.recipeIngredient = data.recipeIngredient;
-  if (data.instructionsText) {
-    schema.recipeInstructions = [
-      {
-        '@type': 'HowToStep',
-        name: 'Preparazione',
-        text: data.instructionsText,
-        url: absoluteUrl(siteUrl, withTrailingSlash(permalink)) + '#preparazione',
-      },
-    ];
+  if (data.instructionSteps.length > 0) {
+    const pageUrl = absoluteUrl(siteUrl, withTrailingSlash(permalink));
+    schema.recipeInstructions = data.instructionSteps.map((step) => ({
+      '@type': 'HowToStep',
+      name: step.name,
+      text: step.text,
+      url: `${pageUrl}#${step.anchor}`,
+    }));
   }
   if (data.datePublished) schema.datePublished = data.datePublished;
   if (dateModified) schema.dateModified = dateModified;

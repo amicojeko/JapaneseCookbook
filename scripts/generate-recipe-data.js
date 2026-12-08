@@ -6,15 +6,27 @@
  * src/data/recipe-data.ts. Il file viene poi consumato dal componente
  * RecipeStructuredData per costruire lo schema JSON-LD Recipe.
  *
- * MVP: prima sezione "Ingredienti" (h2/h3), prima sezione "Preparazione"
- * (con tolleranza per typo "Preprarazione"). Iter 2: split per paragrafo
- * delle istruzioni in HowToStep multipli.
+ * Regole del parser (valgono per tutte le ricette, anche future):
+ * - Ingredienti: prima sezione il cui titolo *inizia* con "Ingredienti"
+ *   ("Ingredienti", "Ingredienti per due persone", "Ingredienti (per 3
+ *   porzioni)"), più le sue sottosezioni ("### Per la tare"…): le liste
+ *   vengono unite. Se il titolo contiene le dosi e il frontmatter non ha
+ *   `recipeYield`, le dosi diventano il recipeYield ("2 persone").
+ * - Preparazione: prima sezione intitolata "Preparazione" (tollerato il
+ *   refuso "Preprarazione"), più le sue sottosezioni. Ogni sottosezione
+ *   diventa un HowToStep con `name` = titolo della sottosezione; l'eventuale
+ *   testo prima della prima sottosezione è uno step "Preparazione".
+ * - Una sottosezione è ogni titolo di livello più basso che segue, fino al
+ *   titolo successivo dello stesso livello o superiore.
  */
 
 const fs = require('fs');
 const path = require('path');
 const {execSync} = require('child_process');
 const matter = require('gray-matter');
+// Stesso slugger che Docusaurus usa per gli id dei titoli: gli anchor degli
+// HowToStep puntano al titolo vero della pagina.
+const {createSlugger, parseMarkdownHeadingId} = require('@docusaurus/utils');
 
 const ROOT = process.cwd();
 const RICETTE_DIR = path.join(ROOT, 'docs/ricette');
@@ -38,8 +50,21 @@ function walk(dir, files = []) {
   return files;
 }
 
+// Elementi JSX/HTML inline che racchiudono testo da tenere:
+// `<Link to="/ingredienti/sake/">sake</Link>` -> `sake`.
+const INLINE_TAG_RE = /<(Link|a|span|strong|em|b|i|abbr|small|sup|sub|mark)\b[^>]*>([^<]*)<\/\1>/g;
+
+function unwrapInlineTags(s) {
+  let prev;
+  do {
+    prev = s;
+    s = s.replace(INLINE_TAG_RE, '$2'); // a ripetizione per i tag annidati
+  } while (s !== prev);
+  return s;
+}
+
 function stripInlineMarkdown(s) {
-  return s
+  return unwrapInlineTags(s)
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')   // [text](url) -> text
     .replace(/\*\*([^*]+)\*\*/g, '$1')          // bold
     .replace(/__([^_]+)__/g, '$1')              // bold alt
@@ -51,23 +76,60 @@ function stripInlineMarkdown(s) {
 
 /**
  * Split body markdown in blocchi delimitati dagli header (#, ##, ###...).
- * Ogni blocco: { level, title, content }.
+ * Ogni blocco: { level, title, id, content }. `id` è l'anchor che
+ * Docusaurus assegna al titolo (`{#id}` esplicito o slug, con i suffissi
+ * -1, -2… per i titoli ripetuti nella pagina).
  */
 function parseSections(body) {
   const lines = body.split('\n');
+  const slugger = createSlugger();
   const sections = [];
   let current = null;
+  let inFence = false;
   for (const line of lines) {
-    const m = line.match(/^(#{1,6})\s+(.+?)\s*$/);
+    if (/^\s*(```|~~~)/.test(line)) inFence = !inFence;
+    const m = !inFence && line.match(/^(#{1,6})\s+(.+?)\s*$/);
     if (m) {
       if (current) sections.push(current);
-      current = {level: m[1].length, title: m[2].trim(), lines: []};
+      const {text, id} = parseMarkdownHeadingId(m[2].trim());
+      const title = stripInlineMarkdown(text.replace(/<[^>]+>/g, ''));
+      current = {level: m[1].length, title, id: id ?? slugger.slug(title), lines: []};
     } else if (current) {
       current.lines.push(line);
     }
   }
   if (current) sections.push(current);
   return sections.map((s) => ({...s, content: s.lines.join('\n').trim()}));
+}
+
+/** Sottosezioni di sections[i]: i titoli di livello più basso che seguono. */
+function subsectionsOf(sections, i) {
+  const out = [];
+  for (let j = i + 1; j < sections.length && sections[j].level > sections[i].level; j++) {
+    out.push(sections[j]);
+  }
+  return out;
+}
+
+const NUMBER_WORDS = {
+  un: 1, uno: 1, una: 1, due: 2, tre: 3, quattro: 4, cinque: 5, sei: 6,
+  sette: 7, otto: 8, nove: 9, dieci: 10, dodici: 12,
+};
+const YIELD_RE = new RegExp(
+  String.raw`\(?\bper\s+(circa\s+)?(\d+(?:[.,]\d+)?|${Object.keys(NUMBER_WORDS).join('|')})\b(?:\s+([^()]*?))?\s*\)?\s*$`,
+  'i',
+);
+
+/**
+ * Dosi da un titolo: "Ingredienti per due persone" -> "2 persone",
+ * "Ingredienti (per 3 porzioni)" -> "3 porzioni", "per circa 15 mochi" ->
+ * "circa 15 mochi". Senza un numero ("Per il brodo") -> null.
+ */
+function yieldFromTitle(title) {
+  const m = title.match(YIELD_RE);
+  if (!m) return null;
+  const n = /^\d/.test(m[2]) ? m[2] : NUMBER_WORDS[m[2].toLowerCase()];
+  return [m[1] && 'circa', n, m[3]].filter(Boolean).join(' ');
 }
 
 function parseList(content) {
@@ -82,10 +144,10 @@ function parseList(content) {
 /**
  * Pulisce il testo di una sezione di preparazione: rimuove admonitions,
  * componenti MDX, link markdown, codice, e collassa righe multiple in un
- * unico blob di testo separato da spazi (MVP: singolo HowToStep).
+ * unico blob di testo separato da spazi (il testo di un HowToStep).
  */
 function cleanInstructions(content) {
-  return content
+  return unwrapInlineTags(content)                       // <Link>testo</Link> -> testo
     .replace(/:::[^\n]*\n[\s\S]*?:::/g, '')             // admonitions
     .replace(/<[A-Za-z][^>]*\/>/g, '')                   // self-closing JSX
     .replace(/<[A-Za-z][^>]*>[\s\S]*?<\/[A-Za-z][^>]*>/g, '') // paired JSX
@@ -163,15 +225,43 @@ function extractRecipe(filePath) {
   const videoIds = extractVideoIds(body);
   const datePublished = firstCommitDate(filePath);
 
-  // Prima sezione il cui titolo e' esattamente "Ingredienti" (case-insensitive).
-  // Eventuali varianti tipo "Ingredienti per N persone" vanno rinominate nel
-  // body e il yield va spostato nel frontmatter `recipeYield`.
-  const ingrSection = sections.find((s) => /^ingredienti$/i.test(s.title));
-  const recipeIngredient = ingrSection ? parseList(ingrSection.content) : [];
+  // Ingredienti: prima sezione il cui titolo inizia con "Ingredienti", con le
+  // liste delle sue sottosezioni ("### Per la tare"…) unite in un'unica lista.
+  const ingrIdx = sections.findIndex((s) => /^ingredienti\b/i.test(s.title));
+  const ingrSections = ingrIdx === -1 ? [] : [sections[ingrIdx], ...subsectionsOf(sections, ingrIdx)];
+  const recipeIngredient = ingrSections.flatMap((s) => parseList(s.content));
 
-  // Prima sezione il cui titolo e' esattamente "Preparazione".
-  const prepSection = sections.find((s) => /^preparazione$/i.test(s.title));
-  const instructionsText = prepSection ? cleanInstructions(prepSection.content) : '';
+  // Dosi dal titolo ("Ingredienti per due persone") o da una sottosezione
+  // che contiene solo le dosi ("### per 500 ml"), se il frontmatter non le ha.
+  const yieldFromBody =
+    ingrIdx === -1
+      ? null
+      : yieldFromTitle(sections[ingrIdx].title) ??
+        ingrSections
+          .slice(1)
+          .filter((s) => /^\(?per\s/i.test(s.title))
+          .map((s) => yieldFromTitle(s.title))
+          .find(Boolean) ??
+        null;
+  const fmYield =
+    typeof frontMatter.recipeYield === 'string' || typeof frontMatter.recipeYield === 'number'
+      ? String(frontMatter.recipeYield).trim() || null
+      : null;
+
+  // Preparazione: prima sezione "Preparazione" (o refuso "Preprarazione").
+  // Il testo prima delle sottosezioni è uno step "Preparazione"; ogni
+  // sottosezione è uno step a sé, col suo titolo come nome.
+  const prepIdx = sections.findIndex((s) => /^prepr?arazione$/i.test(s.title));
+  const instructionSteps =
+    prepIdx === -1
+      ? []
+      : [sections[prepIdx], ...subsectionsOf(sections, prepIdx)]
+          .map((s, i) => ({
+            name: i === 0 ? 'Preparazione' : s.title,
+            text: cleanInstructions(s.content),
+            anchor: s.id,
+          }))
+          .filter((step) => step.text.length > 0);
 
   return {
     docId: docIdFromPath(filePath),
@@ -189,9 +279,9 @@ function extractRecipe(filePath) {
     permalink: typeof frontMatter.slug === 'string' ? `${frontMatter.slug.replace(/\/$/, '')}/` : null,
     recipeCategory: categoryFromPath(filePath),
     recipeKeywords: Array.isArray(frontMatter.tags) ? frontMatter.tags : [],
-    recipeYield: typeof frontMatter.recipeYield === 'string' ? frontMatter.recipeYield : null,
+    recipeYield: fmYield ?? yieldFromBody,
     recipeIngredient,
-    instructionsText,
+    instructionSteps,
     videoIds,
     datePublished,
   };
@@ -260,7 +350,7 @@ function main() {
   // RECIPE_DATA (schema Recipe) solo per le ricette con ingredienti o
   // preparazione parsabili; RECIPE_INDEX invece le elenca tutte, per le
   // pagine raccolta (filtri per tag).
-  const recipes = all.filter((r) => r.recipeIngredient.length > 0 || r.instructionsText.length > 0);
+  const recipes = all.filter((r) => r.recipeIngredient.length > 0 || r.instructionSteps.length > 0);
 
   // Indicizza per docId
   const byId = Object.create(null);
@@ -278,7 +368,7 @@ function main() {
     .sort((a, b) => a.title.localeCompare(b.title, 'it'));
 
   // Output: file TS con const RECIPE_DATA + RECIPE_INDEX.
-  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  seoTitle: string | null;\n  nomeGiapponese: string | null;\n  subtitle: string | null;\n  description: string;\n  image: string | null;\n  categoryId: string | null;\n  permalink: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  instructionsText: string;\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport interface RecipeIndexEntry {\n  docId: string;\n  title: string;\n  description: string;\n  permalink: string | null;\n  categoryId: string | null;\n  tags: string[];\n}\n\nexport interface RecipeCategory {\n  id: string;\n  name: string;\n  kanji: string;\n  label: string;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
+  const header = `// AUTO-GENERATED da scripts/generate-recipe-data.js — non editare a mano.\n// Estratto da docs/ricette/**/*.md. Rigenerato dal prebuild.\n\nexport interface RecipeData {\n  docId: string;\n  title: string;\n  seoTitle: string | null;\n  nomeGiapponese: string | null;\n  subtitle: string | null;\n  description: string;\n  image: string | null;\n  categoryId: string | null;\n  permalink: string | null;\n  recipeCategory: string | null;\n  recipeKeywords: string[];\n  recipeYield: string | null;\n  recipeIngredient: string[];\n  /** Uno step per la sezione Preparazione e uno per ogni sua sottosezione; anchor = id del titolo. */\n  instructionSteps: {name: string; text: string; anchor: string}[];\n  videoIds: string[];\n  datePublished: string | null;\n}\n\nexport interface RecipeIndexEntry {\n  docId: string;\n  title: string;\n  description: string;\n  permalink: string | null;\n  categoryId: string | null;\n  tags: string[];\n}\n\nexport interface RecipeCategory {\n  id: string;\n  name: string;\n  kanji: string;\n  label: string;\n}\n\nexport const RECIPE_DATA: Record<string, RecipeData> = `;
 
   const body = JSON.stringify(byId, null, 2);
   const indexBody = `\n\n/** Tutte le ricette (anche senza sezioni parsabili), ordinate per titolo. */\nexport const RECIPE_INDEX: RecipeIndexEntry[] = ${JSON.stringify(index, null, 2)};\n\n/** Categorie in ordine di menu, da src/data/recipe-categories.json. */\nexport const RECIPE_CATEGORIES: RecipeCategory[] = ${JSON.stringify(CATEGORIES, null, 2)};\n`;
