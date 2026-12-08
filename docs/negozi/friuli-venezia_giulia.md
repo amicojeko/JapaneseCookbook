@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici in Friuli-Venezia Giulia: Udine, Trieste"
+seo_title: "Supermercati asiatici e cinesi a Udine, Trieste e in Friuli"
 description: "4 negozi e supermercati asiatici in Friuli-Venezia Giulia: Udine, Pordenone, Trieste. Alimentari cinesi e giapponesi, indirizzi e mappa."
 slug: "/negozi_orientali/friuli-venezia_giulia"
 ---

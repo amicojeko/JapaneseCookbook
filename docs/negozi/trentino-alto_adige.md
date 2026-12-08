@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi in Trentino-Alto Adige"
+seo_title: "Supermercati asiatici e cinesi a Trento, Bolzano e in Trentino"
 description: "8 negozi di alimentari asiatici e giapponesi in Trentino-Alto Adige: Bolzano, Trento, Rovereto. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/trentino-alto_adige"
 ---

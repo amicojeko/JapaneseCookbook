@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Milano, Pavia, Brescia e in Lombardia"
+seo_title: "Supermercati asiatici e cinesi a Milano, Pavia e in Lombardia"
 description: "33 negozi e supermercati asiatici in Lombardia, con la maggiore scelta a Milano. Alimentari cinesi e giapponesi, indirizzi e mappa."
 slug: "/negozi_orientali/lombardia"
 ---

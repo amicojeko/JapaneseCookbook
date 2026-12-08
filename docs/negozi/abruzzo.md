@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici e giapponesi in Abruzzo"
+seo_title: "Supermercati asiatici e cinesi a Pescara e in Abruzzo"
 description: "3 negozi di alimentari asiatici e giapponesi in Abruzzo: Alba Adriatica, L'Aquila, Pescara. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/abruzzo"
 ---

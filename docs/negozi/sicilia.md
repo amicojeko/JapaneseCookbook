@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Palermo, Catania, Messina e in Sicilia"
+seo_title: "Supermercati asiatici e cinesi a Palermo, Catania e in Sicilia"
 description: "14 supermercati e negozi asiatici in Sicilia: Palermo, Messina, Catania, Modica, Trapani. Alimentari cinesi e asian market, indirizzi e mappa."
 slug: "/negozi_orientali/sicilia"
 ---

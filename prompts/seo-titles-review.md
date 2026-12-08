@@ -1,7 +1,7 @@
 # Revisione titoli SEO delle ricette
 
 Proposte per la Fase 2 e 3 del piano «titoli SEO senza snaturare il sito» (branch `seo-titles`).
-**Stato:** le proposte per ricette e categorie sono state approvate e applicate ai front matter. Restano da approvare solo i titoli delle regioni dei negozi (in fondo).
+**Stato:** le proposte per ricette e categorie sono state approvate e applicate ai front matter. Anche i titoli delle regioni dei negozi sono stati approvati e applicati.
 
 ## Come rivedere
 
@@ -1241,9 +1241,9 @@ Il title in pagina resta com'è. Il meccanismo `seo_title` funziona già anche q
 | [/ricette/vegane/](https://paginegiappe.it/ricette/vegane/) | Ricette giapponesi vegane e vegetariane | Ricette giapponesi vegane e vegetariane | 39 |
 | [/ricette/chuka/](https://paginegiappe.it/ricette/chuka/) | Chūka ryōri 中華料理 – la cucina cinese alla giapponese | Cucina cinese alla giapponese (chuka): ricette | 46 |
 | [/ricette/yoshoku/](https://paginegiappe.it/ricette/yoshoku/) | Yōshoku 洋食 – la cucina occidentale alla giapponese | Cucina occidentale alla giapponese (yoshoku): ricette | 53 |
-## Da approvare: titoli delle regioni dei negozi (Fase 5)
+## Titoli delle regioni dei negozi (Fase 5, approvati e applicati)
 
-Il title in pagina (H1) resta com'è; il seo_title va solo in `<title>` e `og:title`. Formato del piano: città principali + «cinesi», perché circa metà delle impressioni contiene «cinese/cinesi» e si cerca per città, non per regione. Nulla di questa tabella è applicato.
+Il title in pagina (H1) resta com'è; il seo_title va solo in `<title>` e `og:title`. Formato del piano: città principali + «cinesi», perché circa metà delle impressioni contiene «cinese/cinesi» e si cerca per città, non per regione.
 
 | Pagina | title attuale (resta) | seo_title proposto | car. | note |
 |---|---|---|---|---|

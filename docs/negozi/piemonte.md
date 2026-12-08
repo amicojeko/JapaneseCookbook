@@ -1,5 +1,6 @@
 ---
 title: "Negozi asiatici a Torino, Alessandria e in Piemonte"
+seo_title: "Supermercati asiatici e cinesi a Torino e in Piemonte"
 description: "22 negozi e supermercati asiatici in Piemonte: Torino, Alessandria, Asti, Nichelino. Alimentari cinesi e giapponesi, indirizzi e mappa."
 slug: "/negozi_orientali/piemonte"
 ---
