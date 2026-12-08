@@ -1,5 +1,6 @@
 ---
 title: "🍲 Brodi"
+seo_title: "Brodi giapponesi: ricette di dashi e mentsuyu"
 description: "Ricette di brodi giapponesi"
 slug: "/ricette/preparazioni_di_base/brodi"
 image: /img/ricette/dashi.jpg

@@ -1,5 +1,6 @@
 ---
 title: "Agemono 揚げ物 – fritti giapponesi"
+seo_title: "Fritti giapponesi: ricette di kara-age e tempura"
 sidebar_label: "🍤 Agemono – fritti"
 description: "Agemono, i fritti giapponesi: kara-age, tonkatsu, chicken nanban e tatsuta-age."
 slug: "/ricette/agemono"

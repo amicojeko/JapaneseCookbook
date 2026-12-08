@@ -1,5 +1,6 @@
 ---
 title: "Mushimono 蒸し物 – cotture al vapore"
+seo_title: "Ricette giapponesi al vapore: chawanmushi e altro"
 sidebar_label: "♨️ Mushimono – al vapore"
 description: "Mushimono, i piatti giapponesi cotti al vapore: chawanmushi, melanzane e moscardini al vapore."
 slug: "/ricette/mushimono"

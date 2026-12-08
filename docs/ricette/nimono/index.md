@@ -1,5 +1,6 @@
 ---
 title: "Nimono 煮物 – stufati e brasati giapponesi"
+seo_title: "Stufati giapponesi (nimono): ricette casalinghe"
 sidebar_label: "🫕 Nimono – stufati"
 description: "Nimono, gli stufati giapponesi cotti a fuoco lento nel dashi: nikujaga, buta kakuni, chikuzenni, kabocha e daikon no nimono."
 slug: "/ricette/nimono"

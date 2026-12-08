@@ -1,5 +1,6 @@
 ---
 title: "Aemono 和え物 – insalate e piatti conditi"
+seo_title: "Insalate giapponesi e verdure condite: ricette"
 sidebar_label: "🥗 Aemono – piatti conditi"
 description: "Aemono, i piatti giapponesi conditi a freddo: ohitashi, sunomono all'aceto, goma-ae, insalatine e potetosarada."
 slug: "/ricette/aemono"

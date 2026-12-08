@@ -1,5 +1,6 @@
 ---
 title: "Tsukemono 漬物 – sottaceti e conserve giapponesi"
+seo_title: "Sottaceti giapponesi (tsukemono): ricette fatte in casa"
 sidebar_label: "🥒 Tsukemono – sottaceti"
 description: "Tsukemono, i sottaceti e le conserve giapponesi: gari, shibazuke, daikon e cetrioli marinati, aglio al miso e alla soia."
 slug: "/ricette/tsukemono"

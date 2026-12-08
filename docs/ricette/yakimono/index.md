@@ -1,5 +1,6 @@
 ---
 title: "Yakimono 焼き物 – grigliati e piastra"
+seo_title: "Ricette giapponesi alla griglia e in padella"
 sidebar_label: "🍢 Yakimono – griglia e piastra"
 description: "Yakimono, i piatti giapponesi alla griglia, in padella e alla piastra: yakitori, gyoza, pollo teriyaki, shogayaki, takoyaki."
 slug: "/ricette/yakimono"

@@ -1,5 +1,6 @@
 ---
 title: "Ricette giapponesi di pesce"
+seo_title: "Ricette giapponesi di pesce e frutti di mare"
 sidebar_label: "🐟 Pesce"
 description: "Ricette giapponesi di pesce e frutti di mare: salmone teriyaki, takoyaki, moscardini al vapore e come preparare il pesce per sushi e sashimi."
 slug: "/ricette/fish"

@@ -1,5 +1,6 @@
 ---
 title: "Nomimono 飲み物 – bevande giapponesi"
+seo_title: "Bevande giapponesi da fare in casa: ricette"
 sidebar_label: "🍵 Nomimono – bevande"
 description: "Nomimono, le bevande giapponesi da preparare in casa: shogayu allo zenzero, tè e bevande calde tradizionali."
 slug: "/ricette/nomimono"

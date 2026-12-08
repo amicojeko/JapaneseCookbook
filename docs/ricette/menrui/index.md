@@ -1,5 +1,6 @@
 ---
 title: "Menrui 麺類 – noodles giapponesi"
+seo_title: "Noodles giapponesi: ricette di udon, soba e ramen"
 sidebar_label: "🍜 Menrui – noodles"
 description: "Menrui, i noodles giapponesi: udon, soba, somen, ramen e yakisoba, in brodo, freddi o saltati in padella."
 slug: "/ricette/menrui"

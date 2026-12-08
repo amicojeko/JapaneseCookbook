@@ -1,5 +1,6 @@
 ---
 title: "Yōshoku 洋食 – la cucina occidentale alla giapponese"
+seo_title: "Cucina occidentale alla giapponese (yoshoku): ricette"
 sidebar_label: "🍛 Yōshoku"
 description: "Yōshoku, la cucina occidentale reinterpretata in Giappone: tonkatsu, chicken nanban, hamburger don, potetosarada."
 slug: "/ricette/yoshoku"

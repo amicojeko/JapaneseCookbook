@@ -1,5 +1,6 @@
 ---
 title: "🧉 Salse"
+seo_title: "Salse giapponesi fatte in casa: ricette"
 description: "Salse giapponesi di base"
 slug: "/ricette/preparazioni_di_base/salse"
 image: /img/ricette/pollo_teriyaki.jpg

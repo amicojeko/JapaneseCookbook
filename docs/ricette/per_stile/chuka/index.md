@@ -1,5 +1,6 @@
 ---
 title: "Chūka ryōri 中華料理 – la cucina cinese alla giapponese"
+seo_title: "Cucina cinese alla giapponese (chuka): ricette"
 sidebar_label: "🥟 Chūka"
 description: "Chūka ryōri, i piatti di origine cinese diventati cucina di casa in Giappone: gyoza, tantanmen, sūpu gyōza, tataki kyuri."
 slug: "/ricette/chuka"
