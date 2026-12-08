@@ -789,6 +789,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/zuppa_di_miso"
     },
     {
+      "id": "ricette/yakimono/nasu_dengaku",
+      "title": "Nasu Dengaku",
+      "description": "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice.",
+      "permalink": "/ricette/nasu_dengaku"
+    },
+    {
       "id": "ricette/yakimono/negi_shio_remon_chikin",
       "title": "Negi Shio Remon Chikin",
       "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
@@ -997,6 +1003,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Dashi Vegano",
       "description": "Ricetta del dashi vegano con alga kombu e funghi shiitake: il brodo base della cucina giapponese in versione vegetale, ricco di umami per zuppe e salse.",
       "permalink": "/ricette/dashi_vegan"
+    },
+    {
+      "id": "ricette/preparazioni_di_base/sushi_and_sashimi/sushi_vinegar",
+      "title": "Sushisu",
+      "description": "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero.",
+      "permalink": "/ricette/sushisu"
     },
     {
       "id": "ricette/shirumono/osuimono",
@@ -1275,6 +1287,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Harami Kushi",
       "description": "Ricetta degli harami kushi, spiedini di diaframma di manzo cotti in padella di ferro in tre varianti: sale e pepe, marinati, teriyaki e aceto.",
       "permalink": "/ricette/harami_kushi"
+    },
+    {
+      "id": "ricette/yakimono/nasu_dengaku",
+      "title": "Nasu Dengaku",
+      "description": "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice.",
+      "permalink": "/ricette/nasu_dengaku"
     },
     {
       "id": "ricette/yakimono/nasu_no_yaki-bitashi",
@@ -2011,6 +2029,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/gyoza"
     },
     {
+      "id": "ricette/yakimono/nasu_dengaku",
+      "title": "Nasu Dengaku",
+      "description": "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice.",
+      "permalink": "/ricette/nasu_dengaku"
+    },
+    {
       "id": "ricette/yakimono/negi_shio_remon_chikin",
       "title": "Negi Shio Remon Chikin",
       "description": "Una ricetta estiva semplice e deliziosa per preparare un pollo croccante in padella, guarnito con una fresca salsa di cipollotto e limone.",
@@ -2345,6 +2369,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Furikake",
       "description": "Ricetta del furikake fatto in casa con alga kombu, nori, katsuobushi e sesamo: il condimento secco giapponese da spolverare sul riso bianco.",
       "permalink": "/ricette/furikake"
+    },
+    {
+      "id": "ricette/preparazioni_di_base/sushi_and_sashimi/sushi_vinegar",
+      "title": "Sushisu",
+      "description": "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero.",
+      "permalink": "/ricette/sushisu"
     },
     {
       "id": "ricette/shirumono/zuppa_di_miso_e_funghi",
@@ -2739,6 +2769,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Ninniku no Misozuke",
       "description": "Ricetta del ninniku no misozuke, spicchi d'aglio conservati nel miso chiaro con mirin e sake: un condimento giapponese vegano da preparare in casa.",
       "permalink": "/ricette/ninniku_no_misozuke"
+    },
+    {
+      "id": "ricette/yakimono/nasu_dengaku",
+      "title": "Nasu Dengaku",
+      "description": "Ricetta del nasu dengaku, le melanzane giapponesi rosolate in padella e glassate al grill con una crema di miso, mirin e sake: un contorno vegano semplice.",
+      "permalink": "/ricette/nasu_dengaku"
     }
   ],
   "udon": [
