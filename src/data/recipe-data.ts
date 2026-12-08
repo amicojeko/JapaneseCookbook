@@ -3105,7 +3105,10 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "categoryId": "sushi_and_sashimi",
     "permalink": "/ricette/sushisu/",
     "recipeCategory": "Sushi",
-    "recipeKeywords": [],
+    "recipeKeywords": [
+      "kombu",
+      "vegan"
+    ],
     "recipeYield": "500 ml",
     "recipeIngredient": [
       "Aceto di riso 360ml",
@@ -3886,13 +3889,24 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "permalink": "/ricette/nasu_dengaku/",
     "recipeCategory": "Griglia",
     "recipeKeywords": [
+      "miso",
+      "mirin",
+      "sake",
+      "negi",
       "contorni",
       "vegetarian",
       "vegan",
       "verdure"
     ],
     "recipeYield": null,
-    "recipeIngredient": [],
+    "recipeIngredient": [
+      "melanzane",
+      "olio di semi (arachide o girasole)",
+      "1 negi (o cipollotto verde) per guarnire",
+      "2 cucchiai grandi di miso bianco o rosso (o mix)",
+      "2 cucchiai rasi di mirin",
+      "2 cucchiai di sake"
+    ],
     "instructionSteps": [
       {
         "name": "Preparazione",
@@ -4741,6 +4755,10 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "permalink": "/ricette/nasu_dengaku/",
     "categoryId": "yakimono",
     "tags": [
+      "miso",
+      "mirin",
+      "sake",
+      "negi",
       "contorni",
       "vegetarian",
       "vegan",
@@ -5249,7 +5267,10 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "description": "Ricetta del sushisu, il condimento per il riso del sushi: aceto di riso, zucchero, sale e un pezzetto di kombu lasciati riposare 24 ore in frigorifero.",
     "permalink": "/ricette/sushisu/",
     "categoryId": "sushi_and_sashimi",
-    "tags": []
+    "tags": [
+      "kombu",
+      "vegan"
+    ]
   },
   {
     "docId": "ricette/itamemono/takenoko_niku_miso",
