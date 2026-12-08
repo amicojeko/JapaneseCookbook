@@ -22,11 +22,10 @@ Se vuoi una divisione più fedele alla cucina giapponese, usa le categorie del m
 
 Lo schema classico del pasto casalingo giapponese si chiama **ichijū sansai**, "una zuppa e tre piatti":
 
-- una ciotola di [riso bianco](/ricette/riso-giapponese-in-pentola/), lo **shushoku** 主食, il "cibo principale": è il centro del pasto, e tutto il resto serve ad accompagnarlo;
 - una **zuppa**, di solito la [zuppa di miso](/ricette/zuppa_di_miso/);
 - tre **okazu** おかず, i piatti che si mangiano col riso: uno principale, lo **shusai** 主菜, di pesce, carne, uova o tofu, e due più piccoli, i **fukusai** 副菜, di verdure, alghe o legumi.
 
-Completano la tavola i [tsukemono](/ricette/tsukemono/), le verdure in salamoia. Ognuno ha le sue ciotole davanti a sé, e nessun piatto "viene prima" di un altro.
+Il nome non conta il [riso bianco](/ricette/riso-giapponese-in-pentola/) perché è sottinteso: c'è sempre. Eppure è lui il centro del pasto, lo **shushoku** 主食, il "cibo principale", e zuppa e okazu servono ad accompagnarlo. Lo stesso vale per i [tsukemono](/ricette/tsukemono/), le verdure in salamoia, sempre presenti in tavola. Ognuno ha le sue ciotole davanti a sé, e nessun piatto "viene prima" di un altro.
 
 ## Come abbiamo adattato le portate
 
