@@ -149,8 +149,9 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
    - Se ottieni `npm: command not found`, node è gestito da nvm e non è sul PATH della shell non interattiva. Anteponi il bin di node 20: `bash -c 'export PATH="/home/jeko/.nvm/versions/node/v20.19.5/bin:$PATH"; cd /home/jeko/Workspace/JapaneseCookbook && npm run build'`.
 3. **Avvia sempre il dev server per l'anteprima.** Dopo la build, avvia il server con `preview_start` usando la configurazione `docusaurus` di `.claude/launch.json` (porta 3000; non lanciare `npm start` da Bash). Apri la pagina della ricetta e dai all'utente il link cliccabile, ad esempio `http://localhost:3000/ricette/<slug>/`.
 4. **Spegni il server quando l'utente ha finito.** Lascialo acceso mentre l'utente rivede la pagina e chiede correzioni (l'hot-reload le mostra subito). Quando ti dice che ha finito ("ho fatto", "ok, va bene", "committa"…), fermalo con `preview_stop`.
-5. Ricorda all'utente che l'immagine master, al commit, farà scattare l'hook husky che genera le varianti responsive.
-6. Non committare a meno che l'utente non lo chieda.
+5. **Controlla il conteggio ricette nella descrizione della home.** `docs/index.md` ha nel `description:` un numero arrotondato («100+ ricette…»). Conta le ricette pubblicate (`docs/ricette/**` con `ingredients:`, escluse quelle con `draft: true`; al 2026-12-09 sono 103) e, se hai superato la soglia (o il numero scritto è rimasto indietro), aggiorna il «N+» al multiplo di 10 inferiore. Cerca anche altri «N+ ricette» con `grep -rn "+ ricette" docs src static/llms.txt`.
+6. Ricorda all'utente che l'immagine master, al commit, farà scattare l'hook husky che genera le varianti responsive.
+7. Non committare a meno che l'utente non lo chieda.
 
 ## Checklist finale
 
@@ -167,6 +168,7 @@ Non forzarle: mettile solo dove il contenuto lo giustifica, ma quando c'è un ri
 - [ ] Intro → `<ImageComponent />` → Ingredienti → Preparazione → (Varianti) → (Video)
 - [ ] Ingredienti in elenchi (anche nei `###`), fasi della preparazione come `###` **dentro** `## Preparazione`
 - [ ] Build senza `⚠️  Schema Recipe incompleto`; in `RECIPE_DATA` ingredienti e step completi
+- [ ] Numero «N+ ricette» in `docs/index.md` ancora corretto
 - [ ] Link interni su ingredienti/ricette citati, slug verificati sul sitemap
 - [ ] `:::note` / `:::tip` / `:::warning` dove servono
 - [ ] Sezione `## Video` **solo** se l'utente ha dato l'ID
