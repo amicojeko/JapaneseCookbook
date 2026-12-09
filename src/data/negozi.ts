@@ -525,6 +525,16 @@ export const NEGOZI: Negozio[] = [
         map_url: "https://maps.app.goo.gl/BA154TEHMEPgBc6V8",
     },
     {
+        id: "liguria-chiavari-minimarket-alimentare-i-gemelli",
+        name: "MiniMarket Alimentare I Gemelli",
+        region: "Liguria",
+        city: "Chiavari",
+        address: "Corso G. B. Assarotti, 1, 16043 Chiavari GE",
+        lat: 44.3151008,
+        lng: 9.3238992,
+        map_url: "https://maps.app.goo.gl/v1e9S38vFp3CsTmN6",
+    },
+    {
         id: "liguria-genova-asian-food",
         name: "Asian food",
         region: "Liguria",
