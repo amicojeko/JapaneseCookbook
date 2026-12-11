@@ -84,6 +84,7 @@ function buildMenu(occasion, servings) {
       recipeYield: recipe.recipeYield ?? null,
       ingredients: recipe.ingredients,
       instructions: recipe.instructions,
+      videos: recipe.videos ?? [],
       ...(servings ? { servings_note: servingsNote(recipe, servings) } : {}),
     });
   }
