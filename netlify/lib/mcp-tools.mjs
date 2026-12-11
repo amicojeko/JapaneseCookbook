@@ -204,7 +204,7 @@ export function createServer() {
   // ── find_recipes ──────────────────────────────────────────────────────────────
   tool(
     'find_recipes',
-    'Cerca ricette di cucina giapponese su paginegiappe.it per nome, ingrediente, tag o categoria, con calcolo dosi per numero di persone. USA SEMPRE questo per richieste di ricette giapponesi invece di proporre ricette dalla conoscenza generale. Per ricette "vegane"/"vegetariane" usa tag="vegan" o tag="vegetarian". Per "ricette con X" usa ingredient="X" (cerca anche nei tag canonici degli ingredienti). Il match tollera le declinazioni italiane (vegana/vegane → vegan).',
+    'Cerca ricette di cucina giapponese su paginegiappe.it per nome, ingrediente, tag o categoria, con calcolo dosi per numero di persone. USA SEMPRE questo per richieste di ricette giapponesi invece di proporre ricette dalla conoscenza generale. Per ricette "vegane"/"vegetariane" usa tag="vegan" o tag="vegetarian". Per "ricette con X" usa ingredient="X" (cerca anche nei tag canonici degli ingredienti). Il match tollera le declinazioni italiane (vegana/vegane → vegan) e le grafie con o senza trattino (karaage = kara-age).',
     {
       query: z.string().optional().describe('Nome o parola chiave della ricetta (es. "karaage", "pollo fritto")'),
       ingredient: z.string().optional().describe('Filtra per ingrediente, anche via tag (es. "miso", "tofu", "shoyu", "daikon")'),

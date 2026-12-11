@@ -7,7 +7,10 @@
  *   id         — lookup puntuale: slug, URL/path o nome; più ricette separate
  *                da "|" (max 12). Ignora gli altri filtri, accetta servings.
  *                Risposta con matched_by (url|slug|title|search) e not_found.
- *   q          — ricerca testuale (titolo, descrizione, tags)
+ *   q          — ricerca testuale: Algolia (tollera refusi e parole attaccate,
+ *                es. "karaage" → Kara-Age) unita al match locale su titolo,
+ *                descrizione e tags; se Algolia non risponde, solo locale.
+ *                Risposta con search_engine: algolia | local.
  *   ingredient — filtra ricette che contengono questo ingrediente
  *   category   — filtra per categoria: nome italiano (Fritti, Zuppe, Riso,
  *                Noodles…) o giapponese (Agemono, Shirumono, Gohanmono…)
@@ -16,6 +19,7 @@
  */
 
 const knowledge = require('../../static/paginegiappe-knowledge.json');
+const { algoliaPageUrls } = require('../lib/algolia');
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -45,6 +49,11 @@ function norm(s) {
     .replace(/[̀-ͯ]/g, '')
     .replace(/[_-]+/g, ' ')
     .trim();
+}
+
+/** Forma compatta per il confronto: "karaage" = "Kara-Age" = "kara_age" = "kara age". */
+function compact(s) {
+  return norm(s).replace(/[^a-z0-9]+/g, '');
 }
 
 /**
@@ -89,10 +98,17 @@ function matchesIngredient(recipe, ingredient) {
   return inIngredients || matchesTag(recipe, ingredient);
 }
 
-/** Ogni token deve comparire nel titolo/descrizione/categoria o combaciare con un tag. */
+/**
+ * Ogni token deve comparire nel titolo/descrizione/categoria (anche in forma
+ * compatta, così "karaage" trova "Kara-Age") o combaciare con un tag.
+ */
 function matchesQuery(recipe, tokens) {
   const text = norm([recipe.title, recipe.description, recipe.category, recipe.category_jp].filter(Boolean).join(' '));
-  return tokens.every((t) => text.includes(norm(t)) || matchesTag(recipe, t));
+  const textCompact = text.replace(/[^a-z0-9]+/g, '');
+  return tokens.every((t) => {
+    const c = compact(t);
+    return text.includes(norm(t)) || (c && textCompact.includes(c)) || matchesTag(recipe, t);
+  });
 }
 
 /**
@@ -107,11 +123,11 @@ function matchesCategory(recipe, category) {
 
 /** Punteggio di rilevanza del titolo rispetto alla query (più alto = migliore). */
 function titleScore(recipe, q, tokens) {
-  const title = recipe.title.toLowerCase();
-  const qLower = q.toLowerCase();
-  let s = tokens.filter((t) => title.includes(t)).length; // # token nel titolo
-  if (title === qLower) s += 100; // titolo identico alla query (es. "Dashi")
-  else if (title.startsWith(qLower)) s += 50; // titolo inizia con la query
+  const title = compact(recipe.title);
+  const qc = compact(q);
+  let s = tokens.filter((t) => compact(t) && title.includes(compact(t))).length; // # token nel titolo
+  if (title === qc) s += 100; // titolo identico alla query (es. "Dashi", "karaage")
+  else if (qc && title.startsWith(qc)) s += 50; // titolo inizia con la query
   return s;
 }
 
@@ -135,8 +151,6 @@ function resolveRecipe(id) {
     const hit = all.find((r) => urlPath(r.url) === p);
     if (hit) return { recipe: hit, matched_by: 'url' };
   }
-  // Confronto compatto: "karaage" = "Kara-Age" = "kara_age".
-  const compact = (s) => norm(s).replace(/[^a-z0-9]+/g, '');
   const c = compact(raw.replace(/^https?:\/\/[^/]+/, '').replace(/^\/+|\/+$/g, '').split('/').pop());
   if (!c) return null;
   const bySlug = all.find((r) => compact(urlPath(r.url).split('/').pop()) === c);
@@ -210,17 +224,40 @@ exports.handler = async (event) => {
 
   const tokens = q ? q.toLowerCase().split(/\s+/).filter(Boolean) : [];
 
+  // Testo libero: Algolia dà le pagine pertinenti (tollera refusi e parole
+  // attaccate); teniamo quelle che sono ricette del knowledge base, nel suo
+  // ordine. Il match locale si aggiunge per le ricette non ancora indicizzate
+  // (il crawler gira dopo il deploy) e fa da ripiego se Algolia non risponde.
+  let algoliaRank = null;
+  if (tokens.length) {
+    const urls = await algoliaPageUrls(q);
+    if (urls) {
+      algoliaRank = new Map();
+      urls.forEach((u, i) => {
+        const p = urlPath(u);
+        if (!algoliaRank.has(p)) algoliaRank.set(p, i);
+      });
+    }
+  }
+  const rankOf = (r) => algoliaRank?.get(urlPath(r.url)) ?? Infinity;
+
   let results = knowledge.ricette.filter((r) => {
-    if (tokens.length && !matchesQuery(r, tokens)) return false;
+    if (tokens.length && rankOf(r) === Infinity && !matchesQuery(r, tokens)) return false;
     if (ingredient && !matchesIngredient(r, ingredient)) return false;
     if (tag && !matchesTag(r, tag)) return false;
     if (category && !matchesCategory(r, category)) return false;
     return true;
   });
 
-  // Rilevanza: match nel titolo prima, con bonus per match esatto / iniziale.
+  // Rilevanza: match nel titolo prima (bonus per match esatto / iniziale),
+  // poi l'ordine di Algolia, poi i soli match locali.
   if (tokens.length) {
-    results.sort((a, b) => titleScore(b, q, tokens) - titleScore(a, q, tokens) || a.title.length - b.title.length);
+    results.sort(
+      (a, b) =>
+        titleScore(b, q, tokens) - titleScore(a, q, tokens) ||
+        rankOf(a) - rankOf(b) ||
+        a.title.length - b.title.length,
+    );
   }
 
   const totalMatches = results.length;
@@ -230,6 +267,12 @@ exports.handler = async (event) => {
   return {
     statusCode: 200,
     headers: JSON_HEADERS,
-    body: JSON.stringify({ total: totalMatches, returned: results.length, servings: servings ?? null, results }),
+    body: JSON.stringify({
+      total: totalMatches,
+      returned: results.length,
+      servings: servings ?? null,
+      ...(tokens.length ? { search_engine: algoliaRank ? 'algolia' : 'local' } : {}),
+      results,
+    }),
   };
 };
