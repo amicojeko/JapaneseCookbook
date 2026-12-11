@@ -652,7 +652,7 @@ export const NEGOZI: Negozio[] = [
         address: "Via Paolo Sarpi, 41, 20154 Milano MI",
         lat: 45.4811283,
         lng: 9.1712643,
-        url: "https://moodmarketmilano.com",
+        url: "https://mooood.it",
         note: "Codice di sconto online MOODJEKO2026",
         map_url: "https://maps.app.goo.gl/XsRRvHhJDujRPGy8A",
     },
