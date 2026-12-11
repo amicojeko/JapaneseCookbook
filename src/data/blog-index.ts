@@ -27,7 +27,7 @@ export const BLOG_INDEX: BlogIndexEntry[] = [
     "description": "Gli ingredienti giapponesi di base per cucinare a casa: dashi, salse, dispensa e riso. Cosa comprare davvero e dove trovarlo, in negozio e online.",
     "image": "/img/blog/ingredienti-giapponesi-base.jpg",
     "date": "2026-12-11",
-    "readingTime": 3.66,
+    "readingTime": 3.67,
     "authors": [
       {
         "key": "jeko",
