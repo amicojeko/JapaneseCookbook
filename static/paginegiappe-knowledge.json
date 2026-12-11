@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-08T18:13:27.107Z",
+    "generated": "2026-12-11T07:49:20.616Z",
     "version": 1,
     "license": {
       "copyright": "© Stefano Guglielmetti, tutti i diritti riservati. Gli articoli degli autori ospiti appartengono ai rispettivi autori e sono pubblicati con il loro permesso.",
@@ -3849,6 +3849,16 @@
       "note": null
     },
     {
+      "name": "MiniMarket Alimentare I Gemelli",
+      "region": "Liguria",
+      "city": "Chiavari",
+      "address": "Corso G. B. Assarotti, 1, 16043 Chiavari GE",
+      "url": null,
+      "lat": 44.3151008,
+      "lng": 9.3238992,
+      "note": null
+    },
+    {
       "name": "Asian food",
       "region": "Liguria",
       "city": "Genova",
@@ -3963,7 +3973,7 @@
       "region": "Lombardia",
       "city": "Milano",
       "address": "Via Paolo Sarpi, 41, 20154 Milano MI",
-      "url": "https://moodmarketmilano.com",
+      "url": "https://mooood.it",
       "lat": 45.4811283,
       "lng": 9.1712643,
       "note": "Codice di sconto online MOODJEKO2026"
@@ -5320,6 +5330,21 @@
     }
   ],
   "blog": [
+    {
+      "title": "Ingredienti giapponesi: la lista base e dove comprarli",
+      "description": "Gli ingredienti giapponesi di base per cucinare a casa: dashi, salse, dispensa e riso. Cosa comprare davvero e dove trovarlo, in negozio e online.",
+      "url": "https://paginegiappe.it/blog/ingredienti-giapponesi-base/",
+      "image": "https://paginegiappe.it/img/blog/ingredienti-giapponesi-base.jpg",
+      "date": "2026-12-11",
+      "authors": [
+        "jeko"
+      ],
+      "tags": [
+        "ingredienti",
+        "cucina",
+        "negozi"
+      ]
+    },
     {
       "title": "Adattare JoJo: come si porta in italiano Diamond is Unbreakable",
       "description": "Daniele Calabrò, dialoghista, racconta com'è adattare i dialoghi italiani di Le Bizzarre Avventure di JoJo – Diamond is Unbreakable: sync, caratterizzazione dei personaggi, parolacce e copioni in americano.",

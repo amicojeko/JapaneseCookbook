@@ -21,6 +21,23 @@ export type BlogIndexEntry = {
 
 export const BLOG_INDEX: BlogIndexEntry[] = [
   {
+    "slug": "ingredienti-giapponesi-base",
+    "permalink": "/blog/ingredienti-giapponesi-base/",
+    "title": "Ingredienti giapponesi: la lista base e dove comprarli",
+    "description": "Gli ingredienti giapponesi di base per cucinare a casa: dashi, salse, dispensa e riso. Cosa comprare davvero e dove trovarlo, in negozio e online.",
+    "image": "/img/blog/ingredienti-giapponesi-base.jpg",
+    "date": "2026-12-11",
+    "readingTime": 3.66,
+    "authors": [
+      {
+        "key": "jeko",
+        "name": "Stefano \"Jeko\" Guglielmetti",
+        "imageURL": "/img/JEKO-CUCINA-02.png",
+        "title": "Curatore di Pagine Giappe · nerd impenitente e cuoco amatoriale ostinato"
+      }
+    ]
+  },
+  {
     "slug": "jojo-adattamento-dialoghi-anime",
     "permalink": "/blog/jojo-adattamento-dialoghi-anime/",
     "title": "Adattare JoJo: come si porta in italiano Diamond is Unbreakable",
@@ -102,23 +119,6 @@ export const BLOG_INDEX: BlogIndexEntry[] = [
         "name": "Erick \"il Fujitivo\"",
         "imageURL": "/img/authors/logo_ilfujitivo.png",
         "title": "Viaggiatore in Giappone dal 2008 · autore di \"Andiamo in Giappone\""
-      }
-    ]
-  },
-  {
-    "slug": "shokunin-kishitsu-disciplina-tempo-bellezza-silenziosa",
-    "permalink": "/blog/shokunin-kishitsu-disciplina-tempo-bellezza-silenziosa/",
-    "title": "Shokunin Kishitsu | I 20 valori dello spirito artigiano — Parte II: Disciplina, tempo e bellezza silenziosa",
-    "description": "Shugyō, Kodawari, Kaizen, Mushin, Wabi, Sabi e Shibui: come la pratica ripetuta trasforma la tecnica in naturalezza e insegna a riconoscere la bellezza silenziosa del tempo.",
-    "image": "/img/blog/shokunin_kishitsu/parte2.jpg",
-    "date": "2026-07-07",
-    "readingTime": 3.53,
-    "authors": [
-      {
-        "key": "toolsreborn",
-        "name": "ToolsReborn – Wabi Sabi Story",
-        "imageURL": "/img/authors/tools_reborn.jpg",
-        "title": "Dietro la ruggine di ogni lama e di ogni attrezzo dimenticato si nasconde una storia unica"
       }
     ]
   }
