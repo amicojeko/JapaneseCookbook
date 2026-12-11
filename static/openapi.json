@@ -46,8 +46,9 @@
       "get": {
         "operationId": "findRecipes",
         "summary": "Cerca ricette per nome, ingrediente o categoria",
-        "description": "Restituisce ricette complete (ingredienti + istruzioni). Supporta scaling dosi per numero di persone.",
+        "description": "Restituisce ricette complete (ingredienti + istruzioni + video). Supporta scaling dosi per numero di persone. Con il parametro id recupera ricette specifiche (per aprire un URL trovato con la ricerca o per la lista della spesa di più ricette).",
         "parameters": [
+          { "name": "id", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Lookup puntuale: slug ('gyoza'), URL/path ('/ricette/gyoza/') o nome della ricetta. Più ricette separate da '|' (max 12). Ignora q/ingredient/tag/category; accetta servings. Ogni risultato ha requested e matched_by (url|slug|title|search); gli id senza risultato sono in not_found." },
           { "name": "q", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Ricerca testuale" },
           { "name": "ingredient", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Filtra per ingrediente, anche via tag canonici (es. 'miso', 'tofu', 'daikon')" },
           { "name": "tag", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Filtra per tag/caratteristica: 'vegan', 'vegetarian', stagione ('estate'/'inverno'/'primavera'/'autunno'), 'rice', 'udon', 'soba', 'snack'. Tollera declinazioni italiane (vegana→vegan, estiva→estivo)." },
@@ -76,9 +77,13 @@
                     "recipeYield": { "type": "string", "nullable": true, "description": "Resa originale della ricetta (es. '4 persone')" },
                     "ingredients": { "type": "array", "items": { "type": "string" } },
                     "instructions": { "type": "string" },
-                    "servings_note": { "type": "string", "nullable": true, "description": "Istruzione di scaling dosi (presente solo se servings fornito e recipeYield disponibile)" }
+                    "videos": { "type": "array", "items": { "type": "string" }, "description": "URL YouTube dei video della ricetta" },
+                    "servings_note": { "type": "string", "nullable": true, "description": "Istruzione di scaling dosi (presente solo se servings fornito e recipeYield disponibile)" },
+                    "requested": { "type": "string", "description": "Solo con id: identificativo richiesto" },
+                    "matched_by": { "type": "string", "enum": ["url", "slug", "title", "search"], "description": "Solo con id: come è stato risolto (search = ricetta più simile, da segnalare all'utente)" }
                   }
-                }}
+                }},
+                "not_found": { "type": "array", "items": { "type": "string" }, "description": "Solo con id: identificativi senza ricetta" }
               }
             }}}
           }

@@ -172,6 +172,12 @@ function buildRecipeBody(rawBody) {
     .trim();
 }
 
+/** URL YouTube dei video incorporati con <YouTubeVideo videoId="…" /> (commenti esclusi). */
+function recipeVideos(rawBody) {
+  const ids = [...rawBody.replace(COMMENTS_RE, '').matchAll(/<YouTubeVideo\b[^>]*\bvideoId=["']([\w-]+)["']/g)].map((m) => m[1]);
+  return [...new Set(ids)].map((id) => `https://www.youtube.com/watch?v=${id}`);
+}
+
 function categoryFromPath(filePath) {
   const rel = path
     .relative(path.join(ROOT, 'docs/ricette'), filePath)
@@ -210,6 +216,7 @@ function processRicette() {
       recipeYield: recipeYieldOf(fm, groups[0]),
       ingredients,
       instructions: buildRecipeBody(content),
+      videos: recipeVideos(content),
     });
   }
   return result;

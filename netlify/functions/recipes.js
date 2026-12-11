@@ -4,6 +4,9 @@
  * GET /.netlify/functions/recipes
  *
  * Parametri (tutti opzionali — senza parametri ritorna tutte le ricette):
+ *   id         — lookup puntuale: slug, URL/path o nome; più ricette separate
+ *                da "|" (max 12). Ignora gli altri filtri, accetta servings.
+ *                Risposta con matched_by (url|slug|title|search) e not_found.
  *   q          — ricerca testuale (titolo, descrizione, tags)
  *   ingredient — filtra ricette che contengono questo ingrediente
  *   category   — filtra per categoria: nome italiano (Fritti, Zuppe, Riso,
@@ -102,12 +105,102 @@ function matchesCategory(recipe, category) {
   return (recipe.category_jp ?? '').toLowerCase().split(' ').includes(c);
 }
 
+/** Punteggio di rilevanza del titolo rispetto alla query (più alto = migliore). */
+function titleScore(recipe, q, tokens) {
+  const title = recipe.title.toLowerCase();
+  const qLower = q.toLowerCase();
+  let s = tokens.filter((t) => title.includes(t)).length; // # token nel titolo
+  if (title === qLower) s += 100; // titolo identico alla query (es. "Dashi")
+  else if (title.startsWith(qLower)) s += 50; // titolo inizia con la query
+  return s;
+}
+
+/** Path della ricetta senza slash iniziali/finali: "ricette/gyoza". */
+function urlPath(url) {
+  return url.replace(/^https?:\/\/[^/]+/, '').replace(/^\/+|\/+$/g, '');
+}
+
+/**
+ * Risolve un identificativo in una ricetta: URL o path ("/ricette/gyoza/"),
+ * slug ("gyoza", "bieta-gialla-ohitashi") o nome ("Bieta gialla ohitashi").
+ * Prima i match esatti; se mancano, la ricetta più rilevante della ricerca
+ * testuale (matched_by: 'search', da segnalare all'utente).
+ */
+function resolveRecipe(id) {
+  const raw = id.trim();
+  if (!raw) return null;
+  const all = knowledge.ricette;
+  if (raw.includes('/')) {
+    const p = urlPath(raw);
+    const hit = all.find((r) => urlPath(r.url) === p);
+    if (hit) return { recipe: hit, matched_by: 'url' };
+  }
+  // Confronto compatto: "karaage" = "Kara-Age" = "kara_age".
+  const compact = (s) => norm(s).replace(/[^a-z0-9]+/g, '');
+  const c = compact(raw.replace(/^https?:\/\/[^/]+/, '').replace(/^\/+|\/+$/g, '').split('/').pop());
+  if (!c) return null;
+  const bySlug = all.find((r) => compact(urlPath(r.url).split('/').pop()) === c);
+  if (bySlug) return { recipe: bySlug, matched_by: 'slug' };
+  const byTitle = all.find((r) => compact(r.title) === c);
+  if (byTitle) return { recipe: byTitle, matched_by: 'title' };
+  const tokens = raw.toLowerCase().split(/\s+/).filter(Boolean);
+  const candidates = all.filter((r) => matchesQuery(r, tokens) || compact(r.title).includes(c));
+  if (!candidates.length) return null;
+  candidates.sort((a, b) => titleScore(b, raw, tokens) - titleScore(a, raw, tokens) || a.title.length - b.title.length);
+  return { recipe: candidates[0], matched_by: 'search' };
+}
+
+/** Ricetta completa per la risposta JSON. */
+function recipeOut(r, servings) {
+  return {
+    title: r.title,
+    description: r.description,
+    url: r.url,
+    image: r.image,
+    category: r.category,
+    category_jp: r.category_jp ?? null,
+    tags: r.tags,
+    recipeYield: r.recipeYield ?? null,
+    ingredients: r.ingredients,
+    instructions: r.instructions,
+    videos: r.videos ?? [],
+    ...(servings ? { servings_note: servingsNote(r, servings) } : {}),
+  };
+}
+
+const JSON_HEADERS = {
+  ...CORS,
+  'Content-Type': 'application/json',
+  'Cache-Control': 'public, max-age=300',
+};
+
 exports.handler = async (event) => {
   if (event.httpMethod === 'OPTIONS') {
     return { statusCode: 200, headers: CORS, body: '' };
   }
 
   const params = event.queryStringParameters ?? {};
+
+  // Lookup puntuale: id=slug|url|nome, più valori separati da "|".
+  if (params.id) {
+    const servingsById = params.servings ? parseInt(params.servings, 10) : null;
+    const ids = params.id.split('|').map((s) => s.trim()).filter(Boolean).slice(0, 12);
+    const results = [];
+    const notFound = [];
+    for (const id of ids) {
+      const hit = resolveRecipe(id);
+      if (!hit) notFound.push(id);
+      else if (!results.some((r) => r.url === hit.recipe.url)) {
+        results.push({ ...recipeOut(hit.recipe, servingsById), requested: id, matched_by: hit.matched_by });
+      }
+    }
+    return {
+      statusCode: 200,
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ total: results.length, returned: results.length, servings: servingsById, results, not_found: notFound }),
+    };
+  }
+
   const q = (params.q ?? '').trim();
   const ingredient = (params.ingredient ?? '').trim();
   const tag = (params.tag ?? '').trim();
@@ -127,40 +220,16 @@ exports.handler = async (event) => {
 
   // Rilevanza: match nel titolo prima, con bonus per match esatto / iniziale.
   if (tokens.length) {
-    const qLower = q.toLowerCase();
-    const score = (r) => {
-      const title = r.title.toLowerCase();
-      let s = tokens.filter((t) => title.includes(t)).length; // # token nel titolo
-      if (title === qLower) s += 100; // titolo identico alla query (es. "Dashi")
-      else if (title.startsWith(qLower)) s += 50; // titolo inizia con la query
-      return s;
-    };
-    results.sort((a, b) => score(b) - score(a) || a.title.length - b.title.length);
+    results.sort((a, b) => titleScore(b, q, tokens) - titleScore(a, q, tokens) || a.title.length - b.title.length);
   }
 
   const totalMatches = results.length;
 
-  results = results.slice(0, limit).map((r) => ({
-    title: r.title,
-    description: r.description,
-    url: r.url,
-    image: r.image,
-    category: r.category,
-    category_jp: r.category_jp ?? null,
-    tags: r.tags,
-    recipeYield: r.recipeYield ?? null,
-    ingredients: r.ingredients,
-    instructions: r.instructions,
-    ...(servings ? { servings_note: servingsNote(r, servings) } : {}),
-  }));
+  results = results.slice(0, limit).map((r) => recipeOut(r, servings));
 
   return {
     statusCode: 200,
-    headers: {
-      ...CORS,
-      'Content-Type': 'application/json',
-      'Cache-Control': 'public, max-age=300',
-    },
+    headers: JSON_HEADERS,
     body: JSON.stringify({ total: totalMatches, returned: results.length, servings: servings ?? null, results }),
   };
 };
