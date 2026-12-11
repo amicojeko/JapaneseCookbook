@@ -64,13 +64,13 @@ Per dare carattere ai piatti bastano pochi elementi:
 
 Se dovessi tenere in casa un solo prodotto giapponese, sarebbe il **[riso](/ingredienti/rice/)**: varietà *Originario*, a grano corto. È la colonna vertebrale di quasi ogni pasto, e per cuocerlo bene non serve il rice cooker: basta una [pentola](/ricette/riso-giapponese-in-pentola/).
 
-Il migliore che si trova in Italia, per me, è lo *Yume Nishiki*: è coltivato nella zona di Vercelli secondo disciplinari giapponesi molto rigorosi, e non a caso è il riso più usato dai giapponesi che vivono in Italia.
+Uno dei migliori che si trovano in Italia è lo *Yume Nishiki*: è coltivato nella zona di Vercelli secondo disciplinari giapponesi molto rigorosi, e non a caso è il riso più usato dai giapponesi che vivono in Italia.
 
 ## La lista della spesa
 
 Riassumendo, ecco gli ingredienti giapponesi di base da avere in dispensa:
 
-1. Riso giapponese a grano corto (Yume Nishiki)
+1. Riso giapponese a grano corto (in Italia varietà Originario, come lo Yume Nishiki)
 2. Alga kombu
 3. Katsuobushi
 4. Funghi shiitake secchi
