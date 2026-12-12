@@ -1,13 +1,13 @@
 ---
 title: "Negozi asiatici e giapponesi in Marche"
 seo_title: "Supermercati asiatici e cinesi ad Ancona e nelle Marche"
-description: "4 negozi di alimentari asiatici e giapponesi in Marche: Ancona, Civitanova Marche, Porto Sant'Elpidio. Indirizzi, mappa e shop online per ingredienti orientali."
+description: "5 negozi di alimentari asiatici e giapponesi in Marche: Ancona, Civitanova Marche, Porto Sant'Elpidio. Indirizzi, mappa e shop online per ingredienti orientali."
 slug: "/negozi_orientali/marche"
 ---
 import { NEGOZI } from '@site/src/data/negozi';
 import RegionShopList from '@site/src/components/RegionShopList';
 
-Nelle Marche trovi **4 negozi di alimentari asiatici e giapponesi**, distribuiti in quattro città diverse: <a href="#city-ancona">Ancona</a>, <a href="#city-civitanova-marche">Civitanova Marche</a>, <a href="#city-polverigi">Polverigi</a> e <a href="#city-porto-sant-elpidio">Porto Sant'Elpidio</a>. Qui non c'è un'unica città di riferimento, quindi vale la pena guardare la mappa per scegliere il negozio più comodo da raggiungere.
+Nelle Marche trovi **5 negozi di alimentari asiatici e giapponesi**, distribuiti in quattro città: <a href="#city-ancona">Ancona</a> (2), <a href="#city-civitanova-marche">Civitanova Marche</a>, <a href="#city-polverigi">Polverigi</a> e <a href="#city-porto-sant-elpidio">Porto Sant'Elpidio</a>. Qui non c'è un'unica città di riferimento, quindi vale la pena guardare la mappa per scegliere il negozio più comodo da raggiungere.
 
 Per gli ingredienti introvabili in zona, c'è la sezione [negozi online](/negozi_orientali/online/).
 

@@ -525,6 +525,16 @@ export const NEGOZI: Negozio[] = [
         map_url: "https://maps.app.goo.gl/BA154TEHMEPgBc6V8",
     },
     {
+        id: "lazio-roma-wangwang-supermercato",
+        name: "旺旺食品超市",
+        region: "Lazio",
+        city: "Roma",
+        address: "Via Scribonio Curione, 18, 00175 Roma RM",
+        lat: 41.8623528,
+        lng: 12.5533888,
+        map_url: "https://maps.app.goo.gl/SY1uTvET7mAhyEQj8",
+    },
+    {
         id: "liguria-chiavari-minimarket-alimentare-i-gemelli",
         name: "MiniMarket Alimentare I Gemelli",
         region: "Liguria",
@@ -775,6 +785,16 @@ export const NEGOZI: Negozio[] = [
         lat: 43.6067386,
         lng: 13.5008107,
         map_url: "https://maps.app.goo.gl/91571G6YSmQFbtX28",
+    },
+    {
+        id: "marche-ancona-supermarket-alimentare",
+        name: "Supermarket Alimentare",
+        region: "Marche",
+        city: "Ancona",
+        address: "Via Guglielmo Marconi, 231, 60125 Ancona AN",
+        lat: 43.6071265,
+        lng: 13.4988493,
+        map_url: "https://maps.app.goo.gl/4b9HZnT4Yo9DBdUT8",
     },
     {
         id: "marche-civitanova-marche-darunfa-supermercato-wenzhou-restaurant",
