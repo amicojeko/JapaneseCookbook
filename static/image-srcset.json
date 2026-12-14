@@ -1581,6 +1581,13 @@
     "width": 1200,
     "height": 896
   },
+  "ricette/tori_negi_supu.jpg": {
+    "hash": "ca6722c979e3ab79f82987659169d198",
+    "original": "/img/ricette/tori_negi_supu.jpg",
+    "srcset": "/img/ricette/tori_negi_supu-320w.webp 320w, /img/ricette/tori_negi_supu-640w.webp 640w, /img/ricette/tori_negi_supu-1280w.webp 1280w, /img/ricette/tori_negi_supu-1600w.webp 1600w",
+    "width": 2000,
+    "height": 1125
+  },
   "ricette/tororo-natto-shiso-udon.jpg": {
     "hash": "9b1a72ae018fe844bfa2d7f3abe742cb",
     "original": "/img/ricette/tororo-natto-shiso-udon.jpg",

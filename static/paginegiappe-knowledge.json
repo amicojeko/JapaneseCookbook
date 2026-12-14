@@ -2,7 +2,7 @@
   "meta": {
     "site": "https://paginegiappe.it",
     "description": "Guida italiana alla cucina giapponese: ricette autentiche, ingredienti, negozi orientali in Italia, strumenti, viaggi e cultura gastronomica.",
-    "generated": "2026-12-11T08:15:55.800Z",
+    "generated": "2026-12-14T07:43:48.057Z",
     "version": 1,
     "license": {
       "copyright": "© Stefano Guglielmetti, tutti i diritti riservati. Gli articoli degli autori ospiti appartengono ai rispettivi autori e sono pubblicati con il loro permesso.",
@@ -2357,6 +2357,38 @@
       ]
     },
     {
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "url": "https://paginegiappe.it/ricette/tori_negi_supu/",
+      "image": "https://paginegiappe.it/img/ricette/tori_negi_supu.jpg",
+      "category": "Zuppe",
+      "category_jp": "Shirumono 汁物",
+      "tags": [
+        "pollo",
+        "dashi",
+        "shoyu",
+        "mirin",
+        "invernale"
+      ],
+      "recipeYield": "2 persone",
+      "ingredients": [
+        "300 g di coscia e sovracoscia di pollo disossate",
+        "1 porro (solo la parte bianca)",
+        "25 g di zenzero fresco",
+        "500 ml di acqua",
+        "1 cucchiaino di dashi granulare",
+        "1 cucchiaio di mirin",
+        "2 cucchiai di salsa di soia (oppure sale q.b.)",
+        "Nira (erba aglina) q.b. (in alternativa cipollotto)",
+        "Lāyu (olio al peperoncino) q.b. (opzionale)",
+        "Shichimi togarashi o pepe sanshō q.b. (opzionali)"
+      ],
+      "instructions": "Quando fa un freddo polare e serve qualcosa che scaldi davvero senza appesantire, la Tori Negi Sūpu è la risposta perfetta: una zuppa giapponese limpida, proteica e profumatissima dove il pollo incontra gli yakumi, gli aromi freschi della cucina nipponica come porro, zenzero e nira. Si prepara in una sola pentola in un quarto d'ora ed è ideale sia come piatto unico leggero sia per aprire una cena invernale.\n\nIl taglio\n\nTaglia la parte bianca del porro a rondelle sottilissime in diagonale e riduci lo zenzero sbucciato a bastoncini sottili.\n\nTaglia la coscia e la sovracoscia di pollo disossate a bocconcini regolari, mantenendo la pelle per dare sapore al brodo.\n\nLa cottura\n\nIn una pentola capiente, preferibilmente in ghisa o dal fondo spesso, fai rosolare il pollo con il porro e lo zenzero a fuoco medio per qualche minuto, mescolando spesso.\n\nVersa l'acqua fino a coprire gli ingredienti, aggiungi il dashi granulare e il mirin, poi abbassa la fiamma al minimo.\n\nMan mano che il brodo raggiunge il bollore, elimina con una schiumarola le impurità che affiorano in superficie per ottenere un brodo limpido e pulito.\n\nCopri con il coperchio e lascia sobbollire a fuoco dolce per circa 7 minuti.\n\nA fine cottura aggiungi la salsa di soia (oppure regola di sale), spegni il fuoco e lascia riposare qualche minuto con il coperchio, sfruttando il calore residuo della pentola.\n\nAggiungere la salsa di soia solo all'ultimo momento permette di preservarne tutto l'aroma senza farlo evaporare durante la bollitura.\n\nServizio\n\nImpiatta la zuppa ben calda e completa ogni ciotola con qualche goccia di lāyu, abbondante nira tagliata a pezzetti e, a piacere, una spolverata di shichimi togarashi o pepe sanshō.\n\nIn giapponese gli yakumi sono gli odori freschi tagliati fini (zenzero, cipollotto, nira, shiso) usati per profumare e dare sprint ai piatti. Puoi sostituire la nira con del cipollotto fresco affettato sottile, oppure ometterla se non la trovi nei negozi asiatici.",
+      "videos": [
+        "https://www.youtube.com/watch?v=wJ9NH-UtiDE"
+      ]
+    },
+    {
       "title": "Zuppa di Miso Vegana",
       "description": "Ricetta della zuppa di miso vegana con dashi vegetale, alga wakame, tofu e cipolline: il misoshiru senza pesce, facile e pronto in pochi minuti.",
       "url": "https://paginegiappe.it/ricette/zuppa_di_miso_vegana/",
@@ -4073,6 +4105,16 @@
       "note": null
     },
     {
+      "name": "旺旺食品超市",
+      "region": "Lazio",
+      "city": "Roma",
+      "address": "Via Scribonio Curione, 18, 00175 Roma RM",
+      "url": null,
+      "lat": 41.8623528,
+      "lng": 12.5533888,
+      "note": null
+    },
+    {
       "name": "MiniMarket Alimentare I Gemelli",
       "region": "Liguria",
       "city": "Chiavari",
@@ -4320,6 +4362,16 @@
       "url": null,
       "lat": 43.6067386,
       "lng": 13.5008107,
+      "note": null
+    },
+    {
+      "name": "Supermarket Alimentare",
+      "region": "Marche",
+      "city": "Ancona",
+      "address": "Via Guglielmo Marconi, 231, 60125 Ancona AN",
+      "url": null,
+      "lat": 43.6071265,
+      "lng": 13.4988493,
       "note": null
     },
     {

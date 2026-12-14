@@ -567,6 +567,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/supu_gyoza"
     },
     {
+      "id": "ricette/shirumono/tori_negi_supu",
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "permalink": "/ricette/tori_negi_supu"
+    },
+    {
       "id": "ricette/shirumono/wakatake",
       "title": "Wakatake",
       "description": "Ricetta della zuppa wakatake, con germogli di bambù e alga wakame in un brodo dashi leggero: una zuppa giapponese di primavera facile e velocissima.",
@@ -1271,6 +1277,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/zuppa_di_tofu_e_uova"
     },
     {
+      "id": "ricette/shirumono/tori_negi_supu",
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "permalink": "/ricette/tori_negi_supu"
+    },
+    {
       "id": "ricette/tsukemono/nametake",
       "title": "Nametake",
       "description": "Una ricetta giapponese \"casalinga\" facilissima ed economica. Funghi Enoki cotti in salsa di soia e mirin, perfetti sul riso.",
@@ -1483,6 +1495,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Chikuzenni",
       "description": "Ricetta del chikuzenni, lo stufato giapponese di Fukuoka con pollo, gobo, radice di loto, konnyaku e shiitake cotti nel dashi: ricco e confortante.",
       "permalink": "/ricette/chikuzenni"
+    },
+    {
+      "id": "ricette/shirumono/tori_negi_supu",
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "permalink": "/ricette/tori_negi_supu"
     },
     {
       "id": "ricette/yakimono/negi_shio_remon_chikin",
@@ -2939,6 +2957,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "permalink": "/ricette/supu_gyoza"
     },
     {
+      "id": "ricette/shirumono/tori_negi_supu",
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "permalink": "/ricette/tori_negi_supu"
+    },
+    {
       "id": "ricette/shirumono/wakatake",
       "title": "Wakatake",
       "description": "Ricetta della zuppa wakatake, con germogli di bambù e alga wakame in un brodo dashi leggero: una zuppa giapponese di primavera facile e velocissima.",
@@ -3159,6 +3183,12 @@ export const INGREDIENT_RECIPE_INDEX = {
       "title": "Tonjiru",
       "description": "Ricetta del tonjiru, la zuppa di miso giapponese con pancetta di maiale, daikon, carote, taro e konnyaku: un piatto unico invernale caldo e confortante.",
       "permalink": "/ricette/tonjiru"
+    },
+    {
+      "id": "ricette/shirumono/tori_negi_supu",
+      "title": "Tori Negi Sūpu",
+      "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+      "permalink": "/ricette/tori_negi_supu"
     }
   ],
   "azuki": [

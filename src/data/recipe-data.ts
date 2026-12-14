@@ -3382,6 +3382,59 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     ],
     "datePublished": "2025-02-15T15:15:08+01:00"
   },
+  "ricette/shirumono/tori_negi_supu": {
+    "docId": "ricette/shirumono/tori_negi_supu",
+    "title": "Tori Negi Sūpu",
+    "seoTitle": "Zuppa di pollo, porro e zenzero: ricetta giapponese",
+    "nomeGiapponese": "鶏ねぎスープ",
+    "subtitle": "Zuppa di pollo con porro, zenzero e aromi",
+    "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+    "image": "/img/ricette/tori_negi_supu.jpg",
+    "categoryId": "shirumono",
+    "permalink": "/ricette/tori_negi_supu/",
+    "recipeCategory": "Zuppe",
+    "recipeKeywords": [
+      "pollo",
+      "dashi",
+      "shoyu",
+      "mirin",
+      "invernale"
+    ],
+    "recipeYield": "2 persone",
+    "recipeIngredient": [
+      "300 g di coscia e sovracoscia di pollo disossate",
+      "1 porro (solo la parte bianca)",
+      "25 g di zenzero fresco",
+      "500 ml di acqua",
+      "1 cucchiaino di dashi granulare",
+      "1 cucchiaio di mirin",
+      "2 cucchiai di salsa di soia (oppure sale q.b.)",
+      "Nira (erba aglina) q.b. (in alternativa cipollotto)",
+      "Lāyu (olio al peperoncino) q.b. (opzionale)",
+      "Shichimi togarashi o pepe sanshō q.b. (opzionali)"
+    ],
+    "instructionSteps": [
+      {
+        "name": "Il taglio",
+        "text": "Taglia la parte bianca del porro a rondelle sottilissime in diagonale e riduci lo zenzero sbucciato a bastoncini sottili. Taglia la coscia e la sovracoscia di pollo disossate a bocconcini regolari, mantenendo la pelle per dare sapore al brodo.",
+        "anchor": "il-taglio"
+      },
+      {
+        "name": "La cottura",
+        "text": "In una pentola capiente, preferibilmente in ghisa o dal fondo spesso, fai rosolare il pollo con il porro e lo zenzero a fuoco medio per qualche minuto, mescolando spesso. Versa l'acqua fino a coprire gli ingredienti, aggiungi il dashi granulare e il mirin, poi abbassa la fiamma al minimo. Man mano che il brodo raggiunge il bollore, elimina con una schiumarola le impurità che affiorano in superficie per ottenere un brodo limpido e pulito. Copri con il coperchio e lascia sobbollire a fuoco dolce per circa 7 minuti. A fine cottura aggiungi la salsa di soia (oppure regola di sale), spegni il fuoco e lascia riposare qualche minuto con il coperchio, sfruttando il calore residuo della pentola.",
+        "anchor": "la-cottura"
+      },
+      {
+        "name": "Servizio",
+        "text": "Impiatta la zuppa ben calda e completa ogni ciotola con qualche goccia di lāyu, abbondante nira tagliata a pezzetti e, a piacere, una spolverata di shichimi togarashi o pepe sanshō.",
+        "anchor": "servizio"
+      }
+    ],
+    "videoIds": [
+      "wJ9NH-UtiDE"
+    ],
+    "datePublished": null
+  },
   "ricette/shirumono/vegan-misoshiru": {
     "docId": "ricette/shirumono/vegan-misoshiru",
     "title": "Zuppa di Miso Vegana",
@@ -5441,6 +5494,20 @@ export const RECIPE_INDEX: RecipeIndexEntry[] = [
     "tags": [
       "pollo",
       "primi"
+    ]
+  },
+  {
+    "docId": "ricette/shirumono/tori_negi_supu",
+    "title": "Tori Negi Sūpu",
+    "description": "Ricetta della zuppa di pollo giapponese con porro, zenzero e nira in brodo limpido di dashi e salsa di soia: calda, proteica e pronta in 15 minuti.",
+    "permalink": "/ricette/tori_negi_supu/",
+    "categoryId": "shirumono",
+    "tags": [
+      "pollo",
+      "dashi",
+      "shoyu",
+      "mirin",
+      "invernale"
     ]
   },
   {
