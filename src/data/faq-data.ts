@@ -133,6 +133,24 @@ export const FAQ_DATA: Record<string, FaqItem[]> = {
       "a": "Il sostituto più vicino è un mix di buccia di limone e buccia di mandarino verde, in parti uguali. Per il succo si può usare un mix di succo di limone e succo di lime. Niente avrà esattamente l'aroma dello yuzu, ma il risultato è coerente."
     }
   ],
+  "negozi/codici_sconto": [
+    {
+      "q": "Questi codici sconto sono validi?",
+      "a": "Sì: sono i codici attivi a dicembre 2026, e li aggiorno quando un negozio li cambia. Se uno non funziona, scrivimi su Instagram @amicojeko."
+    },
+    {
+      "q": "Posso usare più codici sconto nello stesso ordine?",
+      "a": "Di solito no: quasi tutti i negozi online accettano un solo codice per ordine, e spesso non si somma ad altre promozioni già attive."
+    },
+    {
+      "q": "Come faccio a sapere se il codice è stato applicato?",
+      "a": "Dopo averlo inserito al checkout, nel riepilogo dell'ordine compare la riga dello sconto e il totale si abbassa. Se non succede, controlla di averlo scritto senza spazi e che il carrello rispetti l'eventuale ordine minimo."
+    },
+    {
+      "q": "Dove compro gli ingredienti giapponesi che non trovo con questi codici?",
+      "a": "Nell'elenco dei negozi orientali online e in quello dei negozi orientali per regione, con la mappa per trovare il più vicino."
+    }
+  ],
   "ricette/preparazioni_di_base/salse/tentsuyu": [
     {
       "q": "Cos'è la salsa tentsuyu?",

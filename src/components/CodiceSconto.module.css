@@ -1,0 +1,101 @@
+/* Biglietto del codice sconto — Bentō × Izakaya: bordo ink, fondo carta,
+   codice in mono, bordo sinistro tratteggiato come un tagliando. */
+.ticket {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  margin: 0.5rem 0 1.5rem;
+  padding: 16px 20px;
+  border: 2px solid var(--pg-ink);
+  border-left: 6px dashed var(--pg-red);
+  border-radius: 6px;
+  background: var(--pg-paper-2);
+}
+
+.codeWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.kicker {
+  font-family: var(--pg-font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--pg-red);
+}
+
+/* `.ticket .code` batte `.markdown code` (stile globale del codice inline). */
+.ticket .code {
+  font-family: var(--pg-font-mono);
+  font-size: clamp(22px, 4vw, 30px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--pg-ink);
+  background: none;
+  border: 0;
+  padding: 0;
+  word-break: break-all;
+  user-select: all;
+}
+
+.note {
+  font-family: var(--pg-font-sans);
+  font-size: 13px;
+  color: var(--pg-ink-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.copy,
+.go {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--pg-ink);
+  font-family: var(--pg-font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.copy {
+  background: #fff;
+  color: var(--pg-ink);
+}
+.copy:hover {
+  background: var(--pg-yellow-soft);
+}
+
+.ticket .go,
+.ticket .go:visited {
+  background: var(--pg-red);
+  border: 1.5px solid var(--pg-red-ink);
+  color: #fff;
+}
+/* `.ticket .go` batte `.markdown a` (colore rosso + sottolineatura puntinata). */
+.ticket .go:hover {
+  background: var(--pg-red-ink);
+  color: #fff;
+  text-decoration: none;
+}
+
+.live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

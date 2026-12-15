@@ -10,7 +10,7 @@ import IngredientRecipeList from '@site/src/components/IngredientRecipeList';
 import ImageComponent from '@site/src/components/ImageComponent';
 import YouTubeVideo from '@site/src/components/YouTubeVideo';
 
-Il mirin è un ingrediente fondamentale della cucina giapponese, utilizzato per aggiungere dolcezza e profondità ai piatti. È un vino di riso simile al sake, ma con un contenuto alcolico più basso e una maggiore concentrazione di zuccheri.
+Il mirin è un ingrediente fondamentale della cucina giapponese, utilizzato per aggiungere dolcezza e profondità ai piatti. È un condimento alcolico a base di riso, parente del sake, ma con meno alcol e molto più dolce.
 
 <ImageComponent />
 

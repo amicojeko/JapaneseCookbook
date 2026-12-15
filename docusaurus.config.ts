@@ -256,6 +256,11 @@ const config: Config = {
           position: 'left'
         },
         {
+          to: '/codici-sconto',
+          label: 'Codici sconto',
+          position: 'left'
+        },
+        {
           to: '/viaggi',
           label: 'Viaggi',
           position: 'left'

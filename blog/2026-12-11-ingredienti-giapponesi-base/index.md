@@ -32,7 +32,7 @@ Prima ancora delle salse e delle spezie c'è il [dashi](/ricette/dashi/), il bro
 Sistemato il brodo, quasi tutti i condimenti giapponesi ruotano attorno a tre bottiglie:
 
 * **[Salsa di soia](/ingredienti/shoyu/)**: ne esistono decine di varietà, più o meno sapide e corpose. Scegli quella che ti piace di più, purché sia giapponese: le salse di soia cinesi hanno un altro sapore e in un piatto giapponese si sentono. Se sei celiaco, prendi la *tamari*, quella senza grano: controlla però che in etichetta ci sia scritto «senza glutine», perché non tutte lo sono ([qui](/blog/shoyu-salsa-di-soia/#salsa-di-soia-e-glutine) trovi le differenze).
-* **[Mirin](/ingredienti/mirin/)**: il vino di riso dolce da cucina, che dà rotondità e la tipica lucidatura alle salse.
+* **[Mirin](/ingredienti/mirin/)**: il condimento alcolico dolce a base di riso, che dà rotondità e la tipica lucidatura alle salse.
 * **[Sake](/ingredienti/sake/) da cucina**: bilancia i sapori e attenua gli odori forti di carne e pesce.
 
 Con queste tre in dispensa hai la base per la quasi totalità delle salse giapponesi, dalla [teriyaki](/ricette/salsa_teriyaki/) in giù. (Se ti stai chiedendo che differenza c'è tra mirin e sake, Carlo l'ha spiegato [qui](/blog/mirin-sake/).)

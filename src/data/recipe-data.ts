@@ -3433,7 +3433,7 @@ export const RECIPE_DATA: Record<string, RecipeData> = {
     "videoIds": [
       "wJ9NH-UtiDE"
     ],
-    "datePublished": null
+    "datePublished": "2026-12-14T08:47:00+01:00"
   },
   "ricette/shirumono/vegan-misoshiru": {
     "docId": "ricette/shirumono/vegan-misoshiru",
