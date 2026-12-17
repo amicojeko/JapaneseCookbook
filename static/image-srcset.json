@@ -1763,12 +1763,26 @@
     "width": 2560,
     "height": 2048
   },
+  "video/grand_maison_tokyo.webp": {
+    "hash": "5b0ad823535c169d4464c39932f505dd",
+    "original": "/img/video/grand_maison_tokyo.webp",
+    "srcset": "/img/video/grand_maison_tokyo-320w.webp 320w, /img/video/grand_maison_tokyo-640w.webp 640w",
+    "width": 1000,
+    "height": 950
+  },
   "video/isekai_izakaya.webp": {
     "hash": "d45c7d4dc935d9bdd2f8cd9012c81f78",
     "original": "/img/video/isekai_izakaya.webp",
     "srcset": "/img/video/isekai_izakaya-320w.webp 320w, /img/video/isekai_izakaya-640w.webp 640w",
     "width": 686,
     "height": 490
+  },
+  "video/japanese_style_originator.webp": {
+    "hash": "7f1f85887998cfb5231d53909d589de8",
+    "original": "/img/video/japanese_style_originator.webp",
+    "srcset": "/img/video/japanese_style_originator-320w.webp 320w",
+    "width": 540,
+    "height": 513
   },
   "video/kantaro.jpg": {
     "hash": "d560098691d1ba34c93c1e1a116823b1",

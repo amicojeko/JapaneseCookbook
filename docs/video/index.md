@@ -191,3 +191,23 @@ Serie giapponese del 2023, diretta e sviluppata da Hirokazu Kore-eda e tratta da
 Kiyo diventa così la makanai, la persona incaricata di preparare i pasti quotidiani per chi vive e lavora nella struttura. Attraverso zuppe, donburi, verdure di stagione e semplici piatti casalinghi, la serie racconta la vita delle maiko lontano dagli stereotipi, mostrando il cibo come cura, memoria e modo per sentirsi a casa. Delicata, lenta e visivamente bellissima, è una delle serie che meglio rappresentano la cucina domestica giapponese e il suo legame con le stagioni e con gli affetti.
 
 </ArticleCard>
+
+### Japanese Style Originator
+
+<ArticleCard subtitle="titolo originale: 和風総本家, Wafū Sōhonke" imageSrc="/img/video/japanese_style_originator.webp" imageAlt="Japanese Style Originator, i conduttori nello studio in stile casa tradizionale giapponese">
+
+Programma della televisione giapponese prodotto da TV Osaka e trasmesso sulla rete di TV Tokyo per oltre dieci anni, fino al 2020. Una versione montata è arrivata anche su Netflix con il titolo internazionale Japanese Style Originator. In uno studio che ricostruisce una casa tradizionale, un gruppo di conduttori e ospiti fissi, tra cui l'attrice Hisako Manda e il comico Takahiro Higashi, guarda i servizi, commenta, prova a indovinare e, quando c'è da assaggiare, assaggia.
+
+Ogni puntata è dedicata a un pezzo di cultura giapponese, molto spesso legato alla tavola: il sushi, il tofu, la soba, i dolci tradizionali, ma anche i coltelli, le ciotole e gli artigiani che li producono. Il cuore del programma sono gli shokunin, i maestri artigiani che dedicano la vita a un solo mestiere, raccontati con calma e con un rispetto enorme per il gesto. Sembra una trasmissione da pomeriggio della TV giapponese, e in parte lo è, ma è anche uno dei modi più belli per capire da dove nasce la cura maniacale dei giapponesi per il cibo.
+
+</ArticleCard>
+
+### Grand Maison Tokyo
+
+<ArticleCard subtitle="titolo originale: グランメゾン東京, Guran Mezon Tōkyō; su Netflix: La Grande Maison Tokyo" imageSrc="/img/video/grand_maison_tokyo.webp" imageAlt="Locandina di Grand Maison Tokyo con la brigata in divisa da cuoco e tre stelle Michelin">
+
+Serie giapponese del 2019 trasmessa da TBS nella fascia del Nichiyō Gekijō, la prestigiosa serata drama della domenica. Takuya Kimura interpreta Natsuki Obana, uno chef di talento che a Parigi aveva conquistato due stelle Michelin e che ha perso tutto in seguito a uno scandalo. Anni dopo, a Tokyo, incontra Rinko Hayami (Kyōka Suzuki), una cuoca bravissima ma mai valorizzata, e insieme decidono di aprire un nuovo ristorante di cucina francese con un obiettivo dichiarato: le tre stelle Michelin.
+
+Undici episodi di brigata da ricostruire, fornitori da conquistare, rivali agguerriti e piatti studiati fino all'ossessione, con un grande lavoro sulla stagionalità e sugli ingredienti giapponesi usati in chiave francese. È il classico drama giapponese di rinascita e di squadra, ma racconta bene la pressione, la disciplina e la ricerca della perfezione dietro a un ristorante stellato. La storia è poi proseguita al cinema con Grand Maison Paris.
+
+</ArticleCard>
